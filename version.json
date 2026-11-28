@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.5/haochen_v1.0.5.zip",
-    "sha256":  "a39424ce848afbeb3b3766037848935f24c5ee29345c9feefcecc35c4bf3bc56",
-    "notes":  "深度优化，各种内置功能，让剪辑更快更流畅。",
+    "version":  "1.0.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.6/haochen_v1.0.6.zip",
+    "sha256":  "ec9b7d8654218c8a4c24900c76635ef7fdc65df4ff468327bde5365a1b67e99b",
+    "notes":  "",
     "force":  false
 }
