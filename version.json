@@ -1,7 +1,7 @@
 {
     "version":  "1.0.4",
     "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.4/haochen_v1.0.4.zip",
-    "sha256":  "3ba1ff1108aad41921947641b59994f68842f210f9c09bc6f25330490f8055b1",
-    "notes":  "更新界面流畅度！",
+    "sha256":  "aa3723c2bba24cad41642bd08ad4e9ad04c9118a1e86d16c8aa3004826fab740",
+    "notes":  "深度优化系统流畅度",
     "force":  false
 }
