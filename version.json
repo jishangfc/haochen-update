@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.10",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.10/haochen_v1.0.10.zip",
-    "sha256":  "d8223c082ef9693d1b9f9c8f77ca20e79615efd24fb9f092cab3824420c5d724",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n素材分析优化\r\n画面文字检测优化\r\n新增/优化剪映工程导出\r\n交付工程与镜头表优化\r\n剪辑方案与镜头排布优化\r\n渲染与合成优化\r\n新增自动换镜头（抹不掉的文字自动替换）\r\n新增含字镜头智能裁切：能裁掉文字就继续用，裁不掉才排除换镜头\r\n剪映工程：横版画布与取景修正，导出比例不再错\r\n剪映工程：新增调色（对比度+6、饱和+6）\r\n剪映工程：新增曲线变速（0.97~1.05 三点速度曲线）\r\n更新包补齐 version.txt，升级后版本号正确\r\n修复勾选「生成剪映工程」后任务完成时不触发\r\n修复任务完成后状态栏卡在「进行中」，开始队列可一键复位",
+    "version":  "1.0.11",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.11/haochen_v1.0.11.zip",
+    "sha256":  "fdb67c4faab1cf8f1717954d41b54f9ca50ffabe39bfa0f6c6cddd2e62d67fb8",
+    "notes":  "新增/优化剪映工程导出\r\n修复剪映工程「曲线变速」不生效：自定义曲线必须带「自定义」预设的 id 与名称\r\n曲线幅度改为 0.9~1.1，肉眼能看出是曲线（JY_CURVE_AMP 可调）\r\n调色与横版取景维持 1.0.10 实测结果",
     "force":  false
 }
