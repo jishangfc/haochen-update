@@ -1,7 +1,7 @@
 {
     "version":  "1.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.9/haochen_v1.0.9.zip",
-    "sha256":  "253c07b557455fe8919389a4ab1a8e1e27258a4ea4b07f99a6a41a1ba677558a",
-    "notes":  "常规优化与修复",
+    "url":  null,
+    "sha256":  "e2711e214c1fe2f1588e57ef6411ced2c6a85447df556af07d34bccece3f1938",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n素材分析优化\r\n新增/优化剪映工程导出\r\n剪辑方案与镜头排布优化\r\n质量校验优化\r\n新增自动换镜头（抹不掉的文字自动替换）\r\n任务调度优化\r\nAI 写作工具优化\r\n写作效果优化",
     "force":  false
 }
