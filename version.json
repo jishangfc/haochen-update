@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.11",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.11/haochen_v1.0.11.zip",
-    "sha256":  "fdb67c4faab1cf8f1717954d41b54f9ca50ffabe39bfa0f6c6cddd2e62d67fb8",
-    "notes":  "新增/优化剪映工程导出\r\n修复剪映工程「曲线变速」不生效：自定义曲线必须带「自定义」预设的 id 与名称\r\n曲线幅度改为 0.9~1.1，肉眼能看出是曲线（JY_CURVE_AMP 可调）\r\n调色与横版取景维持 1.0.10 实测结果",
+    "version":  "1.0.12",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.12/haochen_v1.0.12.zip",
+    "sha256":  "1d6fc6beb70490e364a962b2369b28aebff3aa9c4c28ae9d9f952b2e3972a94e",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n修复主界面「碎剪强度」一行盖住右侧「OCR采样」下拉框（控件重叠）\r\n界面控件位置微调",
     "force":  false
 }
