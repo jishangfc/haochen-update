@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.8/haochen_v1.0.8.zip",
-    "sha256":  "367ea2ba85cde242249c3b5c2cb10c42db721ec196baa67387d4bc3e2f1f3fd7",
-    "notes":  "鏂板AI鍘熷垱鏀瑰啓鍔熻兘\r\nAI鍔犳爣鐐逛笌鑷姩绾犻敊\r\n鎻愮ず璇嶅姞瀵嗗彂甯?",
+    "version":  "1.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.9/haochen_v1.0.9.zip",
+    "sha256":  "253c07b557455fe8919389a4ab1a8e1e27258a4ea4b07f99a6a41a1ba677558a",
+    "notes":  "常规优化与修复",
     "force":  false
 }
