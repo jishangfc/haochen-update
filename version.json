@@ -1,8 +1,8 @@
 {
-    "version":  "3.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v3.0.2/haochen_v3.0.2.zip",
-    "sha256":  "4f934e7cefb16de2f977fb6b6db9ca0b29d28e0df2940bfea1f2305f8d393df3",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n修复激活弹窗：适配新的 RSA 长激活码（之前正则还按 22 位旧码校验，粘贴新码会提示格式不对）；弹窗现在用公钥验签，粘贴错的码会直接说明原因",
+    "version":  "3.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v3.0.3/haochen_v3.0.3.zip",
+    "sha256":  "cda3eb7ee0c0b190814bbb094998ffa14f65c5d9d1e3f9aea9a7209fa446bac7",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n更新检查与远程名单支持多域名兜底：update_url.txt 可写多行，第一条挂了自动试后面的（GitHub 出问题也能更新）\r\n更新检查兼容 version.json 字段名，线上公告能正常读到",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
