@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.19",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.19/haochen_v1.0.19.zip",
-    "sha256":  "ead7f5d47b20da3703cfb35859c262d11f83827af6b756f75be5ce89f8c2e78b",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n新增「字幕精修」开关：在每镜中点 OCR 的基础上，对相邻采样点之间按帧二分 4 次（精度约 0.1 秒）定位字幕切换点，字幕边界更贴真实进出时间\r\n不勾「字幕识别(画面优先)」时该项自动灰掉并取消\r\n精修最多 240 次 OCR 调用，超出自动停止",
+    "version":  "1.0.20",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.20/haochen_v1.0.20.zip",
+    "sha256":  "3e18a28d7511deff439cae6586eae8b21e7bebd7e3a7fa5f4a8fd8c03a678b53",
+    "notes":  "资源更新\r\n任务调度优化\r\n新增模型常驻：每个任务开始就刷新 ASR(funasr)+OCR 常驻（默认 30 分钟自动过期），队列里后续任务直接吃热态，不再重复加载\r\n字幕识别优先复用本次任务已有的 ASR 结果，省一次完整转写（SUB_REUSE_ASR 可关）\r\n实测：funasr 冷 46.8s vs 热 3.7s",
     "force":  false
 }
