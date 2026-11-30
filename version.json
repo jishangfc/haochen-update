@@ -1,8 +1,8 @@
 {
-    "version":  "3.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v3.0.3/haochen_v3.0.3.zip",
-    "sha256":  "cda3eb7ee0c0b190814bbb094998ffa14f65c5d9d1e3f9aea9a7209fa446bac7",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n更新检查与远程名单支持多域名兜底：update_url.txt 可写多行，第一条挂了自动试后面的（GitHub 出问题也能更新）\r\n更新检查兼容 version.json 字段名，线上公告能正常读到",
+    "version":  "3.0.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v3.0.4/haochen_v3.0.4.zip",
+    "sha256":  "9ce45ef745152cc49074a42962a96e2a92c653c09de6b4a9df1b55fab6eeca87",
+    "notes":  "常规优化与修复\r\n更新包内现在带上 update_url.txt，客户也能联网检查更新（以前包里没有这个文件，只能看本地公告）\r\nupdate_url.txt 预置两行兜底：jsDelivr + raw.githubusercontent，第一条不通自动走第二条\r\n新增 授权管理\\同步到Gitee.bat：把 version.json 与 license.json 镜像到 Gitee，作为 GitHub 之外的备用源",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
