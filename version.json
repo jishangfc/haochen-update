@@ -1,8 +1,8 @@
 {
-    "version":  "3.0.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v3.0.5/haochen_v3.0.5.zip",
-    "sha256":  "3f44bd1a1ae8db88180203b37eea5e373fa9366cfdf20389d08eb824695c7473",
-    "notes":  "常规优化与修复\r\n更新源三路兜底：GitHub(jsDelivr) + GitHub(raw) + Gitee 镜像，任意一条可用就能检查更新与远程授权名单\r\n新增 Gitee 镜像同步（Gitee 挂了也不影响 GitHub，反过来也一样）",
+    "version":  "3.0.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v3.0.6/haochen_v3.0.6.zip",
+    "sha256":  "24fdf730e583d1e6c54d6748f26bfd590b41370180acaffce354191611e6ff2a",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n新增云端授权服务器接入能力（可选）：程序目录放 server_url.txt 即走服务器校验，支持秒级封禁\r\n按机器改期；服务器不可达自动回落静态名单，不影响正版用户\r\n配套提供 授权管理\\服务器\\ 参考实现（单文件 Python，无需依赖），届时租个最低配云服务器即可上线",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
