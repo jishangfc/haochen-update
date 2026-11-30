@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.24",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.24/haochen_v1.0.24.zip",
-    "sha256":  "bd81a6f54b9537b96760b1dfe1e50cf41142416d0b8f0171361c3fa69739a48f",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n修正界面遮挡：状态栏「待处理\r\n完成\r\n失败」计数被「字幕识别(画面优先)\r\n字幕精修」勾选框压住，文字显示不全",
+    "version":  "1.0.25",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.25/haochen_v1.0.25.zip",
+    "sha256":  "a6f480fc9141825b4f2d6868506e8e620424a1bb5fbec77eb0eed275b3b15729",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n修复「已在运行」误拦：只有真的存在可见主界面才提示已在运行；上次异常退出\r\n后台残留的进程占着单实例互斥体时，改为直接继续启动（boot 日志会记 mutex held but no visible window）\r\n适合之前崩溃过、任务管理器里看不到软件却打不开的情况",
     "force":  false
 }
