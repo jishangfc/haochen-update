@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v2.0.5/haochen_v2.0.5.zip",
-    "sha256":  "5435c1b7c26f5b8c7025a472912c866a3f856f6c4d3591d37ab345fcb4eb1496",
-    "notes":  "资源更新\r\n启动器优化\r\n本机新码已写入 activation.dat，实测：新码可用、旧码被启动器拒绝（试用过期时弹激活窗不放行）",
+    "version":  "2.0.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v2.0.6/haochen_v2.0.6.zip",
+    "sha256":  "f056d2b7d902e9f6aada142103993059c8f111847644c17ba85e4b22fdabe43f",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n修复激活文件 BOM 问题：弹窗保存激活码原来写成带 BOM 的 UTF-8，启动器用正则 ^HC- 校验会匹配失败导致重启后判定未激活\r\n现在统一写成无 BOM（迁移旧文件时也去掉 BOM）",
     "force":  false
 }
