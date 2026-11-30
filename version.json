@@ -1,6 +1,9 @@
-{"notes":"常规优化与修复
-恢复更新弹窗的网盘按钮：update_info.json 重新带上 pan
-quark 两个字段（之前被我重写时丢了）
-更新包内现在会带上 update_info.json，客户装好第一次打开就有弹窗（之后每次启动都弹）
-新增 授权管理\\\\\\\\设置网盘链接.ps1：填好百度
-夸克链接后一条命令更新线上 version.json，不用重新打包","quark":"https://pan.quark.cn/s/f64e2d28ddf3","pan":"https://pan.baidu.com/s/11NdLH24RWLv43BkhMMEfEw?pwd=tfv3","name":"version.json","path":"version.json","sha":"d48c911b970d225444c80c3e6a4a2684f6b6019a","size":563,"url":"https://api.github.com/repos/jishangfc/haochen-update/contents/version.json?ref=main","html_url":"https://github.com/jishangfc/haochen-update/blob/main/version.json","git_url":"https://api.github.com/repos/jishangfc/haochen-update/git/blobs/d48c911b970d225444c80c3e6a4a2684f6b6019a","download_url":"https://raw.githubusercontent.com/jishangfc/haochen-update/main/version.json","type":"file","content":"ew0KICAgICJ2ZXJzaW9uIjogICIyLjAuOCIsDQogICAgInVybCI6ICAiaHR0\ncHM6Ly9naXRodWIuY29tL2ppc2hhbmdmYy9oYW9jaGVuLXVwZGF0ZS9yZWxl\nYXNlcy9kb3dubG9hZC92Mi4wLjgvaGFvY2hlbl92Mi4wLjguemlwIiwNCiAg\nICAic2hhMjU2IjogICI2MTQ5NGU1NTE1YmU0NWVkOWFmOWRhZDQ0MGU3MDk3\nNjc5NzIzODI3NWE0MDU1MGYxOTA2MjJkNTNiM2E1YmZmIiwNCiAgICAibm90\nZXMiOiAgIuW4uOinhOS8mOWMluS4juS/ruWkjVxyXG7nvZHnm5jkuIvovb3m\njInpkq7lt7LphY3nva7vvJrnmb7luqbnvZHnm5hcclxu5aS45YWL572R55uY\nIOS4pOS4quWIhuS6q+mTvuaOpeW3suWGmeWFpSB1cGRhdGVfaW5mby5qc29u\nIOS4jue6v+S4iiB2ZXJzaW9uLmpzb27vvIzlrqLmiLflvLnnqpfnm7TmjqXl\nj6/ngrkiLA0KICAgICJwYW4iOiAgImh0dHBzOi8vcGFuLmJhaWR1LmNvbS9z\nLzExTmRMSDI0UldsdjQzQmtoTU1FRmV3P3B3ZD10ZnYzIiwNCiAgICAicXVh\ncmsiOiAgImh0dHBzOi8vcGFuLnF1YXJrLmNuL3MvZjY0ZTJkMjhkZGYzIiwN\nCiAgICAiZm9yY2UiOiAgZmFsc2UNCn0=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/jishangfc/haochen-update/contents/version.json?ref=main","git":"https://api.github.com/repos/jishangfc/haochen-update/git/blobs/d48c911b970d225444c80c3e6a4a2684f6b6019a","html":"https://github.com/jishangfc/haochen-update/blob/main/version.json"}}
+{
+    "version":  "2.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v2.0.9/haochen_v2.0.9.zip",
+    "sha256":  "c838bb3a849818db2b5962c700141067714c1e893074c4cf91f3d917498a6174",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n启动器优化\r\n任务调度优化\r\n启动器、工作台脚本、剪辑流程(pipeline)三处统一验签\r\n试用记录改三处存放并检测时间回拨\r\n授权工具支持命令行发码：昊辰授权管理.exe --gen 机器码 天数",
+    "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
+    "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
+    "force":  false
+}
