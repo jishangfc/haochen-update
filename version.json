@@ -1,7 +1,9 @@
 {
-    "version":  "2.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v2.0.6/haochen_v2.0.6.zip",
-    "sha256":  "f056d2b7d902e9f6aada142103993059c8f111847644c17ba85e4b22fdabe43f",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n修复激活文件 BOM 问题：弹窗保存激活码原来写成带 BOM 的 UTF-8，启动器用正则 ^HC- 校验会匹配失败导致重启后判定未激活\r\n现在统一写成无 BOM（迁移旧文件时也去掉 BOM）",
+    "version":  "2.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v2.0.7/haochen_v2.0.7.zip",
+    "sha256":  "3bbea9b63632523c15caf4d99a000a17c25c183269218180605a6b780df419d7",
+    "notes":  "常规优化与修复\r\n恢复更新弹窗的网盘按钮：update_info.json 重新带上 pan\r\nquark 两个字段（之前被我重写时丢了）\r\n更新包内现在会带上 update_info.json，客户装好第一次打开就有弹窗（之后每次启动都弹）\r\n新增 授权管理\\设置网盘链接.ps1：填好百度\r\n夸克链接后一条命令更新线上 version.json，不用重新打包",
+    "pan":  "",
+    "quark":  "",
     "force":  false
 }
