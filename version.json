@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.17",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.17/haochen_v1.0.17.zip",
-    "sha256":  "6c4930481d56c522f92ddcfd58b0ffd13bea97689167d51793ef89a2e532afc6",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n渲染与合成优化\r\n新增成片曲线变速：每段按「起慢 0.9 倍 → 常速 → 末快 1.1 倍」三段曲线做时间重映射，单次编码完成，时长与帧数不变\r\n界面新增「曲线变速(成片)」开关（默认开启），幅度用 CURVE_AMP 可调\r\n曲线只对源长度超过 0.6 秒的片段启用，极短片段自动走均匀变速",
+    "version":  "1.0.18",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.18/haochen_v1.0.18.zip",
+    "sha256":  "bdbd3d3483c4e9f313ba148595c8f891fc3a43df7855e4bc232e506154d39e85",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n剪辑方案与镜头排布优化\r\n任务调度优化\r\n新增「字幕识别(画面优先)」模式：画面有硬字幕时用每镜 OCR 字幕合并成字幕条，画面没字幕就抽原声做 ASR\r\n字幕时间轴与自动分镜对齐：字幕比画面长按画面切、字幕比画面短按字幕切\r\n切好的每段作为「字幕分镜素材」参与选镜，且不再掐头去尾\r\n新增 pipeline\r\nsubmatch.py，勾选后跑任务自动在分析阶段后执行",
     "force":  false
 }
