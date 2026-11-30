@@ -1,8 +1,8 @@
 {
-    "version":  "2.0.10",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v2.0.10/haochen_v2.0.10.zip",
-    "sha256":  "2f7832d9a8273b726dbd3b470f5f97aa1bcec1823053183abdae452df0e10af7",
-    "notes":  "界面与操作流程优化\r\n完整性清单改为 RSA 签名：改 workbench.ps1、改清单都会被识破（原来是「改文件+改清单」就能绕过）\r\n启动时先验签清单再比文件哈希，失败直接拒绝启动并提示重新解压官方包",
+    "version":  "3.0.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v3.0.1/haochen_v3.0.1.zip",
+    "sha256":  "29c496db9685963878fb102efcb72c2fc1c4c6aff1b91c0c9be015ea79a59c32",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n新增服务端授权校验（免费方案）：启动时从 GitHub 拉签名授权名单 license.json，支持远程拉黑、按机器单独改到期日；断网自动用本地缓存，拉黑\r\n到期会硬拦截（不再被试用覆盖）\r\n新增 授权管理\\推送授权名单.bat：改 license_source.txt 后双击即可签名并推送，几秒生效",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
