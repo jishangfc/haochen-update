@@ -1,8 +1,8 @@
 {
-    "version":  "3.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v3.0.7/haochen_v3.0.7.zip",
-    "sha256":  "d01b74cc3983a44e506e76dc4358dedfae418eed44c4212380b4c5874e967dab",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n更新弹窗优化：检测到新版本时保持弹窗等用户自己关；已是最新版本时显示「6 秒后自动关闭」倒计时，6 秒内没点击就自动关闭，不再挡着用户",
+    "version":  "3.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v3.0.8/haochen_v3.0.8.zip",
+    "sha256":  "e8cbae5836d3314dad6b8464e3d251b1e912dc4dee5ad19766a4f060200e2dd1",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n配置文件去掉开发者本机路径：默认改用可移植写法（自动替换成客户安装目录），音色包路径默认为空\r\n首次使用界面自动识别硬件方案，不再写入固定档位",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
