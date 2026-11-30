@@ -1,8 +1,8 @@
 {
-    "version":  "3.0.10",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v3.0.10/haochen_v3.0.10.zip",
-    "sha256":  "a00c86d27d5b76839b08c1f5b5d97d6ef95d059f64948731f1ce14081c1adc1b",
-    "notes":  "常规优化与修复\r\n去掉程序内残留的开发者本机信息：license.py 自测块不再包含本机机器码与授权管理路径；打包统一使用干净版 workbench.json",
+    "version":  "4.0.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v4.0.1/haochen_v4.0.1.zip",
+    "sha256":  "b8392c08d1ede656e9514734fa4825334a7d6ce5469c4576fa09bd8318aaa8cd",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n启动器优化\r\n修复有时打不开软件：启动器拉起脚本后自身退出，原父进程校验拿不到父进程名即误判；现改为启动器给子进程打标记\r\n隐藏已废弃的克隆配音控件\r\n剪辑用 Python 改用平台自带",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
