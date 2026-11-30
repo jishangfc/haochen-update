@@ -1,8 +1,8 @@
 {
-    "version":  "3.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v3.0.8/haochen_v3.0.8.zip",
-    "sha256":  "e8cbae5836d3314dad6b8464e3d251b1e912dc4dee5ad19766a4f060200e2dd1",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n配置文件去掉开发者本机路径：默认改用可移植写法（自动替换成客户安装目录），音色包路径默认为空\r\n首次使用界面自动识别硬件方案，不再写入固定档位",
+    "version":  "3.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v3.0.9/haochen_v3.0.9.zip",
+    "sha256":  "6f0d83d487f7dccd7fa61d4fe1a72436f2d22accc7e9767a1a66de54fcc43f95",
+    "notes":  "常规优化与修复\r\n更新包内配置改为干净默认版：不含开发者本机路径，音色包留空由客户首次选择；画质档位不再固化，首次启动按客户硬件自动识别",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
