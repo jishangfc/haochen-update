@@ -1,8 +1,8 @@
 {
-    "version":  "2.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v2.0.9/haochen_v2.0.9.zip",
-    "sha256":  "c838bb3a849818db2b5962c700141067714c1e893074c4cf91f3d917498a6174",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n启动器优化\r\n任务调度优化\r\n启动器、工作台脚本、剪辑流程(pipeline)三处统一验签\r\n试用记录改三处存放并检测时间回拨\r\n授权工具支持命令行发码：昊辰授权管理.exe --gen 机器码 天数",
+    "version":  "2.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v2.0.10/haochen_v2.0.10.zip",
+    "sha256":  "2f7832d9a8273b726dbd3b470f5f97aa1bcec1823053183abdae452df0e10af7",
+    "notes":  "界面与操作流程优化\r\n完整性清单改为 RSA 签名：改 workbench.ps1、改清单都会被识破（原来是「改文件+改清单」就能绕过）\r\n启动时先验签清单再比文件哈希，失败直接拒绝启动并提示重新解压官方包",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
