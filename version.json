@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v2.0.2/haochen_v2.0.2.zip",
-    "sha256":  "13c5529d96730cec2a029680677b0e7e103fd4883a0a43f49c0a36f5723160c9",
-    "notes":  "界面与操作流程优化\r\n修复激活状态显示不一致：启动器读的是程序目录下的 activation.dat，工作台弹窗原来读 %APPDATA%，两处自然对不上\r\n现在统一读程序目录（旧 APPDATA 文件自动迁移），并把有效激活码放到位：启动画面将显示「授权至 2027-11-28」而不是「试用剩余 5 天」\r\n实测：把试用改成过期后启动器不再弹激活窗、直接启动",
+    "version":  "2.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v2.0.3/haochen_v2.0.3.zip",
+    "sha256":  "8e641f97d8efa75136f5f48cc9157b0ec9134f76532e84587aa965d3d4a2240d",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n新增脚本侧授权校验：与启动器同规则（激活有效或 7 天试用内），过期\r\n未激活直接弹提示并拒绝启动，堵住「直接运行 workbench.ps1 绕过启动器」的口子\r\n试用期防重置：最早试用起始日同时记到注册表，删 trial.dat 不再能重新计 7 天\r\n启动器 exe 未改动，老网盘包需重新上传才有这些防护",
     "force":  false
 }
