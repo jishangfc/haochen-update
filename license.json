@@ -1,7 +1,4 @@
-# 授权名单（改完运行 签名授权名单.ps1，会生成 license.json 并可直接推送）
-# 语法：
-#   grace 7                             断网宽限天数
-#   deny 3621-4429-e23a-76ac            拉黑某台机器
-#   exp  1111-2222-3333-4444 20271231   给某台机器单独设到期日
+# 测试：拉黑本机
 grace 7
-sig DEUz6TetyibzQ7_sGhUHQgZ1WJPUBw1FwpFahMDaWqwipNOhYnIM4N4NORWJmCKMvcmTFh7f9mOt0-Tg4Zox7kpVNVXeDjnedhVSkUAroO0HsL3zokLdvC0idUD3FRcmaZ-1DXyBcZJ4Qd0GlPpdzbLHwSruiHtN2chcteGCcAimWgnkP6_deRWgT29r40zpkYP8VzVZP6o0tuahXMuiMZv02j-pE89DNuTmxz6X6Mi-fJ25r7JxOXQMR6WINUbQGXMPJKsLGQscO9qHRznGRK1EpppZZZY_J_3KZY2eNjQ7XduLUfckx2chaSgbz0FqZq63BjOJKQvPCz-8YteR1Q
+deny 3621-4429-e23a-76ac
+sig kPl0e9IAMMHZLNtXgeKH-0AEKyE6UzNcyQVlcXnl2x-_YA16zd_dcjRxtqlkgAI5tjRzfxjaBLi2EvPb5Y0MyAEJgeVFKeroOF7jEy3ZfeDYTf9lhsep_rUTjc_E7FKgIEJvriaYlfz2K7kJn5bnuuXdQtWIK0mBpc4qrRyEh2LNt2IxgI2Yjp9P899zZLr8BzC3cj7ni6B-NXtFU5XD20rpw2VBAYFDOzS_TnXDNeCUXf-VI6Wb9ouQxRlApxGTAhGzHmOBtsFJZKdNe9thndlX8vDYCb2NU7wZp3KnqrGinr5U-Xjtb_TnQABdFpiZsFN_g9wJvFXr3J8Lop8AjA
