@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.21",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.21/haochen_v1.0.21.zip",
-    "sha256":  "c6c09829469f14a72643ff5ab0c6f46bda29c12a807a5254c2f298eaedb8cbc5",
-    "notes":  "资源更新\r\n字幕精修降本：每帧 OCR 完立刻删临时图、结束时清空 fine 目录，不再堆临时文件\r\n二分次数 4 改 3（精度 0.1 秒变约 0.2 秒，SUB_FINE_ITER 可调），相邻采样点小于 0.6 秒时不再调 OCR\r\n精修只在画面字幕路径生效，不会覆盖复用到的 ASR 字幕",
+    "version":  "1.0.22",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.22/haochen_v1.0.22.zip",
+    "sha256":  "78f81ce39b278aae288e445a622ffa1e5188658fca7bb8c95c551833f0a7f9c9",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n新增「用途一键设置（小白模式）」按钮（发布提示左边）：5 套方案，每套写清文案怎么准备、素材怎么准备、会自动设成什么\r\n电影解说有字幕、长原片无字幕、高配普通剪辑、老电脑求稳、混剪强消重\r\n一键设置并保存，下次打开软件自动恢复上次方案\r\n首次启动按内存+显卡自动匹配（跳过 Oray\r\nToDesk 虚拟显卡）",
     "force":  false
 }
