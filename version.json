@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.23",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.23/haochen_v1.0.23.zip",
-    "sha256":  "59e428a0efa73d9fca45db923a0265ed5a8739d348a877500dfe9436754d976f",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n所有按钮\r\n勾选框\r\n下拉框\r\n参数标签都加了鼠标悬停提示（功能说明+推荐用法），共 106 处，启动即加载\r\n状态栏每项都写清楚「干什么、什么时候用、和谁互斥」\r\n用途一键设置弹窗里的按钮也有提示",
+    "version":  "1.0.24",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.24/haochen_v1.0.24.zip",
+    "sha256":  "bd81a6f54b9537b96760b1dfe1e50cf41142416d0b8f0171361c3fa69739a48f",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n修正界面遮挡：状态栏「待处理\r\n完成\r\n失败」计数被「字幕识别(画面优先)\r\n字幕精修」勾选框压住，文字显示不全",
     "force":  false
 }
