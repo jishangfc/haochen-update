@@ -1,8 +1,8 @@
 {
-    "version":  "3.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v3.0.9/haochen_v3.0.9.zip",
-    "sha256":  "6f0d83d487f7dccd7fa61d4fe1a72436f2d22accc7e9767a1a66de54fcc43f95",
-    "notes":  "常规优化与修复\r\n更新包内配置改为干净默认版：不含开发者本机路径，音色包留空由客户首次选择；画质档位不再固化，首次启动按客户硬件自动识别",
+    "version":  "3.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v3.0.10/haochen_v3.0.10.zip",
+    "sha256":  "a00c86d27d5b76839b08c1f5b5d97d6ef95d059f64948731f1ce14081c1adc1b",
+    "notes":  "常规优化与修复\r\n去掉程序内残留的开发者本机信息：license.py 自测块不再包含本机机器码与授权管理路径；打包统一使用干净版 workbench.json",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
