@@ -1,8 +1,8 @@
 {
-    "version":  "3.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v3.0.6/haochen_v3.0.6.zip",
-    "sha256":  "24fdf730e583d1e6c54d6748f26bfd590b41370180acaffce354191611e6ff2a",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n新增云端授权服务器接入能力（可选）：程序目录放 server_url.txt 即走服务器校验，支持秒级封禁\r\n按机器改期；服务器不可达自动回落静态名单，不影响正版用户\r\n配套提供 授权管理\\服务器\\ 参考实现（单文件 Python，无需依赖），届时租个最低配云服务器即可上线",
+    "version":  "3.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v3.0.7/haochen_v3.0.7.zip",
+    "sha256":  "d01b74cc3983a44e506e76dc4358dedfae418eed44c4212380b4c5874e967dab",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n更新弹窗优化：检测到新版本时保持弹窗等用户自己关；已是最新版本时显示「6 秒后自动关闭」倒计时，6 秒内没点击就自动关闭，不再挡着用户",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
