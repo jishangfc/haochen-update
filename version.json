@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.13",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.13/haochen_v1.0.13.zip",
-    "sha256":  "b97705ea4fd9ee40bc5ebc83749d9105e8a594d5f151620cd01c9d8c337ace4d",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n新增/优化剪映工程导出\r\n新增：生成剪映工程可把未剪素材接到片尾（只影响草稿，不影响成片）\r\n界面互斥：运镜↔推近、平台转场↔转场强度、抹除↔排除含字镜头、竖屏锁画面比例、高精度锁变速与卡点\r\n新增：不勾选时下拉框自动变灰",
+    "version":  "1.0.14",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.14/haochen_v1.0.14.zip",
+    "sha256":  "f41900a639ea1559befee4e960b5c3817ccf0d8ff10da1b928d30fe5f2914256",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n修复启动报错：拖拽区 4 处调用参数错位（文案\r\n配音\r\n视频\r\nBGM 的「拖到这里」提示丢失）\r\n修复启动报错：标题联动事件在控件创建前绑定（标题改项目名失效）",
     "force":  false
 }
