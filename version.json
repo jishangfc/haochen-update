@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v2.0.1/haochen_v2.0.1.zip",
-    "sha256":  "d241c511a84d11b6726ac1ab976f5b57226f639b34a12375a8930449b5166cfa",
-    "notes":  "常规优化与修复\r\n版本号规则调整：从第 30 次更新起改为大版本号显示（30 次=2.0.1、31 次=2.0.2 … 39 次=2.0.10、40 次=3.0.1）\r\n本版内容与 1.0.26 相同（激活信息区），只是版本号进入 2.x",
+    "version":  "2.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v2.0.2/haochen_v2.0.2.zip",
+    "sha256":  "13c5529d96730cec2a029680677b0e7e103fd4883a0a43f49c0a36f5723160c9",
+    "notes":  "界面与操作流程优化\r\n修复激活状态显示不一致：启动器读的是程序目录下的 activation.dat，工作台弹窗原来读 %APPDATA%，两处自然对不上\r\n现在统一读程序目录（旧 APPDATA 文件自动迁移），并把有效激活码放到位：启动画面将显示「授权至 2027-11-28」而不是「试用剩余 5 天」\r\n实测：把试用改成过期后启动器不再弹激活窗、直接启动",
     "force":  false
 }
