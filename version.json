@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.15",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.15/haochen_v1.0.15.zip",
-    "sha256":  "ca8eb17f100fd2db24b7039ae4f799576819fe49e223f0f1bed6640c3a6820b6",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n新增/优化剪映工程导出\r\n任务调度优化\r\n删除「不匹配原声放片尾」（界面与流程一并去掉）\r\n片尾未剪素材改为分类排序：非原声先接、原声放最后，每段之间空 10 秒\r\n掐头去尾的小片段不再算未剪素材\r\n「片尾接未剪素材」与「生成剪映工程」联动，未勾选时自动变灰并取消",
+    "version":  "1.0.16",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.16/haochen_v1.0.16.zip",
+    "sha256":  "aade5c34461c34d31a167521cce21aa3fec1d3b572ba0cc229a5bd1382eb1f94",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n剪辑方案与镜头排布优化\r\n新增「不重复」档位：每个镜头只用一次，素材不够时自动改成每句一镜并用常规变速补足时长\r\n新增「影视解说(允许相邻)」开关：默认相邻镜头避开，影视解说才允许连续画面\r\n新增内置剪辑技能库 skills.py（不重复、不相邻、变速补足、静置切段、掐头去尾、倒放镜像），后续新选项卡可直接复用\r\n同一句内多段不再重复同一镜头",
     "force":  false
 }
