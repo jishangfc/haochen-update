@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.16",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.16/haochen_v1.0.16.zip",
-    "sha256":  "aade5c34461c34d31a167521cce21aa3fec1d3b572ba0cc229a5bd1382eb1f94",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n剪辑方案与镜头排布优化\r\n新增「不重复」档位：每个镜头只用一次，素材不够时自动改成每句一镜并用常规变速补足时长\r\n新增「影视解说(允许相邻)」开关：默认相邻镜头避开，影视解说才允许连续画面\r\n新增内置剪辑技能库 skills.py（不重复、不相邻、变速补足、静置切段、掐头去尾、倒放镜像），后续新选项卡可直接复用\r\n同一句内多段不再重复同一镜头",
+    "version":  "1.0.17",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.17/haochen_v1.0.17.zip",
+    "sha256":  "6c4930481d56c522f92ddcfd58b0ffd13bea97689167d51793ef89a2e532afc6",
+    "notes":  "界面与操作流程优化\r\n资源更新\r\n渲染与合成优化\r\n新增成片曲线变速：每段按「起慢 0.9 倍 → 常速 → 末快 1.1 倍」三段曲线做时间重映射，单次编码完成，时长与帧数不变\r\n界面新增「曲线变速(成片)」开关（默认开启），幅度用 CURVE_AMP 可调\r\n曲线只对源长度超过 0.6 秒的片段启用，极短片段自动走均匀变速",
     "force":  false
 }
