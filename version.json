@@ -1,9 +1,9 @@
 {
-  "version": "2.0.7",
-  "url": "https://github.com/jishangfc/haochen-update/releases/download/v2.0.7/haochen_v2.0.7.zip",
-  "sha256": "3bbea9b63632523c15caf4d99a000a17c25c183269218180605a6b780df419d7",
-  "notes": "常规优化与修复\r\n恢复更新弹窗的网盘按钮：update_info.json 重新带上 pan\r\nquark 两个字段（之前被我重写时丢了）\r\n更新包内现在会带上 update_info.json，客户装好第一次打开就有弹窗（之后每次启动都弹）\r\n新增 授权管理\\设置网盘链接.ps1：填好百度\r\n夸克链接后一条命令更新线上 version.json，不用重新打包",
-  "pan": "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
-  "quark": "https://pan.quark.cn/s/f64e2d28ddf3",
-  "force": false
+    "version":  "2.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v2.0.8/haochen_v2.0.8.zip",
+    "sha256":  "61494e5515be45ed9af9dad440e70976797238275a40550f190622d53b3a5bff",
+    "notes":  "常规优化与修复\r\n网盘下载按钮已配置：百度网盘\r\n夸克网盘 两个分享链接已写入 update_info.json 与线上 version.json，客户弹窗直接可点",
+    "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
+    "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
+    "force":  false
 }
