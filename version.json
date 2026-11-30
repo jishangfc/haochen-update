@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.20",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.20/haochen_v1.0.20.zip",
-    "sha256":  "3e18a28d7511deff439cae6586eae8b21e7bebd7e3a7fa5f4a8fd8c03a678b53",
-    "notes":  "资源更新\r\n任务调度优化\r\n新增模型常驻：每个任务开始就刷新 ASR(funasr)+OCR 常驻（默认 30 分钟自动过期），队列里后续任务直接吃热态，不再重复加载\r\n字幕识别优先复用本次任务已有的 ASR 结果，省一次完整转写（SUB_REUSE_ASR 可关）\r\n实测：funasr 冷 46.8s vs 热 3.7s",
+    "version":  "1.0.21",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v1.0.21/haochen_v1.0.21.zip",
+    "sha256":  "c6c09829469f14a72643ff5ab0c6f46bda29c12a807a5254c2f298eaedb8cbc5",
+    "notes":  "资源更新\r\n字幕精修降本：每帧 OCR 完立刻删临时图、结束时清空 fine 目录，不再堆临时文件\r\n二分次数 4 改 3（精度 0.1 秒变约 0.2 秒，SUB_FINE_ITER 可调），相邻采样点小于 0.6 秒时不再调 OCR\r\n精修只在画面字幕路径生效，不会覆盖复用到的 ASR 字幕",
     "force":  false
 }
