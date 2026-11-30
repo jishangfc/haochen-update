@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v2.0.4/haochen_v2.0.4.zip",
-    "sha256":  "260eb0fbf2011a982a044e6838f83f638f1cb22c017d895f3dc568fdcbcf400c",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n启动器优化\r\n新增父进程校验：直接运行 workbench.ps1 会被拒绝，只能通过启动器或安装器进入（实测：直接跑=拒绝，经启动器=放行）",
+    "version":  "2.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v2.0.5/haochen_v2.0.5.zip",
+    "sha256":  "5435c1b7c26f5b8c7025a472912c866a3f856f6c4d3591d37ab345fcb4eb1496",
+    "notes":  "资源更新\r\n启动器优化\r\n本机新码已写入 activation.dat，实测：新码可用、旧码被启动器拒绝（试用过期时弹激活窗不放行）",
     "force":  false
 }
