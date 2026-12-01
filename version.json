@@ -1,8 +1,8 @@
 {
-    "version":  "5.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v5.0.7/haochen_v5.0.7.zip",
-    "sha256":  "0c0aba034d62155a0cd7e827d018ad872b1e1c9b201ff8430dbd2ffa758bb714",
-    "notes":  "原声片段优化：原声一律不剪，画面改做不规则曲线变速（三段速度不同、总时长不变），既能保留完整原声又能消重\r\n原声片段按整段对齐原声时长，画面多出的部分自动裁掉，不会出现音画不同步",
+    "version":  "5.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v5.0.8/haochen_v5.0.8.zip",
+    "sha256":  "8fda42be10335ef59abe5cf9d6dbe0115ea3b37ae7e750f0faab726fb09eee39",
+    "notes":  "新增「记住上次设置」：所有勾选框、下拉框的选择，以及窗口的位置和大小，关闭时自动保存，下次打开自动恢复（工作台的「用途一键设置」恢复后再套用你的手动调整）\r\n「添加文件夹」时默认打开上次用的素材目录，不用每次从头找\r\n修复最小化后点任务栏打不开：改用标准窗口消息循环，最小化/还原、多个窗口切换都正常",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
