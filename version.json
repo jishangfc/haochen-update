@@ -1,8 +1,8 @@
 {
-    "version":  "4.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v4.0.1/haochen_v4.0.1.zip",
-    "sha256":  "b8392c08d1ede656e9514734fa4825334a7d6ce5469c4576fa09bd8318aaa8cd",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n启动器优化\r\n修复有时打不开软件：启动器拉起脚本后自身退出，原父进程校验拿不到父进程名即误判；现改为启动器给子进程打标记\r\n隐藏已废弃的克隆配音控件\r\n剪辑用 Python 改用平台自带",
+    "version":  "4.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v4.0.2/haochen_v4.0.2.zip",
+    "sha256":  "a170da64a3fded5bf43df581fdf839eae853d1dd12cdf97dc7e4e1e669d62347",
+    "notes":  "资源更新\r\n启动器优化\r\n启动器自动拉起本地 AI 平台：双击 昊辰超级智剪.exe 即可正常使用（不用再找 启动软件.bat）\r\n启动器同时注入启动标记，修复偶发“非允许启动”误判",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
