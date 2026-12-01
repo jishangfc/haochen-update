@@ -1,8 +1,8 @@
 {
-    "version":  "5.0.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v5.0.5/haochen_v5.0.5.zip",
-    "sha256":  "7fee8410167afbab6cd14542553256e9fe841b6bff9074aeee0136a41575f392",
-    "notes":  "修复批量剪辑在「剪辑方案 + 字幕」这一步失败的问题（提示找不到内部模块 / 变量未赋值），现在能正常生成剪辑方案与字幕",
+    "version":  "5.0.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v5.0.6/haochen_v5.0.6.zip",
+    "sha256":  "044672195851bf5facb546f463b62cf6f800f7b37e84e2eeae25af94b6672b1d",
+    "notes":  "技能库新增：原声分镜片段不裁剪首尾（开启「原声智能剪辑」时，分镜不再掐头去尾，原声保留完整，说话的开头结尾不会被切掉）\r\n「原声智能剪辑」旁边的下拉框默认改为「不限制」，需要压短可自己选每段≤4秒",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
