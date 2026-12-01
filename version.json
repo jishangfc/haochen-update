@@ -1,8 +1,8 @@
 {
-    "version":  "5.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v5.0.1/haochen_v5.0.1.zip",
-    "sha256":  "f511711668cfb0a7567457046b3ad4ff9805f43223c522e1ae9ddbc99fa30f6a",
-    "notes":  "「去重」默认改为「不重复」：打开软件就是这个档位，每段素材只用一次；五个「用途一键设置」方案也统一按不重复走（需要放宽可在下拉框自己改）",
+    "version":  "5.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v5.0.2/haochen_v5.0.2.zip",
+    "sha256":  "93b84c34e586f60c701ce5831a0725620762e1d4c2f3e721a2ab532fdfebebd3",
+    "notes":  "新增「分镜去首尾」下拉（在窗口置顶左边）：关 / 轻 0.10 秒 / 标准 0.20 秒（默认）/ 深 0.25 秒，用来掐掉每个镜头开头结尾的碎画面，避免带上上一句的口型和尾巴\r\n新增控件的鼠标悬停提示（鼠标停在文字上就能看到说明）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
