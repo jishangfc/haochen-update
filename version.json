@@ -1,8 +1,8 @@
 {
-    "version":  "5.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v5.0.9/haochen_v5.0.9.zip",
-    "sha256":  "a07a8e20060810c5d17eb6a33b8cdcde67d49f0265a0cdcf0ae3500de27dbaec",
-    "notes":  "新增「清除记忆」按钮（在环境自检右边）：一键清掉软件记住的东西——勾选框与下拉框选择、窗口位置、上次素材目录、剪映草稿目录记录；任务和成片不受影响\r\n清除后会提示，重启软件即恢复默认设置",
+    "version":  "5.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v5.0.10/haochen_v5.0.10.zip",
+    "sha256":  "e559921c956ab7c53a859d585d9ddb0e4e5ac8f89a18db083b5d076ab82606c1",
+    "notes":  "修复状态栏按钮被遮挡：「生成剪映工程」「剪映目录」「片尾接未剪素材」等控件重新排布，全部可见可点",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
