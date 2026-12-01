@@ -1,8 +1,8 @@
 {
-    "version":  "4.0.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v4.0.5/haochen_v4.0.5.zip",
-    "sha256":  "6cd6c75f43d78e98a1baf5589c6f1db9557fe8bbd4f897f0de7f0873ac7783e5",
-    "notes":  "右侧「执行监视」面板视觉优化：状态灯与进度更清楚，装饰格自适应窗口高度",
+    "version":  "4.0.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v4.0.6/haochen_v4.0.6.zip",
+    "sha256":  "eedb8e13987b5c6282677a3dbd20a43c86f72cad74c3ab962cfde27bc6881de3",
+    "notes":  "右侧「执行监视」直接合并进软件界面，不再弹出单独的运行窗口（以后只开一个窗口）\r\n升级依然是一键云端升级：启动弹窗点「在线下载并安装」即可",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
