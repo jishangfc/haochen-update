@@ -1,8 +1,8 @@
 {
-    "version":  "4.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v4.0.3/haochen_v4.0.3.zip",
-    "sha256":  "81f77b6e6600a4f58606803925cee3ae42b4dddb4a873dbd88e7a6c77338e187",
-    "notes":  "界面与操作流程优化\r\n资源更新\r\n新增「窗口置顶」勾选：在添加文件夹那一行右侧，勾上后软件窗口始终显示在最前；设置会记住，下次打开自动生效",
+    "version":  "4.0.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v4.0.4/haochen_v4.0.4.zip",
+    "sha256":  "5c5eca9d88cc9a9cab7a032315d8ddec3acdc349814471445ec89f870d4fd107",
+    "notes":  "新增右侧「执行监视」面板：平台状态、任务进度、执行流水一屏可见，界面更有科技感\r\n修复部分电脑第一次启动时闪退（首次运行、尚未生成配置时）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
