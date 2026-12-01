@@ -1,8 +1,8 @@
 {
-    "version":  "6.0.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.5/haochen_v6.0.5.zip",
-    "sha256":  "785d952cc0d10cd894781e557c25f278d64d719896fbc412fb282c29caa074a7",
-    "notes":  "带货混剪改为「行式素材 + 功能卡」：拖视频进素材框，空白处新建一行、拖到已有行则追加；一行可放 1 个或多个视频，一行就是一个任务；点「＋新建行」也能加行\r\n四张功能卡一键入队：② 直播带货视频 ③ 多商品混剪整片 ④ 高光片段剪辑 ⑤ 统一音色重配；入队后这一行会显示任务状态，可以继续加任务，不锁其它按钮\r\n文案不再手写：任务会自动用配音或原声做语音识别，生成文案再剪辑；统一音色会用系统音色合成配音（音色/语速可设）",
+    "version":  "6.0.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.6/haochen_v6.0.6.zip",
+    "sha256":  "ea2898843ddfaa82f71ba9249ef17341933eb49c76814e3905b3069523b8b9d7",
+    "notes":  "带货混剪表格升级：新增「带货文案」列（双击可上传 TXT 或直接粘贴）、「原创配音」列（双击上传 WAV，留空=AI 自动）、「功能」列（双击四选一，选中即锁其它三项）、行首勾选框\r\n底部新增「全部加入队列」「自定义加入」「音色设置」；表格下方列出四个功能的说明和推荐用法，鼠标停在列名上也会显示同样说明",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
