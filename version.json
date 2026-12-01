@@ -1,8 +1,8 @@
 {
-    "version":  "5.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v5.0.4/haochen_v5.0.4.zip",
-    "sha256":  "12db5fd180705c582e811ad9288a691a66135956c28f3241565112f48d294872",
-    "notes":  "修复「升级日志」窗口里所有版本挤成一坨：日志文件换行统一，查看窗口也做了兼容处理，现在按版本分行显示",
+    "version":  "5.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v5.0.5/haochen_v5.0.5.zip",
+    "sha256":  "7fee8410167afbab6cd14542553256e9fe841b6bff9074aeee0136a41575f392",
+    "notes":  "修复批量剪辑在「剪辑方案 + 字幕」这一步失败的问题（提示找不到内部模块 / 变量未赋值），现在能正常生成剪辑方案与字幕",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
