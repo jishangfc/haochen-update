@@ -1,8 +1,8 @@
 {
-    "version":  "6.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.2/haochen_v6.0.2.zip",
-    "sha256":  "85344aed6b07fbc1bca658548086d1108fa06b8b83dbb4bd4df3ac57d3b5470e",
-    "notes":  "调整选项卡顺序为：批量文件夹 → 单个文件（项目制） → 带货混剪 → 文本",
+    "version":  "6.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.3/haochen_v6.0.3.zip",
+    "sha256":  "3caa27a749e86f9624563446eae2f6628a6f0e35ca921f0803e3fdc085f50343",
+    "notes":  "带货混剪页按带货场景重做：三种模式可选——① 原声高光混剪（原声一句不剪、画面曲线变速消重）② AI 重写文案 + 重新配音（解说式）③ 直播高光剪辑（气口收紧、曲线变速、高光前置）\r\n页内可选素材视频（多个）、文案（可先用 AI 重写）、配音、BGM，参数区含跳过有面部镜头/竖屏/烧录字幕/加入BGM/掐首尾/消重/画面曲线变速",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
