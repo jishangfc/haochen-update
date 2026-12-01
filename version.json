@@ -1,8 +1,8 @@
 {
-    "version":  "4.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v4.0.4/haochen_v4.0.4.zip",
-    "sha256":  "5c5eca9d88cc9a9cab7a032315d8ddec3acdc349814471445ec89f870d4fd107",
-    "notes":  "新增右侧「执行监视」面板：平台状态、任务进度、执行流水一屏可见，界面更有科技感\r\n修复部分电脑第一次启动时闪退（首次运行、尚未生成配置时）",
+    "version":  "4.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v4.0.5/haochen_v4.0.5.zip",
+    "sha256":  "6cd6c75f43d78e98a1baf5589c6f1db9557fe8bbd4f897f0de7f0873ac7783e5",
+    "notes":  "右侧「执行监视」面板视觉优化：状态灯与进度更清楚，装饰格自适应窗口高度",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
