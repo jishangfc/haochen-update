@@ -1,8 +1,8 @@
 {
-    "version":  "4.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v4.0.7/haochen_v4.0.7.zip",
-    "sha256":  "0fb439cc031c8d13ca767a6951c222887779ab099cdd347ee93338635759623f",
-    "notes":  "修复打开软件后像卡住/死机：启动瞬间不再联网检查更新，界面秒开；后台加载 AI 平台时自动降速，不影响电脑操作\r\n更新弹窗新增「本地升级（选择升级包 zip）」：从网盘下载的升级包，直接在软件里选文件即可安装\r\n已是最新版本时，弹窗不再显示比当前更低的版本号",
+    "version":  "4.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v4.0.8/haochen_v4.0.8.zip",
+    "sha256":  "05705439f787321789a40f136bb34d99de8814789a865365ca07868cf72fae95",
+    "notes":  "修复偶发「操作出错」弹窗（更新检查时机不当引起，会连续弹出且关不掉）——现在检查更新只跑一次，不再报错",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
