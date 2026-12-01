@@ -1,8 +1,8 @@
 {
-    "version":  "6.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.4/haochen_v6.0.4.zip",
-    "sha256":  "965859f4bac4d48bd1b9f3531c0aa013bef56b02e5230bb16d3b75974825c24a",
-    "notes":  "带货混剪改为工作流排版：① 素材（N 视频/N 文案）→ ② 内部分镜（系统自动，隐藏）→ ③ 高光片段（自动提取）→ ④ 读取文案（AI 分析/重写）→ ⑤ 分镜标记 → ⑥ 出片方案三选一\r\n出片方案：A 不改声音（原声不剪+剪辑消重）；B 统一音色重新配音导出；C 按商品信息 1:1 重写文案后出片；B/C 新增「音色设置」（音色列表/语速/试听）",
+    "version":  "6.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.5/haochen_v6.0.5.zip",
+    "sha256":  "785d952cc0d10cd894781e557c25f278d64d719896fbc412fb282c29caa074a7",
+    "notes":  "带货混剪改为「行式素材 + 功能卡」：拖视频进素材框，空白处新建一行、拖到已有行则追加；一行可放 1 个或多个视频，一行就是一个任务；点「＋新建行」也能加行\r\n四张功能卡一键入队：② 直播带货视频 ③ 多商品混剪整片 ④ 高光片段剪辑 ⑤ 统一音色重配；入队后这一行会显示任务状态，可以继续加任务，不锁其它按钮\r\n文案不再手写：任务会自动用配音或原声做语音识别，生成文案再剪辑；统一音色会用系统音色合成配音（音色/语速可设）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
