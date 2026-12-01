@@ -1,8 +1,8 @@
 {
-    "version":  "4.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v4.0.8/haochen_v4.0.8.zip",
-    "sha256":  "05705439f787321789a40f136bb34d99de8814789a865365ca07868cf72fae95",
-    "notes":  "修复偶发「操作出错」弹窗（更新检查时机不当引起，会连续弹出且关不掉）——现在检查更新只跑一次，不再报错",
+    "version":  "4.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v4.0.9/haochen_v4.0.9.zip",
+    "sha256":  "28c7954885b467d86541da9122ecc30c6e5f1ef79f1f83af659452e133f37e06",
+    "notes":  "更新弹窗排版修正：按钮不再重叠挤压，四个升级入口排列清楚\r\n去掉更新说明整段被选中时的蓝底，看着更干净",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
