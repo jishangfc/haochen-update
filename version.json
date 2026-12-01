@@ -1,8 +1,8 @@
 {
-    "version":  "6.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.6/haochen_v6.0.6.zip",
-    "sha256":  "ea2898843ddfaa82f71ba9249ef17341933eb49c76814e3905b3069523b8b9d7",
-    "notes":  "带货混剪表格升级：新增「带货文案」列（双击可上传 TXT 或直接粘贴）、「原创配音」列（双击上传 WAV，留空=AI 自动）、「功能」列（双击四选一，选中即锁其它三项）、行首勾选框\r\n底部新增「全部加入队列」「自定义加入」「音色设置」；表格下方列出四个功能的说明和推荐用法，鼠标停在列名上也会显示同样说明",
+    "version":  "6.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.7/haochen_v6.0.7.zip",
+    "sha256":  "53fd0519bfe15823f35436294457b97888f11c49ffb943280b53c15c31398a3f",
+    "notes":  "带货表格改为「四个功能单选框」：②直播带货 ③多商品混剪 ④高光片段 ⑤统一音色 各占一列，一行只能选一个，选中后其余三列立即变灰、不可再选\r\n按功能自动灰掉不需要的列：选②或④（原声类）时「带货文案」「原创配音」两列变灰；选③时配音列灰；选⑤时两列可用",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
