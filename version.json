@@ -1,8 +1,8 @@
 {
-    "version":  "4.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v4.0.6/haochen_v4.0.6.zip",
-    "sha256":  "eedb8e13987b5c6282677a3dbd20a43c86f72cad74c3ab962cfde27bc6881de3",
-    "notes":  "右侧「执行监视」直接合并进软件界面，不再弹出单独的运行窗口（以后只开一个窗口）\r\n升级依然是一键云端升级：启动弹窗点「在线下载并安装」即可",
+    "version":  "4.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v4.0.7/haochen_v4.0.7.zip",
+    "sha256":  "0fb439cc031c8d13ca767a6951c222887779ab099cdd347ee93338635759623f",
+    "notes":  "修复打开软件后像卡住/死机：启动瞬间不再联网检查更新，界面秒开；后台加载 AI 平台时自动降速，不影响电脑操作\r\n更新弹窗新增「本地升级（选择升级包 zip）」：从网盘下载的升级包，直接在软件里选文件即可安装\r\n已是最新版本时，弹窗不再显示比当前更低的版本号",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
