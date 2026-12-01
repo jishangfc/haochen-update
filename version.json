@@ -1,8 +1,8 @@
 {
-    "version":  "5.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v5.0.3/haochen_v5.0.3.zip",
-    "sha256":  "dbe631c1cbeec3c6ef94ecee9d958ea2ea401e8dd18ebc2c684ca882805ab01f",
-    "notes":  "环境自检更新：去掉已下线功能的检测项（不再提示缺少外部配音环境），改为检查平台自带运行环境；新增 ffprobe 检查，配音能力改按平台在线状态判断\r\n自检结果现在没有误报，全部通过会直接提示「可以正常剪辑」",
+    "version":  "5.0.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v5.0.4/haochen_v5.0.4.zip",
+    "sha256":  "12db5fd180705c582e811ad9288a691a66135956c28f3241565112f48d294872",
+    "notes":  "修复「升级日志」窗口里所有版本挤成一坨：日志文件换行统一，查看窗口也做了兼容处理，现在按版本分行显示",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
