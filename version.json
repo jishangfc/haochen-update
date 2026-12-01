@@ -1,8 +1,8 @@
 {
-    "version":  "5.0.10",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v5.0.10/haochen_v5.0.10.zip",
-    "sha256":  "e559921c956ab7c53a859d585d9ddb0e4e5ac8f89a18db083b5d076ab82606c1",
-    "notes":  "修复状态栏按钮被遮挡：「生成剪映工程」「剪映目录」「片尾接未剪素材」等控件重新排布，全部可见可点",
+    "version":  "6.0.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.1/haochen_v6.0.1.zip",
+    "sha256":  "cf552acd7984e3938a82e8b88af679fd9856feb3b9aacab7226e905644a71189",
+    "notes":  "新增「带货混剪」选项卡（在单个文件项目制左边）：一条文案 + 一个带货视频，选好素材点「加入带货队列」即可，走和项目制同一条流水线、同一套消重技能\r\n带货页内置带货参数：跳过有面部镜头、每镜只用一次（不重复）、碎剪中、掐首尾 0.20~0.28，可在页内直接改；配音/BGM 不填会自动配",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
