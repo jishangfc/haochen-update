@@ -1,8 +1,8 @@
 {
-    "version":  "6.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.1/haochen_v6.0.1.zip",
-    "sha256":  "cf552acd7984e3938a82e8b88af679fd9856feb3b9aacab7226e905644a71189",
-    "notes":  "新增「带货混剪」选项卡（在单个文件项目制左边）：一条文案 + 一个带货视频，选好素材点「加入带货队列」即可，走和项目制同一条流水线、同一套消重技能\r\n带货页内置带货参数：跳过有面部镜头、每镜只用一次（不重复）、碎剪中、掐首尾 0.20~0.28，可在页内直接改；配音/BGM 不填会自动配",
+    "version":  "6.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.2/haochen_v6.0.2.zip",
+    "sha256":  "85344aed6b07fbc1bca658548086d1108fa06b8b83dbb4bd4df3ac57d3b5470e",
+    "notes":  "调整选项卡顺序为：批量文件夹 → 单个文件（项目制） → 带货混剪 → 文本",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
