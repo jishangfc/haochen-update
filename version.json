@@ -1,8 +1,8 @@
 {
-    "version":  "4.0.10",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v4.0.10/haochen_v4.0.10.zip",
-    "sha256":  "4acbc611d2c571d91b1910e46c657593144ea28b4dcacaae5a2c709a67334b4d",
-    "notes":  "修复拖入素材文件夹时界面卡死：拖放改为延后处理，缺件检查改成一次扫描，拖完立刻可用\r\n入队后不再自动开跑，改成「已入队 N 个，点开始队列开始」，避免误触后一堆任务自己跑起来",
+    "version":  "5.0.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v5.0.1/haochen_v5.0.1.zip",
+    "sha256":  "f511711668cfb0a7567457046b3ad4ff9805f43223c522e1ae9ddbc99fa30f6a",
+    "notes":  "「去重」默认改为「不重复」：打开软件就是这个档位，每段素材只用一次；五个「用途一键设置」方案也统一按不重复走（需要放宽可在下拉框自己改）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
