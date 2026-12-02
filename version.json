@@ -1,8 +1,8 @@
 {
-    "version":  "6.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.8/haochen_v6.0.8.zip",
-    "sha256":  "e6e5a519e3cd35dad9bec1c5ba4f0af9848f05130bb1dc3e5ea54da53665bf0e",
-    "notes":  "统一音色接入「克隆音色」：表格里选⑤统一音色后，点「音色库」选一个带货音色，出片时会自动用这个音色把文案读成配音（不是机械合成音）\r\n音色库支持试听、支持上传自己的参考音色（10~30 秒人声），上传后自动识别文字\r\n修复平台插件启动环境：启动器启动平台时补上 sox 等工具路径，配音/克隆/人声分离类插件才能正常加载",
+    "version":  "6.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.9/haochen_v6.0.9.zip",
+    "sha256":  "995cfc7890b2531b47f4c02cf6c0ef47f2ed4a4dc4a507d3a38e7f18b718814c",
+    "notes":  "统一音色接克隆：选⑤统一音色后点「音色库」挑一个带货音色，出片时自动用这个音色朗读（实测：牙刷女声A 读 212 字 → 32.9 秒配音，ASR 回测文字一致）\r\n音色库支持试听、支持上传自己的参考音色并自动识别文字\r\n修复打包步骤在没配 BGM 时报错的问题（整条任务从此能跑完）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
