@@ -1,8 +1,8 @@
 {
-    "version":  "11.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v11.0.2/haochen_v11.0.2.zip",
-    "sha256":  "dcb315733261cbbf2a74dba3c481f78f959ec569e927bc5f76c4860e82820112",
-    "notes":  "修复「文本」页放大后盖住右侧运行监控面板、右下角出现突兀黑块的问题：放大时窗口宽度会自动避开监控面板，不再重叠",
+    "version":  "11.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v11.0.3/haochen_v11.0.3.zip",
+    "sha256":  "c332aeb32e6c74d117ae576cb3b6e4bb410098cf0261f03fffe1970c4355aa41",
+    "notes":  "音色库修复：音色列表恢复成一行一个，名称/类型/参考文本分列显示，鼠标点一行就能看清是哪个声音\r\n新增「导入外部音色…」：选自己的录音或视频里的声音，导入时自动裁到 15 秒内（克隆参考音最多 15 秒），并自动识别参考文本\r\n新增「裁剪音频…」：对任意音色按秒裁剪（带试听），可裁出 5~15 秒的干净片段另存为新音色，音色库可以越攒越多",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
