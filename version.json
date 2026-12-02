@@ -1,8 +1,8 @@
 {
-    "version":  "6.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.7/haochen_v6.0.7.zip",
-    "sha256":  "53fd0519bfe15823f35436294457b97888f11c49ffb943280b53c15c31398a3f",
-    "notes":  "带货表格改为「四个功能单选框」：②直播带货 ③多商品混剪 ④高光片段 ⑤统一音色 各占一列，一行只能选一个，选中后其余三列立即变灰、不可再选\r\n按功能自动灰掉不需要的列：选②或④（原声类）时「带货文案」「原创配音」两列变灰；选③时配音列灰；选⑤时两列可用",
+    "version":  "6.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.8/haochen_v6.0.8.zip",
+    "sha256":  "e6e5a519e3cd35dad9bec1c5ba4f0af9848f05130bb1dc3e5ea54da53665bf0e",
+    "notes":  "统一音色接入「克隆音色」：表格里选⑤统一音色后，点「音色库」选一个带货音色，出片时会自动用这个音色把文案读成配音（不是机械合成音）\r\n音色库支持试听、支持上传自己的参考音色（10~30 秒人声），上传后自动识别文字\r\n修复平台插件启动环境：启动器启动平台时补上 sox 等工具路径，配音/克隆/人声分离类插件才能正常加载",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
