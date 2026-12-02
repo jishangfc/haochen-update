@@ -1,8 +1,8 @@
 {
-    "version":  "8.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v8.0.9/haochen_v8.0.9.zip",
-    "sha256":  "1ba951c51d92e0906d8cb26ffc8bf189f89bb41b39586e920e02532777c2bf2e",
-    "notes":  "修复带货页「添加视频…」「从剪贴板…」和拖拽无效的问题：判断文件扩展名时用的是整条路径去匹配，导致视频文件被当成\"不是视频\"直接忽略（只有选文件夹才正常）——已改成按扩展名判断，现在三种方式都能加视频了",
+    "version":  "8.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v8.0.10/haochen_v8.0.10.zip",
+    "sha256":  "3029783254731bd33e8ced5cee7c9b96c1f86aa9b39920d13ff48b78aff53f48",
+    "notes":  "带货表格在「原创配音」右边新增 BGM 列：拖文件夹进来会自动采集——BGM 单独放在名为 BGM / 背景音乐 / 音乐 的子文件夹里（也支持根目录里除配音外的音频），配音和文案取唯一那一个，视频可一个或多个\r\n双击 BGM 单元格也能单独指定音乐文件；入队时会带上这条音乐\r\n调整了列宽，视频文件名 / 无字幕 / AI去水印 / 各功能列 / 状态的标题不再被截断",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
