@@ -1,8 +1,8 @@
 {
-    "version":  "8.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v8.0.1/haochen_v8.0.1.zip",
-    "sha256":  "57479e48d0f4a430340d88c0581cf29e20c6ca57951699d8478ace0c5bc5faff",
-    "notes":  "带货表格拖拽重做：拖视频进来会问「单个任务 / 多个任务」——单个就把这些视频混剪成一条，多个就每个视频单独一个任务；只显示文件名，不再显示长路径\r\n拖文件夹按目录分组：一个任务可以包含多个根目录，单元格显示「目录A(3) ｜ 目录B(2)」，双击该单元格可展开看这一行到底有哪些文件\r\n拖非视频文件不会新建任务：有选中行就归类进去（wav→配音、txt→文案），没有行会提示「请先拖入视频或先新建行」；文案/配音可以后拖，顺序随意",
+    "version":  "8.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v8.0.2/haochen_v8.0.2.zip",
+    "sha256":  "5091486fcfae2b101b7b2524404b9009f0a7df880121e3140e0e9cbe45092af2",
+    "notes":  "带货表格：视频数 / 视频文件名 / 无字幕 / AI去水印 四列并排在一起并加了淡蓝底色，下面的任务行也是同色，一眼能看出是「素材信息区」\r\n原创配音列跟带货文案列一起排在后面\r\n拖拽改成独立函数并重新挂载事件（含拖到表格空白处 / 拖到行上 / 拖文件夹），文件夹会像批量页一样自动识别里面的文案 TXT 和配音 WAV 填进对应列，缺的留空自己再拖\r\n新增「添加视频…」按钮：万一系统拖拽失灵，可以直接选文件建任务",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
