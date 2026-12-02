@@ -1,8 +1,8 @@
 {
-    "version":  "11.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v11.0.7/haochen_v11.0.7.zip",
-    "sha256":  "06159f8aac3af001f255821874bae841f6dec80f52196d327defbcdf1012600c",
-    "notes":  "剪辑失败自动写原因：任务失败时会在素材所在文件夹生成「剪辑失败原因_任务名.txt」，写着时间、退出码和最后几十行日志，发给售后就能快速定位\r\n队列按钮区新增「清除已完成」：一键清掉已完成的任务，失败和待跑的都留着，修好问题后点开始队列即可重试\r\n队列收尾更干脆：空了或只剩失败任务时直接结束，不再空转等待",
+    "version":  "11.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v11.0.8/haochen_v11.0.8.zip",
+    "sha256":  "5a18738cdcfd011bbba8f31d0b34e478ec805cdc225c25003f1715c7e23c77c7",
+    "notes":  "修复自定义音色克隆卡住的问题：参考文本为空时会造成克隆异常（很慢或没声音）。现在导入音色若没识别出文字会明确提醒；克隆前也会自动识别参考音频、仍失败就直接提示而不是干等\r\n克隆过程加了进度记录（素材任务目录里的 clone_progress.log）和每段超时重试，不会再\"看起来卡死\"\r\n音色库文件读写加固，避免音色列表变成一条",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
