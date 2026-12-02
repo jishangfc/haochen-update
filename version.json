@@ -1,8 +1,8 @@
 {
-    "version":  "8.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v8.0.3/haochen_v8.0.3.zip",
-    "sha256":  "8ec2f9ade4804c995755df15b1a3ae9cdcf405e9f5f02253a0d141e3e08f33e7",
-    "notes":  "带货表格上方新增一条浅蓝色「拖放条」：把视频或文件夹拖到这一条就能建任务（这条用的是和批量页同样的拖放控件，实测可用）；点这一条等于点「添加视频…」\r\n表格本身也保留了拖放，另外整个窗口在带货页时也能接拖放，三重保障",
+    "version":  "8.0.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v8.0.4/haochen_v8.0.4.zip",
+    "sha256":  "4e50d48cd8ad3af4a80c7ccdd6d4c66ca3c5a1128b2d98b87eec26f407b019cb",
+    "notes":  "修复拖放失效：软件如果以「管理员身份」运行，Windows 会禁止从资源管理器往软件里拖文件（系统安全限制），现在启动时会自动检测，并在带货页顶部的拖放条上提示；请用普通方式（双击图标）打开软件，拖放就正常了\r\n拖放条提示文字会说明当前状态；点这一条也能直接选文件，不受权限影响",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
