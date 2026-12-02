@@ -1,8 +1,8 @@
 {
-    "version":  "9.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.8/haochen_v9.0.8.zip",
-    "sha256":  "1aab940be637d10a61719ddde7d3aebd90656e67e85f08e941cea82eb2fad6f6",
-    "notes":  "修复勾选「生成剪映工程」后没有导出草稿的问题：之前找工程文件的位置写错、模板名写死、草稿目录未配置时会直接跳过；现在会依次尝试常见位置、自动挑选可用模板、自动识别剪映草稿目录\r\n生成的草稿信息更完整（继承模板结构），剪映打开后能稳定看到工程，不再出现\"生成了但列表里没有\"",
+    "version":  "9.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.9/haochen_v9.0.9.zip",
+    "sha256":  "8e6ce0b5c0ac299d577a71a49a13f9c0c6c4a9ddb55850db7791faf840b802e4",
+    "notes":  "修复剪映工程里画面偏到一边、左半边黑的问题：模板自带的动画/转场会被带进每一个片段，已全部清理；同时补上新版剪映必需的等比缩放参数，取景按画面居中还原",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
