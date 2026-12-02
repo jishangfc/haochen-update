@@ -1,8 +1,8 @@
 {
-    "version":  "7.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v7.0.6/haochen_v7.0.6.zip",
-    "sha256":  "e66332c9ae25853615d58f633878ed4012d8f4172692abf775e5ba9eef47f03a",
-    "notes":  "「字幕识别(画面优先)」改名为「影视解说二创模式」，挪到「融帧」按钮右边，并写明\"素材需带字幕\"\r\n该模式逻辑升级：画面有硬字幕的镜头按字幕切；没有字幕的镜头单独抽这段音频做识别补上文字，让每个分镜都有文字分类，下一环挑画面更准\r\n互锁保护：勾上后自动锁掉并取消「原声智能剪辑 / 卡点 / 高精度音画同步 / 带货混剪」，避免设置冲突导致异常",
+    "version":  "7.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v7.0.7/haochen_v7.0.7.zip",
+    "sha256":  "864d1d2d8e193595d513f170374db9bcff45e1dd2890f6b46e6608b314e28f57",
+    "notes":  "「影视解说二创模式」的说明文字直接写在勾选框上（素材需带字幕，无字幕片段自动识别补上），鼠标停上去还会弹出更详细的说明，不再额外占一行",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
