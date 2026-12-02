@@ -1,8 +1,8 @@
 {
-    "version":  "8.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v8.0.7/haochen_v8.0.7.zip",
-    "sha256":  "816d734b6c2958fe4fc83ff7564c2ab12902cb5096bd191931b5af042a741acb",
-    "notes":  "修复带货页「添加视频…」按钮报错（不能对 Null 值表达式调用方法）：拖放和按钮两条路的数据取值不一样，已兼容\r\n管理员权限运行时顶部提示改为：点这一条或「添加视频…」选文件即可（Windows 禁止高权限窗口接收拖放）",
+    "version":  "8.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v8.0.8/haochen_v8.0.8.zip",
+    "sha256":  "bb8db2a4abf69908cecb0f32695c6949e827d1c908fa9da61a73ad18118ef174",
+    "notes":  "带货页新增两种不靠拖拽的添加方式：「添加文件夹…」按钮（选一个素材文件夹，里面的视频/文案/配音自动认出来）、「从剪贴板…」按钮和 Ctrl+V（在资源管理器里选中文件 Ctrl+C，回到软件按 Ctrl+V 即可导入）\r\n去掉上一版误报的\"管理员权限\"提示：兼容性里并没有勾管理员，是判断方式不可靠\r\n顶部拖放条提示改为中性说明，点它仍可直接选文件",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
