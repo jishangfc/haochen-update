@@ -1,8 +1,8 @@
 {
-    "version":  "11.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v11.0.8/haochen_v11.0.8.zip",
-    "sha256":  "5a18738cdcfd011bbba8f31d0b34e478ec805cdc225c25003f1715c7e23c77c7",
-    "notes":  "修复自定义音色克隆卡住的问题：参考文本为空时会造成克隆异常（很慢或没声音）。现在导入音色若没识别出文字会明确提醒；克隆前也会自动识别参考音频、仍失败就直接提示而不是干等\r\n克隆过程加了进度记录（素材任务目录里的 clone_progress.log）和每段超时重试，不会再\"看起来卡死\"\r\n音色库文件读写加固，避免音色列表变成一条",
+    "version":  "11.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v11.0.9/haochen_v11.0.9.zip",
+    "sha256":  "2d1494fd29cde03335e0b33721653a0e360f891773869a3e1dfee0ad0dea7f38",
+    "notes":  "任务失败必留记录：失败时在素材文件夹（和成品文件夹）生成「剪辑失败原因_任务名.txt」，里面有失败原因、软件版本、ffmpeg、显卡显存、平台服务状态、本次参数（敏感项自动隐藏）和最后几十行日志，发给售后能一眼分清是素材问题还是软件问题\r\n启动失败、运行异常也会写这份记录，不再只有正常退出才写",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
