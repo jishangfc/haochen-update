@@ -1,8 +1,8 @@
 {
-    "version":  "9.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.2/haochen_v9.0.2.zip",
-    "sha256":  "e379b36dcf6726ab1806d653dfb091e22403704af48c33baeff74a4a572abcf2",
-    "notes":  "开屏弹窗时长调整为 3 秒（原来约 2 秒多、淡出偏快，现在稳定停留 3 秒再淡出）\r\n「已是最新」的更新提示弹窗从 6 秒自动关闭改为 3 秒自动关闭，其它逻辑不变",
+    "version":  "9.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.3/haochen_v9.0.3.zip",
+    "sha256":  "cb47bd2dfed8b75873c177a915724c9ee4983b06d0b996119b874ada5e2c663e",
+    "notes":  "升级日志文案统一为简洁的对外表述，只讲体验与效果，不涉及实现细节",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
