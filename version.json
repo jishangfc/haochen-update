@@ -1,8 +1,8 @@
 {
-    "version":  "9.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.4/haochen_v9.0.4.zip",
-    "sha256":  "a845628eb6d547895685cf12547a0ce9c8d9078019a1555a7fba95cae4862356",
-    "notes":  "带货页的功能说明文字重新排版：缩短每条说明、字号调小一档、高度加高，五条说明完整显示，不再被切掉半行",
+    "version":  "9.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.5/haochen_v9.0.5.zip",
+    "sha256":  "130a292e669ae97eec091f46b63cc3923449a41b393707943c30f6f30daca795",
+    "notes":  "音色库窗口重做：改成表格式列表，每个音色单独一行，显示「音色名称 / 类型 / 参考文本」三列，选中即显示完整信息\r\n试听按钮修好：改用系统播放器内核，wav/mp3 都能放，点「试听」立即出声；关闭窗口会自动停止播放\r\n上传参考音色更可靠：自动转成 24kHz 单声道标准格式再入库，减少识别失败",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
