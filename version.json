@@ -1,8 +1,8 @@
 {
-    "version":  "8.0.10",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v8.0.10/haochen_v8.0.10.zip",
-    "sha256":  "3029783254731bd33e8ced5cee7c9b96c1f86aa9b39920d13ff48b78aff53f48",
-    "notes":  "带货表格在「原创配音」右边新增 BGM 列：拖文件夹进来会自动采集——BGM 单独放在名为 BGM / 背景音乐 / 音乐 的子文件夹里（也支持根目录里除配音外的音频），配音和文案取唯一那一个，视频可一个或多个\r\n双击 BGM 单元格也能单独指定音乐文件；入队时会带上这条音乐\r\n调整了列宽，视频文件名 / 无字幕 / AI去水印 / 各功能列 / 状态的标题不再被截断",
+    "version":  "9.0.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.1/haochen_v9.0.1.zip",
+    "sha256":  "308f588fa43aa42e960f859780848cdd7bbb68bceaa40458891575ad6ca064fa",
+    "notes":  "字幕大小按画布自适应：竖屏不再一会儿太大一会儿太小，每行字数按画面宽度计算，字幕不会超出屏幕\r\n所有鼠标悬停提示自动换行（每行约 26 字，最大宽度 480），不会再横着排出屏幕外\r\n带货页与其它两页逻辑统一：入队时自动继承「功能模块与参数」里的通用设置（比例/画幅/去水印/降噪/转场/变速等），带货专属项优先\r\n新增互锁：「影视解说二创模式」与四个带货功能互斥，选了一个会自动清掉另一个并写日志，避免冲突设置\r\n新按钮（融帧…/添加视频…/添加文件夹…/从剪贴板…/置顶/无字幕/AI去水印/BGM 等）都补上了悬停提示",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
