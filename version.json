@@ -1,8 +1,8 @@
 {
-    "version":  "10.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.6/haochen_v10.0.6.zip",
-    "sha256":  "39a7e3085f742631346be33b2d5b665a10f146060f390ddfe6b4fd944cbc0f59",
-    "notes":  "音画同步规则升级：分镜比配音长时加速补足，最快 1.3 倍；到 1.3 倍仍偏长时——超出超过 3 秒就从尾部切 3 秒（切下来的自动存到任务目录「备用素材」文件夹，可继续使用），超出不足 3 秒则再收一点首尾把时长对齐\r\n曲线变速上限收紧到 1.1 倍，画面不会因为变速过猛而崩",
+    "version":  "10.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.7/haochen_v10.0.7.zip",
+    "sha256":  "cf778190425211780f5ff6424b05037645d93513a49e7ed0442f546a9e151679",
+    "notes":  "音画同步补充规则：分镜比配音短需要减速时——静态画面可任意慢放（最低 0.2 倍），运动画面普通减速与跳接变速都不低于 0.5 倍；素材确实不够时用末帧冻结补足，不再把画面拖到失真",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
