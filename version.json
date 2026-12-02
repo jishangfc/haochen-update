@@ -1,8 +1,8 @@
 {
-    "version":  "8.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v8.0.4/haochen_v8.0.4.zip",
-    "sha256":  "4e50d48cd8ad3af4a80c7ccdd6d4c66ca3c5a1128b2d98b87eec26f407b019cb",
-    "notes":  "修复拖放失效：软件如果以「管理员身份」运行，Windows 会禁止从资源管理器往软件里拖文件（系统安全限制），现在启动时会自动检测，并在带货页顶部的拖放条上提示；请用普通方式（双击图标）打开软件，拖放就正常了\r\n拖放条提示文字会说明当前状态；点这一条也能直接选文件，不受权限影响",
+    "version":  "8.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v8.0.5/haochen_v8.0.5.zip",
+    "sha256":  "11e1bb743435ecdd451331d62ef575c451319e09b35dcba3256c5aea6507d542",
+    "notes":  "修复拖放根本问题：启动器现在会自动检测权限——如果被以「管理员身份」启动，会自动用普通权限重新打开自己，保证 Windows 允许从资源管理器拖文件进来（系统安全限制：高权限窗口收不到低权限程序的拖放）\r\n桌面快捷方式如果勾了「以管理员身份运行」，现在也不影响，启动器会自动降权；实在想以管理员运行可设环境变量 HC_NO_DELEVATE=1",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
