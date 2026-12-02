@@ -1,8 +1,8 @@
 {
-    "version":  "9.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.9/haochen_v9.0.9.zip",
-    "sha256":  "8e6ce0b5c0ac299d577a71a49a13f9c0c6c4a9ddb55850db7791faf840b802e4",
-    "notes":  "修复剪映工程里画面偏到一边、左半边黑的问题：模板自带的动画/转场会被带进每一个片段，已全部清理；同时补上新版剪映必需的等比缩放参数，取景按画面居中还原",
+    "version":  "9.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.10/haochen_v9.0.10.zip",
+    "sha256":  "6958ea2e0f5a95779b95825247b9365e32f6eda4730d1027de3289054f41275f",
+    "notes":  "剪映工程改为「整片模式」：直接用导出的成片做一条完整片段，画面与成片 1:1（不再出现偏到一边或半边黑），字幕仍按句拆好可逐句改，工程里可直接加特效/换音乐再导出",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
