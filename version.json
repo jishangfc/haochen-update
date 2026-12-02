@@ -1,8 +1,8 @@
 {
-    "version":  "10.0.10",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.10/haochen_v10.0.10.zip",
-    "sha256":  "e630fb7abbbe55563a19a0a3ab5809868cc3c0f32ecfb9b70cb40fbb1469e107",
-    "notes":  "项目制页配音区优化：原来的「音色包」提示改成小字说明，并新增「自动配音」勾选——客户不自己配音时，勾上它，出片前会按选好的克隆音色自动生成配音，自动存到视频同目录并填进配音框",
+    "version":  "11.0.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v11.0.1/haochen_v11.0.1.zip",
+    "sha256":  "ebd496e39e23865ac76931365e9da5c13cbf0673490f6b313a771b710dc2b2f8",
+    "notes":  "修文字重叠：项目制配音区的小字说明改成一行、勾选框下移；带货页功能说明字号与行距压缩，不再压到下面的参数区\r\n所有弹窗改为屏幕正中弹出，音色库/融帧/自动配音窗口尺寸收小一些，看起来更紧凑",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
