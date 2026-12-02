@@ -1,8 +1,8 @@
 {
-    "version":  "6.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.9/haochen_v6.0.9.zip",
-    "sha256":  "995cfc7890b2531b47f4c02cf6c0ef47f2ed4a4dc4a507d3a38e7f18b718814c",
-    "notes":  "统一音色接克隆：选⑤统一音色后点「音色库」挑一个带货音色，出片时自动用这个音色朗读（实测：牙刷女声A 读 212 字 → 32.9 秒配音，ASR 回测文字一致）\r\n音色库支持试听、支持上传自己的参考音色并自动识别文字\r\n修复打包步骤在没配 BGM 时报错的问题（整条任务从此能跑完）",
+    "version":  "6.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v6.0.10/haochen_v6.0.10.zip",
+    "sha256":  "229b4286b399349c6ba8e5a223aa3f3600d613bb3012901d48013db2b2c250bc",
+    "notes":  "克隆配音改为「智能分段并行」：长文案自动按标点切成 30~50 字的小段，3 段同时克隆再拼接（实测 212 字：319 秒 → 41 秒，快 7 倍多）\r\n克隆插件改用 GPU（bfloat16），并且克隆完自动卸载释放显存，不影响后面的语音识别和 OCR\r\n修复带货素材每个镜头都带烧录字幕时「没有可用镜头」直接失败的问题（现在会改为带字镜头继续剪）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
