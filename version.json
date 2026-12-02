@@ -1,8 +1,8 @@
 {
-    "version":  "10.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.3/haochen_v10.0.3.zip",
-    "sha256":  "6221523da4f0699875969aced57e7ff85cf6cb1c7cfd310acb9d84263b452e05",
-    "notes":  "修复剪映工程没有声音：素材被标记成「无音轨」，剪映按静音处理；现在按素材真实音轨写入，打开草稿就有声音（主片包含配音与BGM）",
+    "version":  "10.0.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.4/haochen_v10.0.4.zip",
+    "sha256":  "bc5aa343fbdbadf741ae413b780c1f4c35ecf4dc3ee4724c05711d42086d0dab",
+    "notes":  "剪映工程改为「原素材拆段」：直接用你的原始素材＋配音＋字幕生成工程，117 段可逐段编辑，画面满屏不偏移，配音作为独立音轨",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
