@@ -1,8 +1,8 @@
 {
-    "version":  "10.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.2/haochen_v10.0.2.zip",
-    "sha256":  "dc39675dfdd09997f5dd8083bc74fa5062769eb676d10d437219e08090a80b98",
-    "notes":  "修复剪映工程片尾「未剪素材」全是同一帧的问题：片尾片段现在用原始素材自己的素材对象（时长按原片计算），每段对应不同的真实画面",
+    "version":  "10.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.3/haochen_v10.0.3.zip",
+    "sha256":  "6221523da4f0699875969aced57e7ff85cf6cb1c7cfd310acb9d84263b452e05",
+    "notes":  "修复剪映工程没有声音：素材被标记成「无音轨」，剪映按静音处理；现在按素材真实音轨写入，打开草稿就有声音（主片包含配音与BGM）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
