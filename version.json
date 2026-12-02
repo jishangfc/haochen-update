@@ -1,8 +1,8 @@
 {
-    "version":  "11.0.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v11.0.5/haochen_v11.0.5.zip",
-    "sha256":  "200dbb9d3aa7fd44cb3f3cb93c352531641b4c824b46aa0e80fb96783e5d6021",
-    "notes":  "队列支持「中途加任务」：点开始队列后继续往里加任务会自动排队，轮到时直接开剪，不用再点开始；运行中新增任务状态显示「排队中」\r\n每条任务独立：加队列时会把当时的设置（BGM、字幕、剪映工程、片尾等）一起记住，后面改全局设置不会影响已排队的任务\r\n队列空闲 2 秒仍无新任务才真正收尾；失败任务本次只重试一次，不会卡死在同一条上",
+    "version":  "11.0.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v11.0.6/haochen_v11.0.6.zip",
+    "sha256":  "7fde1af1def81a83533a42ef2ba3dd36ad012fdf5b559af5cf47ac90790fd3f9",
+    "notes":  "队列会记住：加进队列的任务自动存档，关掉软件也不丢；下次打开如果还有没跑完的任务，会问一句「继续上次的任务吗」，点「是」就自动接着排队\r\n已完成的任务不会再被重跑（就算再点开始队列，也只跑待处理和失败的）\r\n运行中新增任务显示「排队中」，轮到时自动开剪",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
