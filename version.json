@@ -1,8 +1,8 @@
 {
-    "version":  "10.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.9/haochen_v10.0.9.zip",
-    "sha256":  "e1f17a7052bff3dbd5237c654678dff3a463c8f13afbfa33fdbad03dda7516e4",
-    "notes":  "智能剪辑新增三项音画同步技能：切点自动吸附到语音停顿（词边界/静音处，±0.15 秒内微调）、相邻切点最小间隔 0.45 秒（防止闪切）、运动镜头入点偏向动作起势（不再随机大偏移）\r\n成片节奏更贴合口播，画面不会在句子中间硬切",
+    "version":  "10.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.10/haochen_v10.0.10.zip",
+    "sha256":  "e630fb7abbbe55563a19a0a3ab5809868cc3c0f32ecfb9b70cb40fbb1469e107",
+    "notes":  "项目制页配音区优化：原来的「音色包」提示改成小字说明，并新增「自动配音」勾选——客户不自己配音时，勾上它，出片前会按选好的克隆音色自动生成配音，自动存到视频同目录并填进配音框",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
