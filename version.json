@@ -1,8 +1,8 @@
 {
-    "version":  "7.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v7.0.2/haochen_v7.0.2.zip",
-    "sha256":  "d88d5f2624a6e31017a8e850c874e6177fd251a0baf37f3c41ab78c092254e09",
-    "notes":  "修复「原比例」成片画面糊掉的问题：原来把裁剪参数理解反了，裁出一个很小的窗口再放大，画面必然糊；现在原比例保留整幅画面，不裁不放大，画质和素材一致\r\n「抹除原字幕」改为半透明黑条遮盖：在画面底部盖一条黑条把原字幕挡住，我们自己的字幕烧在黑条上；不裁切、不损失清晰度、几乎不增加耗时\r\n质检对带货任务放宽字幕命中阈值，避免正常成片被误判（画面文字残留仍严格检查）",
+    "version":  "7.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v7.0.3/haochen_v7.0.3.zip",
+    "sha256":  "90db77983f00f63a0c43ca0d1730b1ddc23cb55bfd09f460962422a4a4325070",
+    "notes":  "「窗口置顶」从参数页挪到窗口右上角（最小化按钮那一侧），做成一个常驻按钮：点一下置顶（变绿显示\"已置顶\"），再点取消；切到任何选项卡都能看到\r\n右上角一排按钮（售后/升级日志/更新/API Key）整体左移，避免和置顶按钮重叠",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
