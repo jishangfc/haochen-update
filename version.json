@@ -1,8 +1,8 @@
 {
-    "version":  "7.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v7.0.8/haochen_v7.0.8.zip",
-    "sha256":  "b71039eb55199d0412ad063203ab9fbe1f08999f51d2538deafa1b0960072270",
-    "notes":  "「单个文件（项目制）」页也加上同款设置：加入BGM 右边新增「分镜去首尾」下拉、「融帧…」按钮、「影视解说二创模式」勾选框\r\n两页的这三项双向同步：在批量页改了，项目制页跟着变，反之亦然；融帧使用的是同一套保存设置，不会出现两处不一致",
+    "version":  "7.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v7.0.9/haochen_v7.0.9.zip",
+    "sha256":  "4cdd1e3d0a9b42179b917b34e1f69c32ff52a1b095b7555223df8dc64d02adda",
+    "notes":  "带货混剪页底部加上一整行通用设置：烧录字幕 / 加入BGM / 分镜去首尾 / 融帧… / 影视解说二创模式 / 抹除原字幕\r\n这些开关与批量、项目制页双向同步（改一处三处一起变），带货任务入队时按这里的勾选生效：不勾烧录字幕就不烧、不勾BGM 就不加，分镜去首尾按选中的档位算",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
