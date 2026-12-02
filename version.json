@@ -1,8 +1,8 @@
 {
-    "version":  "11.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v11.0.6/haochen_v11.0.6.zip",
-    "sha256":  "7fde1af1def81a83533a42ef2ba3dd36ad012fdf5b559af5cf47ac90790fd3f9",
-    "notes":  "队列会记住：加进队列的任务自动存档，关掉软件也不丢；下次打开如果还有没跑完的任务，会问一句「继续上次的任务吗」，点「是」就自动接着排队\r\n已完成的任务不会再被重跑（就算再点开始队列，也只跑待处理和失败的）\r\n运行中新增任务显示「排队中」，轮到时自动开剪",
+    "version":  "11.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v11.0.7/haochen_v11.0.7.zip",
+    "sha256":  "06159f8aac3af001f255821874bae841f6dec80f52196d327defbcdf1012600c",
+    "notes":  "剪辑失败自动写原因：任务失败时会在素材所在文件夹生成「剪辑失败原因_任务名.txt」，写着时间、退出码和最后几十行日志，发给售后就能快速定位\r\n队列按钮区新增「清除已完成」：一键清掉已完成的任务，失败和待跑的都留着，修好问题后点开始队列即可重试\r\n队列收尾更干脆：空了或只剩失败任务时直接结束，不再空转等待",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
