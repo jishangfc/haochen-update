@@ -1,8 +1,8 @@
 {
-    "version":  "9.0.10",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.10/haochen_v9.0.10.zip",
-    "sha256":  "6958ea2e0f5a95779b95825247b9365e32f6eda4730d1027de3289054f41275f",
-    "notes":  "剪映工程改为「整片模式」：直接用导出的成片做一条完整片段，画面与成片 1:1（不再出现偏到一边或半边黑），字幕仍按句拆好可逐句改，工程里可直接加特效/换音乐再导出",
+    "version":  "10.0.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.1/haochen_v10.0.1.zip",
+    "sha256":  "5e2862aab856a82009104879b4ae5e2e2dc4287ec5edf8da6898b662de59b7eb",
+    "notes":  "剪映工程改为「拆段模式」：按成片时间轴把每个镜头拆成独立片段（可逐段拖动、替换、调色），画面与成片完全一致不再偏位；字幕逐句独立\r\n「片尾接未剪素材」修好：从原始素材里挑出没用过的片段接在工程末尾，方便再发挥",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
