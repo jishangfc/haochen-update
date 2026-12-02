@@ -1,8 +1,8 @@
 {
-    "version":  "9.0.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.5/haochen_v9.0.5.zip",
-    "sha256":  "130a292e669ae97eec091f46b63cc3923449a41b393707943c30f6f30daca795",
-    "notes":  "音色库窗口重做：改成表格式列表，每个音色单独一行，显示「音色名称 / 类型 / 参考文本」三列，选中即显示完整信息\r\n试听按钮修好：改用系统播放器内核，wav/mp3 都能放，点「试听」立即出声；关闭窗口会自动停止播放\r\n上传参考音色更可靠：自动转成 24kHz 单声道标准格式再入库，减少识别失败",
+    "version":  "9.0.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.6/haochen_v9.0.6.zip",
+    "sha256":  "aa23b55eefd11aca3672170d52e822e6f00c1c6e2b778ac900727118d9820e9d",
+    "notes":  "「单个文件（项目制）」页的配音组新增两个按钮：AI 自动配音… 和 音色库…\r\nAI 自动配音：用第①组的文案，可选「克隆音色」或「系统音色」，点一下直接生成 WAV 并自动填入配音框；保存位置默认跟视频同目录，也能另存到别处\r\n音色库：与带货页同一个音色库窗口，选中后记住当前音色，可试听、可上传自己的参考音",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
