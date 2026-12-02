@@ -1,8 +1,8 @@
 {
-    "version":  "10.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.7/haochen_v10.0.7.zip",
-    "sha256":  "cf778190425211780f5ff6424b05037645d93513a49e7ed0442f546a9e151679",
-    "notes":  "音画同步补充规则：分镜比配音短需要减速时——静态画面可任意慢放（最低 0.2 倍），运动画面普通减速与跳接变速都不低于 0.5 倍；素材确实不够时用末帧冻结补足，不再把画面拖到失真",
+    "version":  "10.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.8/haochen_v10.0.8.zip",
+    "sha256":  "83a034e25fcee582c87f967fa316e53bc7898f02bb8741d0fb7f40109c879e33",
+    "notes":  "曲线变速下限收紧：运动画面的曲线段最低点不低于 0.6 倍；素材本身速度低于 0.6 的段落改用匀速（保持不低于 0.5 倍），画面不再出现忽快忽慢的顿挫",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
