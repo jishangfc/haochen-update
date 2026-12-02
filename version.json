@@ -1,8 +1,8 @@
 {
-    "version":  "8.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v8.0.8/haochen_v8.0.8.zip",
-    "sha256":  "bb8db2a4abf69908cecb0f32695c6949e827d1c908fa9da61a73ad18118ef174",
-    "notes":  "带货页新增两种不靠拖拽的添加方式：「添加文件夹…」按钮（选一个素材文件夹，里面的视频/文案/配音自动认出来）、「从剪贴板…」按钮和 Ctrl+V（在资源管理器里选中文件 Ctrl+C，回到软件按 Ctrl+V 即可导入）\r\n去掉上一版误报的\"管理员权限\"提示：兼容性里并没有勾管理员，是判断方式不可靠\r\n顶部拖放条提示改为中性说明，点它仍可直接选文件",
+    "version":  "8.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v8.0.9/haochen_v8.0.9.zip",
+    "sha256":  "1ba951c51d92e0906d8cb26ffc8bf189f89bb41b39586e920e02532777c2bf2e",
+    "notes":  "修复带货页「添加视频…」「从剪贴板…」和拖拽无效的问题：判断文件扩展名时用的是整条路径去匹配，导致视频文件被当成\"不是视频\"直接忽略（只有选文件夹才正常）——已改成按扩展名判断，现在三种方式都能加视频了",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
