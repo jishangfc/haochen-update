@@ -1,8 +1,8 @@
 {
-    "version":  "7.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v7.0.7/haochen_v7.0.7.zip",
-    "sha256":  "864d1d2d8e193595d513f170374db9bcff45e1dd2890f6b46e6608b314e28f57",
-    "notes":  "「影视解说二创模式」的说明文字直接写在勾选框上（素材需带字幕，无字幕片段自动识别补上），鼠标停上去还会弹出更详细的说明，不再额外占一行",
+    "version":  "7.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v7.0.8/haochen_v7.0.8.zip",
+    "sha256":  "b71039eb55199d0412ad063203ab9fbe1f08999f51d2538deafa1b0960072270",
+    "notes":  "「单个文件（项目制）」页也加上同款设置：加入BGM 右边新增「分镜去首尾」下拉、「融帧…」按钮、「影视解说二创模式」勾选框\r\n两页的这三项双向同步：在批量页改了，项目制页跟着变，反之亦然；融帧使用的是同一套保存设置，不会出现两处不一致",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
