@@ -1,8 +1,8 @@
 {
-    "version":  "9.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.7/haochen_v9.0.7.zip",
-    "sha256":  "346bcff42a9a6f0c4befbec5bc85fc9e7aa75b3b37634459b8b17899667cf328",
-    "notes":  "修复部分成片字幕偏左、字号异常的问题：字幕样式设置有一处被拆行，导致整条样式失效、系统回退成默认字体与默认对齐；已修正为完整一行，字幕恢复底部居中、大小按画布自适应\r\n同时加强：字幕每行宽度按画面宽度自动换算，再也不会有字幕超出画面左右边缘",
+    "version":  "9.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.8/haochen_v9.0.8.zip",
+    "sha256":  "1aab940be637d10a61719ddde7d3aebd90656e67e85f08e941cea82eb2fad6f6",
+    "notes":  "修复勾选「生成剪映工程」后没有导出草稿的问题：之前找工程文件的位置写错、模板名写死、草稿目录未配置时会直接跳过；现在会依次尝试常见位置、自动挑选可用模板、自动识别剪映草稿目录\r\n生成的草稿信息更完整（继承模板结构），剪映打开后能稳定看到工程，不再出现\"生成了但列表里没有\"",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
