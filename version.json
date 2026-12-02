@@ -1,8 +1,8 @@
 {
-    "version":  "10.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.4/haochen_v10.0.4.zip",
-    "sha256":  "bc5aa343fbdbadf741ae413b780c1f4c35ecf4dc3ee4724c05711d42086d0dab",
-    "notes":  "剪映工程改为「原素材拆段」：直接用你的原始素材＋配音＋字幕生成工程，117 段可逐段编辑，画面满屏不偏移，配音作为独立音轨",
+    "version":  "10.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.5/haochen_v10.0.5.zip",
+    "sha256":  "5098fab1884d3dd0c5632a566802e80bb4400ed1f9a0cf9e16b10a814cdca2a8",
+    "notes":  "剪映工程素材清理干净：不再出现「媒体丢失」的模板残留素材，素材面板只剩你的原始视频和配音\r\n配音改用你提供的原始配音文件（不是处理过的中间文件），名字和路径都保留原样\r\n「片尾接未剪素材」已生效：从原始素材里挑没用过的片段排到工程末尾",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
