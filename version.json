@@ -1,8 +1,8 @@
 {
-    "version":  "7.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v7.0.9/haochen_v7.0.9.zip",
-    "sha256":  "4cdd1e3d0a9b42179b917b34e1f69c32ff52a1b095b7555223df8dc64d02adda",
-    "notes":  "带货混剪页底部加上一整行通用设置：烧录字幕 / 加入BGM / 分镜去首尾 / 融帧… / 影视解说二创模式 / 抹除原字幕\r\n这些开关与批量、项目制页双向同步（改一处三处一起变），带货任务入队时按这里的勾选生效：不勾烧录字幕就不烧、不勾BGM 就不加，分镜去首尾按选中的档位算",
+    "version":  "7.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v7.0.10/haochen_v7.0.10.zip",
+    "sha256":  "0f4e44edd181af9644d951a5f49ef72502af911b236e89f1b3aba4c68f09a185",
+    "notes":  "带货表格升级：文件列改名「视频文件名」，多选时一行一个文件名全部列出；拖文件夹也能用（自动收集里面的视频）\r\n新增两列每行可选：「无字幕」=素材本来就没字幕/已去水印，跳过文字与字幕判断，直接按内置技能分析；「AI去水印」=用软件内置去水印（界面会提示：很吃配置、效果一般）\r\n拖拽修好：拖到表格里已有行=加到该行，拖到空白处=自动新建一行，一次可拖一个或多个文件",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
