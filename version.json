@@ -1,8 +1,8 @@
 {
-    "version":  "7.0.10",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v7.0.10/haochen_v7.0.10.zip",
-    "sha256":  "0f4e44edd181af9644d951a5f49ef72502af911b236e89f1b3aba4c68f09a185",
-    "notes":  "带货表格升级：文件列改名「视频文件名」，多选时一行一个文件名全部列出；拖文件夹也能用（自动收集里面的视频）\r\n新增两列每行可选：「无字幕」=素材本来就没字幕/已去水印，跳过文字与字幕判断，直接按内置技能分析；「AI去水印」=用软件内置去水印（界面会提示：很吃配置、效果一般）\r\n拖拽修好：拖到表格里已有行=加到该行，拖到空白处=自动新建一行，一次可拖一个或多个文件",
+    "version":  "8.0.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v8.0.1/haochen_v8.0.1.zip",
+    "sha256":  "57479e48d0f4a430340d88c0581cf29e20c6ca57951699d8478ace0c5bc5faff",
+    "notes":  "带货表格拖拽重做：拖视频进来会问「单个任务 / 多个任务」——单个就把这些视频混剪成一条，多个就每个视频单独一个任务；只显示文件名，不再显示长路径\r\n拖文件夹按目录分组：一个任务可以包含多个根目录，单元格显示「目录A(3) ｜ 目录B(2)」，双击该单元格可展开看这一行到底有哪些文件\r\n拖非视频文件不会新建任务：有选中行就归类进去（wav→配音、txt→文案），没有行会提示「请先拖入视频或先新建行」；文案/配音可以后拖，顺序随意",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
