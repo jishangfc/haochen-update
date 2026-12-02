@@ -1,8 +1,8 @@
 {
-    "version":  "11.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v11.0.1/haochen_v11.0.1.zip",
-    "sha256":  "ebd496e39e23865ac76931365e9da5c13cbf0673490f6b313a771b710dc2b2f8",
-    "notes":  "修文字重叠：项目制配音区的小字说明改成一行、勾选框下移；带货页功能说明字号与行距压缩，不再压到下面的参数区\r\n所有弹窗改为屏幕正中弹出，音色库/融帧/自动配音窗口尺寸收小一些，看起来更紧凑",
+    "version":  "11.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v11.0.2/haochen_v11.0.2.zip",
+    "sha256":  "dcb315733261cbbf2a74dba3c481f78f959ec569e927bc5f76c4860e82820112",
+    "notes":  "修复「文本」页放大后盖住右侧运行监控面板、右下角出现突兀黑块的问题：放大时窗口宽度会自动避开监控面板，不再重叠",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
