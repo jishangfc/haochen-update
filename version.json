@@ -1,8 +1,8 @@
 {
-    "version":  "10.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.8/haochen_v10.0.8.zip",
-    "sha256":  "83a034e25fcee582c87f967fa316e53bc7898f02bb8741d0fb7f40109c879e33",
-    "notes":  "曲线变速下限收紧：运动画面的曲线段最低点不低于 0.6 倍；素材本身速度低于 0.6 的段落改用匀速（保持不低于 0.5 倍），画面不再出现忽快忽慢的顿挫",
+    "version":  "10.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.9/haochen_v10.0.9.zip",
+    "sha256":  "e1f17a7052bff3dbd5237c654678dff3a463c8f13afbfa33fdbad03dda7516e4",
+    "notes":  "智能剪辑新增三项音画同步技能：切点自动吸附到语音停顿（词边界/静音处，±0.15 秒内微调）、相邻切点最小间隔 0.45 秒（防止闪切）、运动镜头入点偏向动作起势（不再随机大偏移）\r\n成片节奏更贴合口播，画面不会在句子中间硬切",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
