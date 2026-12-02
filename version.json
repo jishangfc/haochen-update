@@ -1,8 +1,8 @@
 {
-    "version":  "10.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.1/haochen_v10.0.1.zip",
-    "sha256":  "5e2862aab856a82009104879b4ae5e2e2dc4287ec5edf8da6898b662de59b7eb",
-    "notes":  "剪映工程改为「拆段模式」：按成片时间轴把每个镜头拆成独立片段（可逐段拖动、替换、调色），画面与成片完全一致不再偏位；字幕逐句独立\r\n「片尾接未剪素材」修好：从原始素材里挑出没用过的片段接在工程末尾，方便再发挥",
+    "version":  "10.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v10.0.2/haochen_v10.0.2.zip",
+    "sha256":  "dc39675dfdd09997f5dd8083bc74fa5062769eb676d10d437219e08090a80b98",
+    "notes":  "修复剪映工程片尾「未剪素材」全是同一帧的问题：片尾片段现在用原始素材自己的素材对象（时长按原片计算），每段对应不同的真实画面",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
