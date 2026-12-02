@@ -1,8 +1,8 @@
 {
-    "version":  "9.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.1/haochen_v9.0.1.zip",
-    "sha256":  "308f588fa43aa42e960f859780848cdd7bbb68bceaa40458891575ad6ca064fa",
-    "notes":  "字幕大小按画布自适应：竖屏不再一会儿太大一会儿太小，每行字数按画面宽度计算，字幕不会超出屏幕\r\n所有鼠标悬停提示自动换行（每行约 26 字，最大宽度 480），不会再横着排出屏幕外\r\n带货页与其它两页逻辑统一：入队时自动继承「功能模块与参数」里的通用设置（比例/画幅/去水印/降噪/转场/变速等），带货专属项优先\r\n新增互锁：「影视解说二创模式」与四个带货功能互斥，选了一个会自动清掉另一个并写日志，避免冲突设置\r\n新按钮（融帧…/添加视频…/添加文件夹…/从剪贴板…/置顶/无字幕/AI去水印/BGM 等）都补上了悬停提示",
+    "version":  "9.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.2/haochen_v9.0.2.zip",
+    "sha256":  "e379b36dcf6726ab1806d653dfb091e22403704af48c33baeff74a4a572abcf2",
+    "notes":  "开屏弹窗时长调整为 3 秒（原来约 2 秒多、淡出偏快，现在稳定停留 3 秒再淡出）\r\n「已是最新」的更新提示弹窗从 6 秒自动关闭改为 3 秒自动关闭，其它逻辑不变",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
