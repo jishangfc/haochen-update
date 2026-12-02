@@ -1,8 +1,8 @@
 {
-    "version":  "9.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.3/haochen_v9.0.3.zip",
-    "sha256":  "cb47bd2dfed8b75873c177a915724c9ee4983b06d0b996119b874ada5e2c663e",
-    "notes":  "升级日志文案统一为简洁的对外表述，只讲体验与效果，不涉及实现细节",
+    "version":  "9.0.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v9.0.4/haochen_v9.0.4.zip",
+    "sha256":  "a845628eb6d547895685cf12547a0ce9c8d9078019a1555a7fba95cae4862356",
+    "notes":  "带货页的功能说明文字重新排版：缩短每条说明、字号调小一档、高度加高，五条说明完整显示，不再被切掉半行",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
