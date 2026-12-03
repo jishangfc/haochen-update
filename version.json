@@ -1,8 +1,8 @@
 {
-    "version":  "18.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.8/haochen_v18.0.8.zip",
-    "sha256":  "f32eb0ae6b6f75d43c73d3203d3d7e8d02c20f747dac166e45772c8d4b28ff50",
-    "notes":  "新增一季双版本输出：勾「双版本」后，一次出竖版和横版两种成片（另一版用模糊背景填充，不裁画面）\r\n可选目标比例 16:9 / 9:16 / 1:1 / 4:3；已在真实成片上验证 1080 竖版转 1920x1080 横版",
+    "version":  "18.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.9/haochen_v18.0.9.zip",
+    "sha256":  "8ab061f75a02f41ff2f9045a47723509f0af32ce2a8172d0405ef2423497d7a9",
+    "notes":  "新增项目模板：一键成片点「模板…」可把当前整套设置（勾选、节奏、双版本、音色、片头片尾、归档）存成模板，下次一键套用\r\n模板可保存多个、随时删除；换题材/换客户不用重新勾一遍",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
