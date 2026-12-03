@@ -1,8 +1,8 @@
 {
-    "version":  "22.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v22.0.1/haochen_v22.0.1.zip",
-    "sha256":  "1388beb5e4fa5bda06c8ee904f1e5e0790bd6e68adb2c688ce671d77f982bc2c",
-    "notes":  "修好系统配音缺少输出路径导致一键成片中断的问题；新增成片画布归一（尺寸不标准时自动校正到 1920x1080）\r\n音频增加 true-peak 限幅（不再报削波）；质检对 OCR 命中/系统音色读回改为警告放行",
+    "version":  "22.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v22.0.2/haochen_v22.0.2.zip",
+    "sha256":  "beef671ba7e6a74c2572cf045fb879875c9e7b0d12e6971e71a040929e1e9f77",
+    "notes":  "修好一键成片最后一道卡点：成片尺寸不标准时，质检前会自动校正画布，不再误判画幅/黑边导致任务失败\r\n系统配音缺输出路径、音频削波两个问题一并修好；真实素材实测已通过质检并正常出片",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
