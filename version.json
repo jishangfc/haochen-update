@@ -1,8 +1,8 @@
 {
-    "version":  "22.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v22.0.6/haochen_v22.0.6.zip",
-    "sha256":  "885eda5528f2f70630421ba875b635618afd1cc98b58868615fee367beadb271",
-    "notes":  "配音改成多音色分段：用原片里各个人物的干净原声截约 10 秒做克隆参考，不再用固定音色\r\nBGM 默认用原片整段音频去掉人声后的伴奏（并已做残留人声挖空处理）\r\n表格「配音文件」「BGM」两列会自动显示当前方案，新建行与拖入素材都会带上；修好队列重试偶发报错",
+    "version":  "22.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v22.0.7/haochen_v22.0.7.zip",
+    "sha256":  "2d67cf4fffd32c19991867c90f7e5c6caf44740d333f08279aeb7768eec594d3",
+    "notes":  "修好拖入素材后点开始队列弹「BGM 读不到」的问题：默认用原片分离伴奏时不再拦截，可直接开跑\r\n多音色配音若分不出人物（独白/纯音乐），自动改用系统音色兜底，保证能出片\r\n原片分声没产出伴奏时，本条自动改为无 BGM 继续，不再判失败",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
