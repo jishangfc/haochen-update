@@ -1,8 +1,8 @@
 {
-    "version":  "18.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.4/haochen_v18.0.4.zip",
-    "sha256":  "2a6c1a37bbc138468756fd2d79cea8f8b8fb8459d36961622493d42b862acd43",
-    "notes":  "新增成片按集号归档：出片后自动把成片、封面、配图提示复制到「归档目录\\第NN集」，一季不会混在一起\r\n一键成片新增「归档设置…」：可开关、选归档根目录、选择复制还是移动；集号支持第N集/EP/E/SxxExx/纯数字",
+    "version":  "18.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.5/haochen_v18.0.5.zip",
+    "sha256":  "db1a6e77847bce481b0e64d125f7a14e6a3c898342711169e443e2f36773884c",
+    "notes":  "新增一键导出投稿包：出片后自动把成片、精选封面、文案、配图提示、投稿信息打成一个 zip，直接上传平台\r\n投稿信息里给出标题候选、简介建议、话题词（按文案主题词自动挑）\r\n一键成片底部新增「投稿包」勾选",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
