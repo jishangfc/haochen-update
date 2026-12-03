@@ -1,8 +1,8 @@
 {
-    "version":  "19.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v19.0.1/haochen_v19.0.1.zip",
-    "sha256":  "43cc7e0da169836eac05f53efec579a290822da2638d0342a8c4a04f6026ec36",
-    "notes":  "投稿包支持双版本：勾了「双版本」后，同一包里同时放横版和竖版成片，投稿信息里也会注明\r\n项目模板支持导入导出：把模板存成 json 发给同事/客户，对方导入即可用；重名自动加后缀",
+    "version":  "19.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v19.0.2/haochen_v19.0.2.zip",
+    "sha256":  "166d7fc195f4d9d94124abcdf8c54e0d5ff466e1a3497d3c53c08d171b24a1d5",
+    "notes":  "新增跑完自动通知：队列结束自动弹窗+提示音，还能推送到企业微信/钉钉/飞书群机器人，或发邮件\r\n队列面板新增「通知设置…」，可单独测试发送；不配置任何账号也能用弹窗+提示音",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
