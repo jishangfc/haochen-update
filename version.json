@@ -1,8 +1,8 @@
 {
-    "version":  "18.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.3/haochen_v18.0.3.zip",
-    "sha256":  "5ec867364c564174bedf758928955517382a2ca7a1d006640e8f98d3beb370e7",
-    "notes":  "失败原因自动归类：任务失败时自动读日志判断是哪类问题（显存不足/素材缺失/网络接口/克隆配音/字幕/渲染/磁盘空间/被中断），并给出对应处理建议\r\n失败记录里新增「归类」「建议」两行，队列日志也会显示一行失败归类",
+    "version":  "18.0.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.4/haochen_v18.0.4.zip",
+    "sha256":  "2a6c1a37bbc138468756fd2d79cea8f8b8fb8459d36961622493d42b862acd43",
+    "notes":  "新增成片按集号归档：出片后自动把成片、封面、配图提示复制到「归档目录\\第NN集」，一季不会混在一起\r\n一键成片新增「归档设置…」：可开关、选归档根目录、选择复制还是移动；集号支持第N集/EP/E/SxxExx/纯数字",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
