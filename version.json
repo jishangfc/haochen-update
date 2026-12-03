@@ -1,8 +1,8 @@
 {
-    "version":  "12.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v12.0.8/haochen_v12.0.8.zip",
-    "sha256":  "5c1c1e91afc4e9c5e8dea10ca918da4537432b8d75047986d3be423bc80494b9",
-    "notes":  "任务列表新增「配音」列：显示 原始 / AI配音 / AI克隆 / 无，一眼看出这条任务用的是哪种配音\r\nAI 配音的任务会自动打开克隆开关，不用再手动勾\r\n每个任务都能单独改：选中待处理任务点「克隆」可开关克隆、换配音文件；点「BGM」「字幕」「输出」同样只改这一条",
+    "version":  "12.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v12.0.9/haochen_v12.0.9.zip",
+    "sha256":  "312559179c1b366e05ab06bad90cc9f2539f44a134040581481cd7ac5361aa6e",
+    "notes":  "新增音画同步技能：字幕时间与配音严格对应，每句都必须有画面覆盖，缺一块质检直接报出来\r\n字幕与画面建立时间戳映射：任务目录里生成 sync_map.json，记录每句字幕的时间、对应镜头、源片入点，方便回溯\r\n原片台词优先：原视频自带台词/字幕和文案某句意思相近时，自动优先选用那些片段，画面和内容更贴合",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
