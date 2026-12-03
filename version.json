@@ -1,8 +1,8 @@
 {
-    "version":  "13.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v13.0.4/haochen_v13.0.4.zip",
-    "sha256":  "93b1846955812ab9c3901bb6f7420896888e63c13521c3a0e15ae83b34e83696",
-    "notes":  "配音与 BGM 支持更多格式：wav / mp3 / m4a / aac / flac / ogg / opus / wma / ape / aiff / ac3 / amr / wv / mka / mp2，甚至可以直接丢视频文件（自动提取音轨）\r\n格式不对也没关系，程序会自动转成标准 wav 再处理（克隆参考音色、配音、BGM 都适用）",
+    "version":  "13.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v13.0.5/haochen_v13.0.5.zip",
+    "sha256":  "e628412a482f87bcb80065e3b534e3e3c465ec3d72ac964bef3455efacd56314",
+    "notes":  "减少重复画面：同一镜头被多次使用时，会自动换一段不重叠的画面，成片不再出现\"同一画面反复播\"\r\nASR 显存不足不再整单失败：先自动释放插件重试一次；高精度同步拿不到 ASR 时自动降级为普通同步，照样出片\r\n克隆配音结束后一定会卸载模型释放显存（包括超时、失败），不会把显存占死导致后面分析失败",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
