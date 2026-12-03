@@ -1,8 +1,8 @@
 {
-    "version":  "22.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v22.0.3/haochen_v22.0.3.zip",
-    "sha256":  "16d5330d3c62b8d749e5ddfe0512a44870ac393cf73e6fc0a0c212d1784cb138",
-    "notes":  "字幕字号自动适配：16:9 下不再出现超大溢出的字，每句最多两行，长句自动缩字号\r\nBGM 更干净：用原片分离出的伴奏时，自动挖掉残留人声片段\r\n新增素材归档：出片后在素材文件夹生成「一键成片_素材归档」（文案时间戳 / 分镜素材 / 原声分镜）\r\n克隆配音失败会自动改用系统音色兜底，不会让整条任务失败",
+    "version":  "22.0.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v22.0.4/haochen_v22.0.4.zip",
+    "sha256":  "984e1398473bfb825ec0d7021ac240424af4d837a20c445e40a496749cc256a8",
+    "notes":  "文案按行拆句更准：改写后的每一行单独对应一个分镜，不再并成一大段\r\n新增分镜画面理解（试验开关）：可给每个分镜生成画面描述与中文关键词，用于后续画面与文案对齐",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
