@@ -1,8 +1,8 @@
 {
-    "version":  "13.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v13.0.1/haochen_v13.0.1.zip",
-    "sha256":  "ae5ceb0c6d36ef04e2e5ac1fd890cc4ad02973605f2c11ede482ebef6273a114",
-    "notes":  "字幕文件匹配放宽：不再要求文件名完全一致，按「汉字」比对，像「某某第01集-1080P.srt」也能对上「某某.mp4」，不会再因为一个数字或后缀对不上就漏掉\r\n没有字幕文件时照常走音画同步流程，不需要用户另外准备字幕，主要用来提升解说模式的匹配率",
+    "version":  "13.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v13.0.2/haochen_v13.0.2.zip",
+    "sha256":  "0ba5ca60e32e92049569f5e03d140bd9c578f9f36854c79bff9c5a0ebd7319fc",
+    "notes":  "BGM 缺失提前拦：勾了「加 BGM」但文件读不到（网盘没下载/改名）时，开剪前就弹窗问「继续无BGM / 跳过这条」，不再闷头剪完才发现没音乐\r\nBGM 设置窗口会显示文件状态：「[已找到]」或「[文件缺失/未下载]」，一眼看出问题",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
