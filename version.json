@@ -1,8 +1,8 @@
 {
-    "version":  "12.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v12.0.1/haochen_v12.0.1.zip",
-    "sha256":  "08d104586a36a06a6f1406716ae07fb277b70dbf8e99f7fa8f4f453d283016be",
-    "notes":  "重新任务时不会再重复生成配音：成品目录里已有配音就直接复用，省几分钟\r\nBGM 缺失会提前报出来：入队时如果选的 BGM 文件打不开（网盘没同步/改名）会弹窗提醒；剪辑时指定 BGM 不在也会自动在同一目录找替代，并明确写警告，不会剪完才发现没音乐\r\n自动裁字幕更保守：只在字幕确实位于画面下方 28% 以内时才裁，避免误裁掉大量画面",
+    "version":  "12.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v12.0.2/haochen_v12.0.2.zip",
+    "sha256":  "a7ad49b3a2fa059f63dbbe3664b87b46d62826508d5317215814852799da0b5e",
+    "notes":  "BGM 修好两种情况：①选 BGM 时如果文件是网盘占位（0 字节/没下载），当场提示不让选；②BGM 比视频短时自动循环铺满全片，不会只响前十几秒\r\n剪辑时找不到 BGM 会自动在素材目录/BGM 文件夹找替代，并在日志里明确写警告，不再静默跳过",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
