@@ -1,8 +1,8 @@
 {
-    "version":  "14.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.3/haochen_v14.0.3.zip",
-    "sha256":  "9e1dd212894bd95a1d78795775a0aa443554e83a6ebbca0caafe97912c28251c",
-    "notes":  "新增「一键成片」选项卡（带货混剪和文本之间）：粘贴原文或写提示词，AI 自动改写成解说文案；加素材后一键排队出片，适合影视解说类快速二创\r\n解说模式：按文案语义挑画面、原片台词优先、配音可克隆、BGM 可单独选，比例/运镜/字幕样式沿用参数区",
+    "version":  "14.0.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.4/haochen_v14.0.4.zip",
+    "sha256":  "e20bbe1ea3a281346e4192eb5a2ddd2223c30a93ad93363cc273021ceac92608",
+    "notes":  "一键成片改成和带货混剪一样的表格模块：拖视频进表格、勾选行、逐行填解说文案/配音/BGM，按钮和选项位置一致，方便后续继续加功能\r\n文案支持：双击「解说文案」列填写、从剪贴板整段取、勾「AI改写文案」自动改写；每行可单独指定配音文件和 BGM",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
