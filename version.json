@@ -1,8 +1,8 @@
 {
-    "version":  "13.0.10",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v13.0.10/haochen_v13.0.10.zip",
-    "sha256":  "7d01fcec38ca5ca5d242437cfecf6e3029b6a4dc5db97180a1e2fa831873a960",
-    "notes":  "修复设置窗口里「打开缓存目录 / 更改缓存目录 / 清理缓存」三个按钮被激活信息框遮挡的问题",
+    "version":  "14.0.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.1/haochen_v14.0.1.zip",
+    "sha256":  "a2b416440447a9de298923c20f9ff5a4e405c481b2a6ca6bbeb020850d583389",
+    "notes":  "字幕样式可自定义：参数区新增「字幕样式…」，能改字体、字号（50%~200%）、位置（底部/居中/顶部）、颜色（白/黄/黑）、描边粗细、距底部距离，带实时预览\r\n设置一次全局生效，所有任务沿用；成片字幕按设置渲染",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
