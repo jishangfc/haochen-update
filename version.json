@@ -1,8 +1,8 @@
 {
-    "version":  "23.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.0.4/haochen_v23.0.4.zip",
-    "sha256":  "ca904cd1f53033d7cd3e995118de3158e1c977c1c9443e04a3c63196efb874a3",
-    "notes":  "剪辑模式真正锁死：选完模式后无关的文案/配音选项自动变灰，防止误改\r\n文案新增「大窗口…」按行粘贴长文案，字数实时统计\r\n新增「不用 AI（更快，纯本地）」：只用素材+字幕也能剪，跳过改写与画面语义匹配\r\n无配音模式自动使用原片音轨，保证出片",
+    "version":  "23.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.0.5/haochen_v23.0.5.zip",
+    "sha256":  "2ff352a36e56d8abe9ae6d76e744a029dd049518bd8a9929b52ae2eb6ba7357e",
+    "notes":  "修好字幕跑到画面顶部的问题：字幕样式字段错位，已改为正确的底部居中\r\n字幕关键词高亮正常（人名/主题词标黄）",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
