@@ -1,8 +1,8 @@
 {
-    "version":  "15.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v15.0.7/haochen_v15.0.7.zip",
-    "sha256":  "9be9ad0f34b1694bcd91b238780cf2d1156795502e8e74c86cc85479869b4dc8",
-    "notes":  "在线升级修复：下载改为国内线路优先（实测 3 秒下完），某个地址打不开会自动换备用地址，不会再直接失败\r\n升级方式改为「先解压校验、再逐个覆盖」：软件正在运行导致文件被占用时，会明确提示哪些没覆盖，不会出现升一半坏掉",
+    "version":  "15.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v15.0.8/haochen_v15.0.8.zip",
+    "sha256":  "00bc6f6c5e2e6800a173d66d821181e0e052e6ddd160eb04a84b5fc4ed0a4721",
+    "notes":  "升级失败时会给出一键修复：自动关闭软件并用管理员权限重新安装，装完提示重启\r\n升级过程会记一份安装日志（软件目录里 update_install.log），失败时能看出是哪几个文件没写进去\r\n装完会核对版本号，版本没变会当场提示并给出修复选项",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
