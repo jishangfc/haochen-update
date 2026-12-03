@@ -1,8 +1,8 @@
 {
-    "version":  "20.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v20.0.3/haochen_v20.0.3.zip",
-    "sha256":  "79cd398125e1820680f074568e8a01320e06003131fd19fd373c6add74618fc5",
-    "notes":  "一键成片表格：表头加高到 34、行高 28、字体更清楚，列头下拉箭头改成明显的实心 ▼\r\n整页支持滚动：窗口变小时除标题栏外可上下滚动，不再挤压内容",
+    "version":  "20.0.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v20.0.4/haochen_v20.0.4.zip",
+    "sha256":  "5ff8dd1a4ec895febf33bbc9d03ff702ca77f532628bef27c88d7a065b09c535",
+    "notes":  "「解说文案」列头改为直接显示「解说文案 ▾」，点这列表头就地弹出文案菜单（不再用会被裁切的小按钮）\r\n空表格也能用：不用新建行，点列头即可选 AI 重写 / 粘贴 / AI 写 / 双版对比 / 立即改写 / 钩子句",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
