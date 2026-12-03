@@ -1,8 +1,8 @@
 {
-    "version":  "21.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v21.0.2/haochen_v21.0.2.zip",
-    "sha256":  "3f35688b657da22f27c82ac512ec4f1e6a600d2fcf275acd6d4f8384f718ca65",
-    "notes":  "「解说文案」右边新增真正的下拉列「文案方式」：每行都能点开选 AI 改写（默认）/ 手动输入·粘贴… / AI 按主题写…\r\n选完自动执行对应窗口，随后回到默认项；新建行和拖入的行默认显示 AI 改写（默认）",
+    "version":  "21.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v21.0.3/haochen_v21.0.3.zip",
+    "sha256":  "2e13c0b5b459fe628861c5429d0bee993c5f29c63088dba97a9a876ac53cbeed",
+    "notes":  "修好「文案方式」下拉和「解说文案」格不同步的问题：切换后文案格会同步显示对应提示，下拉自动回到默认项\r\n下拉文字统一为 AI 改写文案（默认）/ 手动输入·粘贴文案 / AI 按主题写文案",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
