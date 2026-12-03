@@ -1,8 +1,8 @@
 {
-    "version":  "16.0.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v16.0.5/haochen_v16.0.5.zip",
-    "sha256":  "277dfe1be7afbb436afc1d6348ea4936712b7946b5bf03b2134406b7a4bfd6aa",
-    "notes":  "完整包与升级包统一改用 HCEditing 命名，避免中文目录名导致的打包与覆盖异常\r\n软件显示名统一为 HC超级智剪",
+    "version":  "16.0.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v16.0.6/haochen_v16.0.6.zip",
+    "sha256":  "ddae3ce2eeb5fdd8d3ed894f8b72777405348a6f0a720e0a50d069e9917b5cc4",
+    "notes":  "打包流程改进：每次打包前自动把旧程序文件与备份文件移出程序目录，避免旧文件被打进安装包",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
