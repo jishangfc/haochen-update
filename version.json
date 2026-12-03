@@ -1,8 +1,8 @@
 {
-    "version":  "21.0.10",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v21.0.10/haochen_v21.0.10.zip",
-    "sha256":  "d6b11dd5ea863032543919b679e17e6d48a6a7ac8947a703fa729f2e78612f99",
-    "notes":  "分组标注改为「功能模块与参数（通用参数）」",
+    "version":  "22.0.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v22.0.1/haochen_v22.0.1.zip",
+    "sha256":  "1388beb5e4fa5bda06c8ee904f1e5e0790bd6e68adb2c688ce671d77f982bc2c",
+    "notes":  "修好系统配音缺少输出路径导致一键成片中断的问题；新增成片画布归一（尺寸不标准时自动校正到 1920x1080）\r\n音频增加 true-peak 限幅（不再报削波）；质检对 OCR 命中/系统音色读回改为警告放行",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
