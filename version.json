@@ -1,8 +1,8 @@
 {
-    "version":  "13.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v13.0.6/haochen_v13.0.6.zip",
-    "sha256":  "b63b0dbee19a3e8be5af340dca5b8b662f0c716d2437478d5cfc48b2f0b2aa95",
-    "notes":  "\"不重复画面\"严格生效：同一镜头同一时间段绝不再用第二次；撞了就自动换到该镜头的其它时间段，换不到就换别的镜头\r\n质检会统计重复画面：无重复时显示\"N 段全部唯一\"，有重复会标明数量并提示加长素材\r\n素材不够时会自动改成\"每句一镜 + 变速补足\"，宁可放慢也不重复同一段画面",
+    "version":  "13.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v13.0.7/haochen_v13.0.7.zip",
+    "sha256":  "75181e1b1952ac39b50ca9f32473ac7c2635947ca12fc345118e7d3a2f0d8d1e",
+    "notes":  "设置窗口新增「清理缓存」：直接显示当前缓存占用（任务中间文件 + 临时文件），点一下就能清理，成片和队列不受影响\r\n清理后弹窗显示释放了多少空间",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
