@@ -1,8 +1,8 @@
 {
-    "version":  "12.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v12.0.2/haochen_v12.0.2.zip",
-    "sha256":  "a7ad49b3a2fa059f63dbbe3664b87b46d62826508d5317215814852799da0b5e",
-    "notes":  "BGM 修好两种情况：①选 BGM 时如果文件是网盘占位（0 字节/没下载），当场提示不让选；②BGM 比视频短时自动循环铺满全片，不会只响前十几秒\r\n剪辑时找不到 BGM 会自动在素材目录/BGM 文件夹找替代，并在日志里明确写警告，不再静默跳过",
+    "version":  "12.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v12.0.3/haochen_v12.0.3.zip",
+    "sha256":  "585366a28b9f5b20a93a573f3dc5fd23deb244fed54f26b91aadf49ac194f2f6",
+    "notes":  "拖拽音频进来时会先检查文件是否真的在本地（网盘占位/0 字节当场提示，不会白跑一趟）\r\n重新任务省时：输出目录里已有配音就直接复用（不再重复生成），已有成片的任务自动标为已完成\r\n带货任务同样生效：已有配音不再重新克隆",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
