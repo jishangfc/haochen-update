@@ -1,8 +1,8 @@
 {
-    "version":  "15.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v15.0.9/haochen_v15.0.9.zip",
-    "sha256":  "fd0cd2625a8dfd906ee3985bb674d9e3de10e69a0eac467d30b394820e9801c2",
-    "notes":  "修复一键解说任务失败：之前会多跑一步旧的声音克隆，因为没带独立文案而中断；现在只走音色库克隆，不再冲突\r\n克隆配音步骤更稳：找不到独立文案时会自动跳过，不会让整条任务失败",
+    "version":  "15.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v15.0.10/haochen_v15.0.10.zip",
+    "sha256":  "d44eedbc0a7eedca49e57430c9aba2c9cd3273876157c7622e5693aa2431d6f5",
+    "notes":  "修复任务之间互相影响的问题：上一条任务留下的设置会残留到下一条，导致误跑旧的声音克隆而失败；现在每条任务开始前都会清理干净\r\n声音克隆步骤更宽容：没有独立文案或没有指定参考音色时自动跳过，交给音色库克隆处理，不会让整条任务失败",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
