@@ -1,8 +1,8 @@
 {
-    "version":  "16.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v16.0.1/haochen_v16.0.1.zip",
-    "sha256":  "ec1b473ced356353a56f169cb4a7a216eb685836b63f37f2a8ea2c45091b6de1",
-    "notes":  "新增解说原创度检测：自动比对改写文案和原文，太像的句子会再改一次（最多两轮），日志显示最终原创度百分比\r\n质检报告里会记录这条视频的原创度，方便判断能不能过查重",
+    "version":  "16.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v16.0.2/haochen_v16.0.2.zip",
+    "sha256":  "541c39eaf8aba582325b13d6f14f039e3b3ecca756957a470cf0c1393e0b9633",
+    "notes":  "一键成片底部新增「AI自动改写文案」勾选和「改写提示词…」按钮，提示词可自己改\r\n新增「立即改写选中行」：先把这一行文案改写成解说口播、直接看效果，满意再入队",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
