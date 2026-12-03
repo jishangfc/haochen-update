@@ -1,8 +1,8 @@
 {
-    "version":  "14.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.6/haochen_v14.0.6.zip",
-    "sha256":  "5223628336428639bc6967bfd0ea06a116bf02350967aac825c08a33d1021475",
-    "notes":  "影视解说流程修正：SRT 由用户事先准备，表格新增「SRT字幕」列（双击可单独指定），也可点底部「选字幕…」统一选；没指定时才按文件名自动匹配\r\n解说素材通常已去掉烧录字幕：勾选「无字幕」列即可完全不做字幕带裁剪",
+    "version":  "14.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.7/haochen_v14.0.7.zip",
+    "sha256":  "92095f791f4587d163c7c43c8f47fb6b76a0f3c868d20aa3e4ecfb2948aa09ef",
+    "notes":  "解说字幕改为全自动：不再需要手动选 SRT，加素材时自动读取旁边的字幕文件，表格「字幕状态」列直接显示「已读取 N 条（文件名）」或「无字幕文件」\r\n剪辑技能库照旧，字幕/时间戳对齐自动完成",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
