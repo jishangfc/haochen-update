@@ -1,8 +1,8 @@
 {
-    "version":  "17.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v17.0.4/haochen_v17.0.4.zip",
-    "sha256":  "85042b82e7c83c064e1739e5d78ee4a6110d7554ba5a5f9deae100390f932b56",
-    "notes":  "配图提示升级为 AI 描述：每句自动给出「该配什么画面」（如主角特写/打斗慢镜/空镜远景/回忆闪回），不只是时间点\r\n成品目录的「配图提示.txt」现在包含：序号、原片时间、AI 画面描述、原片参考段、文案",
+    "version":  "17.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v17.0.5/haochen_v17.0.5.zip",
+    "sha256":  "1a99b2548ce455c9a380bb7ef1269170054f0e5a6e2d6b6c38edd760beb9d749",
+    "notes":  "新增成片封面自动生成：出片后自动从成片挑一帧，压暗底部并加上大标题，输出到成品目录（竖版 1080x1920 / 横版 1920x1080）\r\n封面标题默认用任务名，也可用第一句文案；已经在真实成片上验证过效果",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
