@@ -1,8 +1,8 @@
 {
-    "version":  "19.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v19.0.9/haochen_v19.0.9.zip",
-    "sha256":  "2e354f387a8117d232a7c98c3c7194cdf361a2940384bbf47be5363557b76995",
-    "notes":  "解说文案列下方新增「文案方式」下拉：AI 重写文案（默认）/ 粘贴文案… / AI 写文案… / 双版对比… / 立即改写选中行 / 生成钩子句\r\n原来四个文案按钮合并进下拉，界面更清爽；鼠标悬停任一勾选/按钮都会显示功能说明\r\n新增独立的「生成钩子句」窗口：一次出 6 条黄金三秒开头，选一条可插到文案最前面",
+    "version":  "19.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v19.0.10/haochen_v19.0.10.zip",
+    "sha256":  "332b82467e6c06692a81b4b8b26838a41a0f7cfc8ff14a28e48e0892e7421300",
+    "notes":  "「文案方式」下拉从表格下方移到顶部按钮条（新建行右边），界面不再有悬浮控件\r\n顶部按钮重新排列，10 个按钮 + 文案下拉正好排满一行；悬停说明保留",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
