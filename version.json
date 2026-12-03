@@ -1,8 +1,8 @@
 {
-    "version":  "17.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v17.0.3/haochen_v17.0.3.zip",
-    "sha256":  "a25a90ee171ba90082787aaba6bec12a54026214449e5a3941144f9fb5d51e15",
-    "notes":  "解说节奏升级为「按段落自动切换」：开头 20% 自动用钩子节奏（短句、悬念），中段用标准节奏展开，结尾 15% 收束提速\r\n日志会显示每段的句子区间，方便检查结构",
+    "version":  "17.0.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v17.0.4/haochen_v17.0.4.zip",
+    "sha256":  "85042b82e7c83c064e1739e5d78ee4a6110d7554ba5a5f9deae100390f932b56",
+    "notes":  "配图提示升级为 AI 描述：每句自动给出「该配什么画面」（如主角特写/打斗慢镜/空镜远景/回忆闪回），不只是时间点\r\n成品目录的「配图提示.txt」现在包含：序号、原片时间、AI 画面描述、原片参考段、文案",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
