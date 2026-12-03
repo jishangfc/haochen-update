@@ -1,8 +1,8 @@
 {
-    "version":  "23.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.0.6/haochen_v23.0.6.zip",
-    "sha256":  "c357f97a44f808b1168628bef5259820e9c8041e6dc693cc3575c43aa64c3486",
-    "notes":  "「只用素材+字幕」模式语义修正：不改写文案，但仍用原声/默认克隆音色重新配音\r\n不改写时自动按字幕生成配音脚本，配音完成后才做画面分析，音画更同步",
+    "version":  "23.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.0.7/haochen_v23.0.7.zip",
+    "sha256":  "0cc77762be63d2532b2f3b7ad42cba4c9d637c2917453f12b3e71aade1bb7b82",
+    "notes":  "版本号改为十进制进位：每次更新末位 +1，满 10 进一位，满 100 升大版本（例如 9.9.9 之后是 10.0.0）",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
