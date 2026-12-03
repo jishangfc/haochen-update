@@ -1,8 +1,8 @@
 {
-    "version":  "20.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v20.0.6/haochen_v20.0.6.zip",
-    "sha256":  "2063b8ef3cdfb85ca4ab569066956f5fb598e84c26e8bae05977f79292aa75ba",
-    "notes":  "解说文案列右侧新增一个「▾」按钮列：每一行（含新建的空行）都有一个看得见的下拉按钮，点它弹文案菜单\r\n空文案格点击也会直接弹菜单；表头「解说文案 ▾」仍可点",
+    "version":  "20.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v20.0.7/haochen_v20.0.7.zip",
+    "sha256":  "fe3f06b7da330d093bbf469363037cf51fb9b4219b219e67296e076484b128d5",
+    "notes":  "新建行时「解说文案」格直接显示「AI 重写文案（默认）」灰色斜体，一看就知道默认会做什么\r\n点这个占位格会弹文案菜单；真正写入文案后自动变黑色正常字体，占位不会被当作文案入队",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
