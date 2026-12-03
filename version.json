@@ -1,8 +1,8 @@
 {
-    "version":  "14.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.9/haochen_v14.0.9.zip",
-    "sha256":  "6d39b909f1b79178f912ba784a71f7ef10a7aadc2f02fd9e038939faf527fe85",
-    "notes":  "一键成片加入视频时会弹框确认：加入 2 个以上视频时，选择「一个任务（当素材混剪，出 1 个成片）」或「每个视频一个任务（一集一个成片）」\r\n视频数严格按实际加入的视频个数显示，不再把文件夹里的其它文件算进来",
+    "version":  "14.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.10/haochen_v14.0.10.zip",
+    "sha256":  "730c7b1bc4d5b18b2548ff62e7a233ba0a74203025abc42f114d23feb6185c53",
+    "notes":  "字幕匹配改为严格同名/同集：字幕文件名必须和视频对应（允许 1080P、第0X集 这类后缀，但集数编号必须一致），否则不会强行关联，避免把第 2 集的字幕套到第 1 集\r\n表格「字幕状态」列会显示「未匹配（第01集 没有同名字幕）」，一眼看出是不是字幕名不对",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
