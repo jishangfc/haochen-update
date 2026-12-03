@@ -1,8 +1,8 @@
 {
-    "version":  "18.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.1/haochen_v18.0.1.zip",
-    "sha256":  "3bd1ada76f8308086fbafb2817c0ec441f7f72748b65adf951fb1c50d104b009",
-    "notes":  "新增一季出片汇总表：队列跑完后自动生成 Excel，包含每集状态、重试次数、时长、原创度、封面张数、成品目录、失败备注\r\n汇总表存在软件数据目录的 reports 里，同时复制一份「一季汇总.xlsx」到第一集的成品目录，方便直接打开",
+    "version":  "18.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.2/haochen_v18.0.2.zip",
+    "sha256":  "188f7fb4f09e8075a9d8b19354c610ed5c4b9629bc29475b1d58ae3919641937",
+    "notes":  "音色库新增批量分组：列表支持 Ctrl / Shift 多选，点「批量分组…」一次给多个音色设同一个分组\r\n音色库窗口略微加宽，按钮更整齐",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
