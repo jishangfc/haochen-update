@@ -1,8 +1,8 @@
 {
-    "version":  "17.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v17.0.6/haochen_v17.0.6.zip",
-    "sha256":  "eef930ef37ee5932fd0dee582dce98bbafc857aa6fd7209f5fe0aee51e189d7a",
-    "notes":  "封面改为一次出 3 张候选（成片 8%、22%、40% 处各截一帧），都带标题，成品目录里挑一张用\r\n已在真实成片上验证：3 张不同画面，都清晰可读",
+    "version":  "17.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v17.0.7/haochen_v17.0.7.zip",
+    "sha256":  "b4852cf468be7583e11d0b5bde351b8e1d54340e002098e27c24ac1955691cf0",
+    "notes":  "一键成片新增「整季导入…」：选一个季文件夹，自动扫描全部视频、按集数排好、每集一个任务，已加入的不会重复导入\r\n集数识别支持：第12集、第十二集、EP12、E12、纯数字，并能忽略 1080p / 720p / 4K 这类分辨率",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
