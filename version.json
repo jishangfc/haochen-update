@@ -1,8 +1,8 @@
 {
-    "version":  "14.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.1/haochen_v14.0.1.zip",
-    "sha256":  "a2b416440447a9de298923c20f9ff5a4e405c481b2a6ca6bbeb020850d583389",
-    "notes":  "字幕样式可自定义：参数区新增「字幕样式…」，能改字体、字号（50%~200%）、位置（底部/居中/顶部）、颜色（白/黄/黑）、描边粗细、距底部距离，带实时预览\r\n设置一次全局生效，所有任务沿用；成片字幕按设置渲染",
+    "version":  "14.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.2/haochen_v14.0.2.zip",
+    "sha256":  "e31f58bdc19fd55e018f7a6b4efc4fd3f34b4238f6a5a5e4e6f7a3439da391af",
+    "notes":  "字幕样式新增一键预设：竖屏9:16（字号115%、距底部12%、描边4）/ 横屏16:9（字号100%、距底部8%、描边3）/ 要醒目（黄色+描边5）/ 要干净（描边2、距底部10%），点一下即套用并实时预览\r\n默认参数改为横屏标准值",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
