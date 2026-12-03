@@ -1,8 +1,8 @@
 {
-    "version":  "21.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v21.0.4/haochen_v21.0.4.zip",
-    "sha256":  "85047b445aa3c034cc9b3f189dd55f5b39d5af7e1c3abbbd86215c47b22366f9",
-    "notes":  "修好「文案方式」下拉选完不回弹的问题：改值改到消息循环里处理，避免单元格重入报错\r\n切换后日志会写「文案方式：手动输入 / 粘贴文案（已打开对应窗口）」，方便确认是否生效",
+    "version":  "21.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v21.0.5/haochen_v21.0.5.zip",
+    "sha256":  "cbe4899c316f2ac85896f39b5924760bc1e0689361a1f54986b044b502e094ce",
+    "notes":  "表格精简为一列：删除「文案方式」列，只保留「解说文案」一列（宽度 320）\r\n解说文案格右侧内嵌 ▼ 按钮：点这个箭头就地弹菜单（AI 改写文案默认 / 手动输入·粘贴文案 / AI 按主题写文案），点格子正文仍是正常编辑",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
