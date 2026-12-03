@@ -1,8 +1,8 @@
 {
-    "version":  "14.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.2/haochen_v14.0.2.zip",
-    "sha256":  "e31f58bdc19fd55e018f7a6b4efc4fd3f34b4238f6a5a5e4e6f7a3439da391af",
-    "notes":  "字幕样式新增一键预设：竖屏9:16（字号115%、距底部12%、描边4）/ 横屏16:9（字号100%、距底部8%、描边3）/ 要醒目（黄色+描边5）/ 要干净（描边2、距底部10%），点一下即套用并实时预览\r\n默认参数改为横屏标准值",
+    "version":  "14.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.3/haochen_v14.0.3.zip",
+    "sha256":  "9e1dd212894bd95a1d78795775a0aa443554e83a6ebbca0caafe97912c28251c",
+    "notes":  "新增「一键成片」选项卡（带货混剪和文本之间）：粘贴原文或写提示词，AI 自动改写成解说文案；加素材后一键排队出片，适合影视解说类快速二创\r\n解说模式：按文案语义挑画面、原片台词优先、配音可克隆、BGM 可单独选，比例/运镜/字幕样式沿用参数区",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
