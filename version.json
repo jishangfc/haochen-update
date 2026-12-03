@@ -1,8 +1,8 @@
 {
-    "version":  "18.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.9/haochen_v18.0.9.zip",
-    "sha256":  "8ab061f75a02f41ff2f9045a47723509f0af32ce2a8172d0405ef2423497d7a9",
-    "notes":  "新增项目模板：一键成片点「模板…」可把当前整套设置（勾选、节奏、双版本、音色、片头片尾、归档）存成模板，下次一键套用\r\n模板可保存多个、随时删除；换题材/换客户不用重新勾一遍",
+    "version":  "18.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.10/haochen_v18.0.10.zip",
+    "sha256":  "0d3c35cb7233b462cc71f34fd317a83e9424feeba40542f8f203a89ae58f7390",
+    "notes":  "新增文案双版对比：一键成片点「双版对比…」，同一段文案自动生成两版（A 悬念钩子 / B 直白解说）并排对比，选一版直接采用\r\n可反复「重新生成两版」，也可只复制某版",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
