@@ -1,8 +1,8 @@
 {
-    "version":  "12.0.10",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v12.0.10/haochen_v12.0.10.zip",
-    "sha256":  "3aa14e2d368d038e3ad639de8a2827e4adb6b436357ba4f73cd6ddfadd1ae946",
-    "notes":  "新增原片字幕技能：素材旁边有同名 SRT/ASS 字幕时，自动读进来，并用素材音频识别结果校正每条字幕的时间戳\r\n原片字幕和画面关联：校正后的台词会挂到对应镜头，文案某句和原片台词意思相近时优先选那段，画面和内容更贴\r\n字幕文件格式支持 .srt / .ass / .vtt，放成「视频同名.srt」即可自动生效",
+    "version":  "13.0.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v13.0.1/haochen_v13.0.1.zip",
+    "sha256":  "ae5ceb0c6d36ef04e2e5ac1fd890cc4ad02973605f2c11ede482ebef6273a114",
+    "notes":  "字幕文件匹配放宽：不再要求文件名完全一致，按「汉字」比对，像「某某第01集-1080P.srt」也能对上「某某.mp4」，不会再因为一个数字或后缀对不上就漏掉\r\n没有字幕文件时照常走音画同步流程，不需要用户另外准备字幕，主要用来提升解说模式的匹配率",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
