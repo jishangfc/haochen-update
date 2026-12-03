@@ -1,8 +1,8 @@
 {
-    "version":  "23.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.0.2/haochen_v23.0.2.zip",
-    "sha256":  "9585541d2518a86ccbde3986ed4d7651aac05832a4ca5ed7f0f749a4b5ea7fb1",
-    "notes":  "彻底清掉一键成片页残留的旧按钮与旧标签（音色库/系统音色/解说节奏等），页面上只保留六个功能区，不再叠在一起",
+    "version":  "23.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.0.3/haochen_v23.0.3.zip",
+    "sha256":  "64648c92ad4f3de85dc19c2ec1e80e28985bea83f9b9805a49401a5cecd41d38",
+    "notes":  "表格精简：去掉「解说文案 / 配音文件 / BGM」三列，只保留素材类型与字幕读取状态\r\n列表下方新增独立设置：文案输入框、配音方式（默认克隆 / 多音色 / 不配音）、BGM 选择\r\n工具栏新增「剪辑模式」：只用素材+字幕 / 有配音有文案 / 有文案无配音，选完自动锁好相关基础开关，避免设置冲突",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
