@@ -1,8 +1,8 @@
 {
-    "version":  "21.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v21.0.8/haochen_v21.0.8.zip",
-    "sha256":  "6d1fb35667377dbd299e04ce99ecdae9f1429d081a0e294d2340c7a6eb1991b1",
-    "notes":  "任务状态栏第一行按钮改为按文字宽度自动排布（AutoSize），中文字不再折行或被截断，适配 125%/150% 缩放",
+    "version":  "21.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v21.0.9/haochen_v21.0.9.zip",
+    "sha256":  "0c406cfd5f2c23a1dcbe07dda66f647329feb2b01462b49f155fda443c9a4902",
+    "notes":  "分组标注「功能模块与参数（两个模式共用）」改为「视频模式通用」，更简洁",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
