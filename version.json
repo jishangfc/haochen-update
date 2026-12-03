@@ -1,8 +1,8 @@
 {
-    "version":  "14.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.4/haochen_v14.0.4.zip",
-    "sha256":  "e20bbe1ea3a281346e4192eb5a2ddd2223c30a93ad93363cc273021ceac92608",
-    "notes":  "一键成片改成和带货混剪一样的表格模块：拖视频进表格、勾选行、逐行填解说文案/配音/BGM，按钮和选项位置一致，方便后续继续加功能\r\n文案支持：双击「解说文案」列填写、从剪贴板整段取、勾「AI改写文案」自动改写；每行可单独指定配音文件和 BGM",
+    "version":  "14.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.5/haochen_v14.0.5.zip",
+    "sha256":  "b8ba7d137f43e6907663ae8f20a5a257a9db09b43603630d27d5b799602983e1",
+    "notes":  "一键成片新增解说工作流：素材带同名 SRT 时，自动用素材音频校正/补全时间戳，再让 AI 按「不新增内容、提高原创度」逐句改写，并把每句映射回原片时间戳，剪辑时优先用对应时间段的画面\r\n新增「SRT校正+AI改写」开关（默认开）和「写作指令…」按钮：指令可自行优化，改完保存即生效\r\n自动截取原片 15 秒做克隆参考音，配音默认用影片原声克隆（也可自己选音色或现成配音）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
