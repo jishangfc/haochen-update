@@ -1,8 +1,8 @@
 {
-    "version":  "15.0.10",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v15.0.10/haochen_v15.0.10.zip",
-    "sha256":  "d44eedbc0a7eedca49e57430c9aba2c9cd3273876157c7622e5693aa2431d6f5",
-    "notes":  "修复任务之间互相影响的问题：上一条任务留下的设置会残留到下一条，导致误跑旧的声音克隆而失败；现在每条任务开始前都会清理干净\r\n声音克隆步骤更宽容：没有独立文案或没有指定参考音色时自动跳过，交给音色库克隆处理，不会让整条任务失败",
+    "version":  "16.0.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v16.0.1/haochen_v16.0.1.zip",
+    "sha256":  "ec1b473ced356353a56f169cb4a7a216eb685836b63f37f2a8ea2c45091b6de1",
+    "notes":  "新增解说原创度检测：自动比对改写文案和原文，太像的句子会再改一次（最多两轮），日志显示最终原创度百分比\r\n质检报告里会记录这条视频的原创度，方便判断能不能过查重",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
