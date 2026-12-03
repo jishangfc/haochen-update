@@ -1,8 +1,8 @@
 {
-    "version":  "22.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v22.0.4/haochen_v22.0.4.zip",
-    "sha256":  "984e1398473bfb825ec0d7021ac240424af4d837a20c445e40a496749cc256a8",
-    "notes":  "文案按行拆句更准：改写后的每一行单独对应一个分镜，不再并成一大段\r\n新增分镜画面理解（试验开关）：可给每个分镜生成画面描述与中文关键词，用于后续画面与文案对齐",
+    "version":  "22.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v22.0.5/haochen_v22.0.5.zip",
+    "sha256":  "d025c63b8edf1ec936b70d88611a059a1efdf233288abf4d804f95e9c5ef7815",
+    "notes":  "修好「镜头重复、画面随机」的根因：候选镜头太少时自动放宽为全部镜头（之前一集112个分镜只用上4个，反复播同一画面）\r\n一键成片默认启用画面语义匹配：自动给每个分镜识别画面内容与中文关键词，再由 AI 按文案挑分镜，画面和文案对得上了",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
