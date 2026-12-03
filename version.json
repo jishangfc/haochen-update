@@ -1,8 +1,8 @@
 {
-    "version":  "18.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.7/haochen_v18.0.7.zip",
-    "sha256":  "f85388d4dbbf7b9be5a059ada1f2b48832f9c53a6059c20b440b2495145f27c8",
-    "notes":  "失败重试升级为「换方案重试」：显存不足自动降克隆并发+开小显存模式+清显存；渲染/编码错误自动改成填充适配；网络问题自动等更久；素材缺失/磁盘满/授权问题不浪费时间直接判失败\r\n日志会写明这次换了什么方案",
+    "version":  "18.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.8/haochen_v18.0.8.zip",
+    "sha256":  "f32eb0ae6b6f75d43c73d3203d3d7e8d02c20f747dac166e45772c8d4b28ff50",
+    "notes":  "新增一季双版本输出：勾「双版本」后，一次出竖版和横版两种成片（另一版用模糊背景填充，不裁画面）\r\n可选目标比例 16:9 / 9:16 / 1:1 / 4:3；已在真实成片上验证 1080 竖版转 1920x1080 横版",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
