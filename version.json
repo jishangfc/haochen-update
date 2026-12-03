@@ -1,8 +1,8 @@
 {
-    "version":  "13.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v13.0.8/haochen_v13.0.8.zip",
-    "sha256":  "daf26b334c744d52d32954f4747d9ca49c0f9c7e55750495035a222a4c8f649f",
-    "notes":  "修复设置窗口底部按钮被遮挡的问题：窗口加高，缓存信息与「清理缓存」按钮完整显示，测试/保存/取消也下移",
+    "version":  "13.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v13.0.9/haochen_v13.0.9.zip",
+    "sha256":  "478c14136530421f586f7c156b27b3a0f06e1ee02dd7a3753bd2389d94619a5c",
+    "notes":  "缓存目录可自定义：设置窗口新增「打开缓存目录」「更改缓存目录」，可以把中间文件放到空间大的盘（比如 D 盘），不再占安装盘\r\n设置窗口显示当前缓存目录和实时占用",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
