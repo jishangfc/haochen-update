@@ -1,8 +1,8 @@
 {
-    "version":  "20.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v20.0.1/haochen_v20.0.1.zip",
-    "sha256":  "441dfe8466a57824509eb36413896b8603c36815bee816cf2789a587e258a435",
-    "notes":  "文案功能改为「点单元格动态弹出」：点选「解说文案」列任意单元格，右上角出现小箭头 ▾，点它或用右键就地弹出菜单（AI 重写/粘贴/AI 写/双版对比/立即改写/钩子句）\r\n顶部按钮条不再有多余下拉，恢复成原来 10 个按钮的整齐布局",
+    "version":  "20.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v20.0.2/haochen_v20.0.2.zip",
+    "sha256":  "eecb66a629bdea006993cc14047aa7fc465efff6e6dee52c525e96ab4a79f78b",
+    "notes":  "「解说文案」列头新增常驻下拉箭头 ▾：不用先新建行，空表格也能点开文案菜单（AI 重写/粘贴/AI 写/双版对比/立即改写/钩子句）\r\n单元格上也保留箭头：点任意文案单元格右上角出现 ▾，右键同样弹菜单",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
