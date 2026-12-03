@@ -1,8 +1,8 @@
 {
-    "version":  "12.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v12.0.6/haochen_v12.0.6.zip",
-    "sha256":  "fde7d8665ddc1466413b4953daa7d58d817b8da0ea8490167a6cf3f9e284953a",
-    "notes":  "输出比例新增常用档：原比例 / 16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 2.35:1 / 21:9，处理方式统一（跨比例自动模糊背景，不带黑框）\r\n字幕强制保留：任何输出比例、任何任务都会烧字幕，不会再出现没字幕的成片",
+    "version":  "12.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v12.0.7/haochen_v12.0.7.zip",
+    "sha256":  "f47ffd833aa4a4d7ba734c316876347e6c175cd0a08151c44431a21f2b63005c",
+    "notes":  "队列里的「输出 / 字幕 / BGM / 克隆」现在可以针对单个任务改：选中待处理任务后点对应按钮，能换输出目录、开关字幕、换 BGM 文件、开关克隆配音\r\n只能改「待处理」的任务；已经在跑或已完成的会提示不能改，避免跑到一半被改坏\r\n「清除已完成」按钮加宽，文字不再折行",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
