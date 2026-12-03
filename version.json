@@ -1,8 +1,8 @@
 {
-    "version":  "19.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v19.0.7/haochen_v19.0.7.zip",
-    "sha256":  "a6dbc68638d982ff6cb7d7939cb86dd3670b92cc4648c953174fa3176808246c",
-    "notes":  "技能链默认开启：第一次用会自动启用实测稳定的 6 项（响度、降噪、BPM、节拍、分镜、字幕带检测），不用任何设置就能跑\r\n已补齐字幕带检测的参数推断；默认以外的高级技能仍在「技能链…」里按需勾选",
+    "version":  "19.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v19.0.8/haochen_v19.0.8.zip",
+    "sha256":  "c22fcadd7ae65579ef915fc682f8252c2b5029439b3039dae457af367a1e64bd",
+    "notes":  "一键成片底部说明文字已移除，界面更干净，方便后续改版排版\r\n修正「改写提示词…」按钮与勾选行重叠的问题，SRT 勾选框文字不再被截断",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
