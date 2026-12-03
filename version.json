@@ -1,8 +1,8 @@
 {
-    "version":  "17.0.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v17.0.5/haochen_v17.0.5.zip",
-    "sha256":  "1a99b2548ce455c9a380bb7ef1269170054f0e5a6e2d6b6c38edd760beb9d749",
-    "notes":  "新增成片封面自动生成：出片后自动从成片挑一帧，压暗底部并加上大标题，输出到成品目录（竖版 1080x1920 / 横版 1920x1080）\r\n封面标题默认用任务名，也可用第一句文案；已经在真实成片上验证过效果",
+    "version":  "17.0.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v17.0.6/haochen_v17.0.6.zip",
+    "sha256":  "eef930ef37ee5932fd0dee582dce98bbafc857aa6fd7209f5fe0aee51e189d7a",
+    "notes":  "封面改为一次出 3 张候选（成片 8%、22%、40% 处各截一帧），都带标题，成品目录里挑一张用\r\n已在真实成片上验证：3 张不同画面，都清晰可读",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
