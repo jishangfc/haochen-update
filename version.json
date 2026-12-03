@@ -1,8 +1,8 @@
 {
-    "version":  "18.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.2/haochen_v18.0.2.zip",
-    "sha256":  "188f7fb4f09e8075a9d8b19354c610ed5c4b9629bc29475b1d58ae3919641937",
-    "notes":  "音色库新增批量分组：列表支持 Ctrl / Shift 多选，点「批量分组…」一次给多个音色设同一个分组\r\n音色库窗口略微加宽，按钮更整齐",
+    "version":  "18.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.3/haochen_v18.0.3.zip",
+    "sha256":  "5ec867364c564174bedf758928955517382a2ca7a1d006640e8f98d3beb370e7",
+    "notes":  "失败原因自动归类：任务失败时自动读日志判断是哪类问题（显存不足/素材缺失/网络接口/克隆配音/字幕/渲染/磁盘空间/被中断），并给出对应处理建议\r\n失败记录里新增「归类」「建议」两行，队列日志也会显示一行失败归类",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
