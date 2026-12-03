@@ -1,8 +1,8 @@
 {
-    "version":  "21.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v21.0.3/haochen_v21.0.3.zip",
-    "sha256":  "2e13c0b5b459fe628861c5429d0bee993c5f29c63088dba97a9a876ac53cbeed",
-    "notes":  "修好「文案方式」下拉和「解说文案」格不同步的问题：切换后文案格会同步显示对应提示，下拉自动回到默认项\r\n下拉文字统一为 AI 改写文案（默认）/ 手动输入·粘贴文案 / AI 按主题写文案",
+    "version":  "21.0.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v21.0.4/haochen_v21.0.4.zip",
+    "sha256":  "85047b445aa3c034cc9b3f189dd55f5b39d5af7e1c3abbbd86215c47b22366f9",
+    "notes":  "修好「文案方式」下拉选完不回弹的问题：改值改到消息循环里处理，避免单元格重入报错\r\n切换后日志会写「文案方式：手动输入 / 粘贴文案（已打开对应窗口）」，方便确认是否生效",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
