@@ -1,8 +1,8 @@
 {
-    "version":  "15.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v15.0.2/haochen_v15.0.2.zip",
-    "sha256":  "ba7bc8dff1484597338a81d9e27ea7f63d1ae6feb6dcc2c78197a7ce4fc73bae",
-    "notes":  "分离结果直接落在素材目录：\u003c视频名\u003e_人声.wav、\u003c视频名\u003e_伴奏.wav、\u003c视频名\u003e_人声15秒.wav；同一素材再跑任务会自动复用，不再重复分离\r\n克隆参考音优先用素材目录的「_人声15秒.wav」；成片 BGM 优先用「_伴奏.wav」，都是纯音轨，比从原片直接截准得多",
+    "version":  "15.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v15.0.3/haochen_v15.0.3.zip",
+    "sha256":  "3553fc6a4f6d41df5cd5038cf79b16318a3828ead4b64efdbf0fb8d496fbea7d",
+    "notes":  "背景音净化：分离出的伴奏会自动降噪——压掉底噪和人声残留、保留音乐，净化后才作为成片 BGM\r\n素材目录会多一个「\u003c视频名\u003e_伴奏_净化.wav」，后续任务直接用它做 BGM；人声也做了轻度净化（提升克隆相似度）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
