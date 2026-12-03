@@ -1,8 +1,8 @@
 {
-    "version":  "12.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v12.0.4/haochen_v12.0.4.zip",
-    "sha256":  "156eb48e7846b04318a6f78d173a8f0a8d183148281788bb1970eeeac2301454",
-    "notes":  "裁掉字幕带后保持原始比例：画布仍用原视频分辨率，画面等比放大铺满、不拉伸不留黑边（实测 1280×720 原比例，四边无黑）\r\n质检新增黑边检测：成片任何一边出现黑边直接判失败，并写出可画面尺寸，方便定位",
+    "version":  "12.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v12.0.5/haochen_v12.0.5.zip",
+    "sha256":  "3c872d87b96081cafbdbef636590783138fc2680c5ec17d0d0616348497e739a",
+    "notes":  "跨画幅处理：横屏素材输出竖屏（或反过来）时，视频保持原比例居中，上下/左右用同画面模糊背景填充，不再是黑框；竖屏转横屏时放大不超过 150%，避免糊\r\n黑边检测只针对「原始比例输出」，跨画幅的模糊填充不算黑边，不会误报",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
