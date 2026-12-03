@@ -1,8 +1,8 @@
 {
-    "version":  "20.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v20.0.4/haochen_v20.0.4.zip",
-    "sha256":  "5ff8dd1a4ec895febf33bbc9d03ff702ca77f532628bef27c88d7a065b09c535",
-    "notes":  "「解说文案」列头改为直接显示「解说文案 ▾」，点这列表头就地弹出文案菜单（不再用会被裁切的小按钮）\r\n空表格也能用：不用新建行，点列头即可选 AI 重写 / 粘贴 / AI 写 / 双版对比 / 立即改写 / 钩子句",
+    "version":  "20.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v20.0.5/haochen_v20.0.5.zip",
+    "sha256":  "89fd5d3399e9df2a4b330c6d0edaaebf1dd6a7fef3fb08af5976c28d5a4f12c5",
+    "notes":  "文案菜单改成贴在鼠标点击的位置弹出，不再跑到表格下方\r\n新建行的空文案格：单击即弹菜单，不用先填字",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
