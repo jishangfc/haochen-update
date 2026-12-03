@@ -1,8 +1,8 @@
 {
-    "version":  "23.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.0.3/haochen_v23.0.3.zip",
-    "sha256":  "64648c92ad4f3de85dc19c2ec1e80e28985bea83f9b9805a49401a5cecd41d38",
-    "notes":  "表格精简：去掉「解说文案 / 配音文件 / BGM」三列，只保留素材类型与字幕读取状态\r\n列表下方新增独立设置：文案输入框、配音方式（默认克隆 / 多音色 / 不配音）、BGM 选择\r\n工具栏新增「剪辑模式」：只用素材+字幕 / 有配音有文案 / 有文案无配音，选完自动锁好相关基础开关，避免设置冲突",
+    "version":  "23.0.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.0.4/haochen_v23.0.4.zip",
+    "sha256":  "ca904cd1f53033d7cd3e995118de3158e1c977c1c9443e04a3c63196efb874a3",
+    "notes":  "剪辑模式真正锁死：选完模式后无关的文案/配音选项自动变灰，防止误改\r\n文案新增「大窗口…」按行粘贴长文案，字数实时统计\r\n新增「不用 AI（更快，纯本地）」：只用素材+字幕也能剪，跳过改写与画面语义匹配\r\n无配音模式自动使用原片音轨，保证出片",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
