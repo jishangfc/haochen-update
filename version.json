@@ -1,8 +1,8 @@
 {
-    "version":  "19.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v19.0.2/haochen_v19.0.2.zip",
-    "sha256":  "166d7fc195f4d9d94124abcdf8c54e0d5ff466e1a3497d3c53c08d171b24a1d5",
-    "notes":  "新增跑完自动通知：队列结束自动弹窗+提示音，还能推送到企业微信/钉钉/飞书群机器人，或发邮件\r\n队列面板新增「通知设置…」，可单独测试发送；不配置任何账号也能用弹窗+提示音",
+    "version":  "19.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v19.0.3/haochen_v19.0.3.zip",
+    "sha256":  "2e7bb928ea5aed3f0022758892123f43b32b6197450aacf7741f8649be20c271",
+    "notes":  "新增成片对比预览：队列面板点「对比预览…」，选两个成片，自动拼成左右并排的一段「对比预览.mp4」直接播放，挑完再用哪版\r\n完成通知升级：邮件会附带「一季汇总.xlsx」附件，不用再去翻目录找表\r\n新增定时开跑：勾「定时开跑」填时间（如 03:30），到点队列里还有待跑任务就自动开始，适合半夜跑一季",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
