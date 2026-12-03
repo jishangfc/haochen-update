@@ -1,8 +1,8 @@
 {
-    "version":  "17.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v17.0.2/haochen_v17.0.2.zip",
-    "sha256":  "c039358e08c05aeb92611b77cd0bf63e4fed114015f4052da67157f861408a3d",
-    "notes":  "新增解说节奏模板：关/紧凑（3秒钩子、15秒反转）/标准/舒缓，改写文案时自动按节奏控制句子长短与信息密度\r\n新增配图提示：任务完成后在成品目录生成「配图提示.txt」，逐句标出该去原片哪一段时间找画面\r\n音色库支持分组：可给音色设置分组（如按剧集/角色），列表有「分组」列和分组筛选",
+    "version":  "17.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v17.0.3/haochen_v17.0.3.zip",
+    "sha256":  "a25a90ee171ba90082787aaba6bec12a54026214449e5a3941144f9fb5d51e15",
+    "notes":  "解说节奏升级为「按段落自动切换」：开头 20% 自动用钩子节奏（短句、悬念），中段用标准节奏展开，结尾 15% 收束提速\r\n日志会显示每段的句子区间，方便检查结构",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
