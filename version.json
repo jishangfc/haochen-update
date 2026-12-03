@@ -1,8 +1,8 @@
 {
-    "version":  "13.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v13.0.7/haochen_v13.0.7.zip",
-    "sha256":  "75181e1b1952ac39b50ca9f32473ac7c2635947ca12fc345118e7d3a2f0d8d1e",
-    "notes":  "设置窗口新增「清理缓存」：直接显示当前缓存占用（任务中间文件 + 临时文件），点一下就能清理，成片和队列不受影响\r\n清理后弹窗显示释放了多少空间",
+    "version":  "13.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v13.0.8/haochen_v13.0.8.zip",
+    "sha256":  "daf26b334c744d52d32954f4747d9ca49c0f9c7e55750495035a222a4c8f649f",
+    "notes":  "修复设置窗口底部按钮被遮挡的问题：窗口加高，缓存信息与「清理缓存」按钮完整显示，测试/保存/取消也下移",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
