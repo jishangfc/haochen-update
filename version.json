@@ -1,8 +1,8 @@
 {
-    "version":  "17.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v17.0.8/haochen_v17.0.8.zip",
-    "sha256":  "a176e967adaac9171c8172c77f2f0cb6d1bd522f5976f2560a8f5da7a2864888",
-    "notes":  "封面新增自动优选：给每张候选打分（清晰度 45%、人脸 25%、对比度 18%、亮度 12%），自动挑最好的一张另存为「任务名_封面.jpg」\r\n成品目录同时生成「任务名_封面评分.txt」，能看到每张候选的分数明细",
+    "version":  "17.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v17.0.9/haochen_v17.0.9.zip",
+    "sha256":  "d52ca320d68e5be573ceb9580af3ec1ad2c12d219b920c1bc481fe9ecce2a86c",
+    "notes":  "新增配图提示 Excel 导出：每集除「配图提示.txt」外，还会生成「配图提示.xlsx」，可在表格里直接筛选、勾选、替换画面\r\nExcel 带表头样式、冻结首行、自动筛选，列宽已调好；不需要装 Excel 以外的插件",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
