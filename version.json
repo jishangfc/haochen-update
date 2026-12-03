@@ -1,8 +1,8 @@
 {
-    "version":  "20.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v20.0.7/haochen_v20.0.7.zip",
-    "sha256":  "fe3f06b7da330d093bbf469363037cf51fb9b4219b219e67296e076484b128d5",
-    "notes":  "新建行时「解说文案」格直接显示「AI 重写文案（默认）」灰色斜体，一看就知道默认会做什么\r\n点这个占位格会弹文案菜单；真正写入文案后自动变黑色正常字体，占位不会被当作文案入队",
+    "version":  "20.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v20.0.8/haochen_v20.0.8.zip",
+    "sha256":  "786d391ccc2159258b3b1fc1c968194664b12971f7aa47f4a6360fbb90502994",
+    "notes":  "修好文案单元格显示：用下拉里的粘贴/AI写/双版对比/立即改写/钩子句写入后，单元格正确显示内容并转成黑色正常字体\r\n手动双击编辑结束后也会自动规整：空内容回填「AI 重写文案（默认）」灰色提示",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
