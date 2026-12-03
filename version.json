@@ -1,8 +1,8 @@
 {
-    "version":  "16.0.10",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v16.0.10/haochen_v16.0.10.zip",
-    "sha256":  "1022d9524ad25940aebde0eb246e8f1b7a92245bc162c14876acfeee44ab9c78",
-    "notes":  "新增片头片尾：一键成片里点「片头片尾…」，可选视频或图片做片头和片尾，设置各自时长，出片自动拼接\r\n片头片尾设置会记住，下次继续用；视频素材等比铺满画布，图片按设定秒数静止显示",
+    "version":  "17.0.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v17.0.1/haochen_v17.0.1.zip",
+    "sha256":  "be4bdd1fba25289a149b17d41ee5fbf59d4f719252a57df39bafc1dd7ef0c7ee",
+    "notes":  "字幕新增关键词高亮：每句自动挑 1~2 个关键词（人名、物件、关键动作）放大并变色，一眼抓住重点\r\n「字幕样式…」里可开关、调放大比例（100%~160%）和颜色（黄/橙/红/绿）",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
