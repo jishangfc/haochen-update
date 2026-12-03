@@ -1,8 +1,8 @@
 {
-    "version":  "16.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v16.0.3/haochen_v16.0.3.zip",
-    "sha256":  "ef67f7ce7b749452b258b500675b2738056866497f352feb0e78d725ab6c0f0a",
-    "notes":  "一键成片文案入口补齐：可以手动粘贴/编辑文案，也可以让 AI 从主题直接写一篇解说稿，默认自动改写\r\n新增「粘贴文案…」「AI 写文案…」两个按钮；「AI自动改写文案」默认勾选",
+    "version":  "16.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v16.0.5/haochen_v16.0.5.zip",
+    "sha256":  "277dfe1be7afbb436afc1d6348ea4936712b7946b5bf03b2134406b7a4bfd6aa",
+    "notes":  "完整包与升级包统一改用 HCEditing 命名，避免中文目录名导致的打包与覆盖异常\r\n软件显示名统一为 HC超级智剪",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
