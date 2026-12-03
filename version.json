@@ -1,8 +1,8 @@
 {
-    "version":  "16.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v16.0.9/haochen_v16.0.9.zip",
-    "sha256":  "ca9e6adf38d12bcea020b8017d154abc273a71e48cc16630ac15ea38e055c7e5",
-    "notes":  "新增多音色分段配音：自动分出原片里有几个说话人，每段文字用对应人物的音色生成配音，再拼成整条，接近真人多人解说\r\n一键成片新增「多音色分段」勾选（会自动开启原片分声）",
+    "version":  "16.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v16.0.10/haochen_v16.0.10.zip",
+    "sha256":  "1022d9524ad25940aebde0eb246e8f1b7a92245bc162c14876acfeee44ab9c78",
+    "notes":  "新增片头片尾：一键成片里点「片头片尾…」，可选视频或图片做片头和片尾，设置各自时长，出片自动拼接\r\n片头片尾设置会记住，下次继续用；视频素材等比铺满画布，图片按设定秒数静止显示",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
