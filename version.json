@@ -1,8 +1,8 @@
 {
-    "version":  "16.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v16.0.8/haochen_v16.0.8.zip",
-    "sha256":  "31201928a14763a7af19c188fc88ffaf5da58698d54c3f79fcf08cf2e08c1149",
-    "notes":  "一键成片新增「保留原片原声」：自动把原片里和文案意思相近的原声片段插回对应句子后面，更有临场感（每段不超过 4 秒）\r\n质检报告会统计原声插入段数",
+    "version":  "16.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v16.0.9/haochen_v16.0.9.zip",
+    "sha256":  "ca9e6adf38d12bcea020b8017d154abc273a71e48cc16630ac15ea38e055c7e5",
+    "notes":  "新增多音色分段配音：自动分出原片里有几个说话人，每段文字用对应人物的音色生成配音，再拼成整条，接近真人多人解说\r\n一键成片新增「多音色分段」勾选（会自动开启原片分声）",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
