@@ -1,8 +1,8 @@
 {
-    "version":  "18.0.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.5/haochen_v18.0.5.zip",
-    "sha256":  "db1a6e77847bce481b0e64d125f7a14e6a3c898342711169e443e2f36773884c",
-    "notes":  "新增一键导出投稿包：出片后自动把成片、精选封面、文案、配图提示、投稿信息打成一个 zip，直接上传平台\r\n投稿信息里给出标题候选、简介建议、话题词（按文案主题词自动挑）\r\n一键成片底部新增「投稿包」勾选",
+    "version":  "18.0.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.6/haochen_v18.0.6.zip",
+    "sha256":  "cdf5d46858d4add2d9c8f1cbafd3cbf0f2d93d53c0f97aec91a8f6e686326487",
+    "notes":  "音色库新增导入/导出：点「导出音色库…」把全部音色和参考音频打成一个 zip；到新电脑点「导入音色库…」即可还原\r\n导入时自动跳过重名音色、缺文件的条目，并保留分组信息；音色库窗口加高，按钮分三行排列",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
