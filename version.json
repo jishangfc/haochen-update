@@ -1,8 +1,8 @@
 {
-    "version":  "15.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v15.0.4/haochen_v15.0.4.zip",
-    "sha256":  "262b2bebe786ceddb4e2a8f7ffdcec04dd4a3569bc5ce6da6b73d8bf7dd85dee",
-    "notes":  "修复激活问题：客户端「本机机器码」改成和授权工具一致的格式（3621-4429-E23A-76AC），复制出来直接能生成激活码\r\n授权工具放宽输入：带横线、不带横线、大小写都认，长度异常会提示确认",
+    "version":  "15.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v15.0.5/haochen_v15.0.5.zip",
+    "sha256":  "673620c61f330ef215a3aa79bf6304456b00e441bb61c1112f564149ed5c8c9a",
+    "notes":  "发版方式升级：以后每次更新都会同时出「升级包」和「完整安装包」，新客户或重装直接用完整包，解压即用\r\n补齐完整包内容（含启动脚本、说明、批量剪辑模板），避免客户拿到的功能和本机不一致",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
