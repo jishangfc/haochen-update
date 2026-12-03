@@ -1,8 +1,8 @@
 {
-    "version":  "18.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.6/haochen_v18.0.6.zip",
-    "sha256":  "cdf5d46858d4add2d9c8f1cbafd3cbf0f2d93d53c0f97aec91a8f6e686326487",
-    "notes":  "音色库新增导入/导出：点「导出音色库…」把全部音色和参考音频打成一个 zip；到新电脑点「导入音色库…」即可还原\r\n导入时自动跳过重名音色、缺文件的条目，并保留分组信息；音色库窗口加高，按钮分三行排列",
+    "version":  "18.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v18.0.7/haochen_v18.0.7.zip",
+    "sha256":  "f85388d4dbbf7b9be5a059ada1f2b48832f9c53a6059c20b440b2495145f27c8",
+    "notes":  "失败重试升级为「换方案重试」：显存不足自动降克隆并发+开小显存模式+清显存；渲染/编码错误自动改成填充适配；网络问题自动等更久；素材缺失/磁盘满/授权问题不浪费时间直接判失败\r\n日志会写明这次换了什么方案",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
