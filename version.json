@@ -1,8 +1,8 @@
 {
-    "version":  "14.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.8/haochen_v14.0.8.zip",
-    "sha256":  "b967e102f19d5af42215371371d66df43814b2646061a81bd45e12ff3207008b",
-    "notes":  "修复「视频数」显示：现在等于本次实际加入的视频数量——拖一个视频就是 1，选几个文件就是几个；加文件夹只取第一层视频，不再递归统计整棵目录",
+    "version":  "14.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.9/haochen_v14.0.9.zip",
+    "sha256":  "6d39b909f1b79178f912ba784a71f7ef10a7aadc2f02fd9e038939faf527fe85",
+    "notes":  "一键成片加入视频时会弹框确认：加入 2 个以上视频时，选择「一个任务（当素材混剪，出 1 个成片）」或「每个视频一个任务（一集一个成片）」\r\n视频数严格按实际加入的视频个数显示，不再把文件夹里的其它文件算进来",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
