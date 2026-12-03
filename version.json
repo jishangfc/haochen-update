@@ -1,8 +1,8 @@
 {
-    "version":  "22.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v22.0.9/haochen_v22.0.9.zip",
-    "sha256":  "86c31427ebb0ccd795b24613ec799d644a41d131e31cbd338d5383a2f2e7ac7d",
-    "notes":  "一键成片按钮按功能区重新归类：文案区、配音区、BGM区、视频分析区、封面与输出区、批量与效率区\r\n去掉与公共区重复的按钮（系统音色不再露出），表格高度收紧，各功能区带边框标题更清楚",
+    "version":  "22.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v22.0.10/haochen_v22.0.10.zip",
+    "sha256":  "a29afbc2c772b94da741bf104f4558c4b1c74f76fe4cca937263f4303ca58044",
+    "notes":  "一键成片底部按钮正式分成六个功能区（文案区/配音区/BGM区/视频分析区/封面与输出区/批量与效率区），带边框标题\r\n修好上一版按钮重叠：归类改到窗口显示时执行，并跳过不存在的控件，共归位 33 个按钮与开关",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
