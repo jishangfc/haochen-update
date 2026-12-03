@@ -1,8 +1,8 @@
 {
-    "version":  "15.0.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v15.0.5/haochen_v15.0.5.zip",
-    "sha256":  "673620c61f330ef215a3aa79bf6304456b00e441bb61c1112f564149ed5c8c9a",
-    "notes":  "发版方式升级：以后每次更新都会同时出「升级包」和「完整安装包」，新客户或重装直接用完整包，解压即用\r\n补齐完整包内容（含启动脚本、说明、批量剪辑模板），避免客户拿到的功能和本机不一致",
+    "version":  "15.0.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v15.0.6/haochen_v15.0.6.zip",
+    "sha256":  "a0307f76b793fd4892e6bb9833bb60181794301481efd1b4a359bdf6940dfe88",
+    "notes":  "修复升级窗口里「百度网盘下载 / 夸克网盘下载」点了没反应：现在会优先用电脑上真实的浏览器打开（Edge/Chrome/火狐/360 等），不再依赖系统默认程序\r\n万一所有浏览器都打不开，会自动把链接复制到剪贴板并弹窗提示手动粘贴",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
