@@ -1,8 +1,8 @@
 {
-    "version":  "14.0.10",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.10/haochen_v14.0.10.zip",
-    "sha256":  "730c7b1bc4d5b18b2548ff62e7a233ba0a74203025abc42f114d23feb6185c53",
-    "notes":  "字幕匹配改为严格同名/同集：字幕文件名必须和视频对应（允许 1080P、第0X集 这类后缀，但集数编号必须一致），否则不会强行关联，避免把第 2 集的字幕套到第 1 集\r\n表格「字幕状态」列会显示「未匹配（第01集 没有同名字幕）」，一眼看出是不是字幕名不对",
+    "version":  "15.0.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v15.0.1/haochen_v15.0.1.zip",
+    "sha256":  "7165db100fc523d59f2cbbbccbc3878bc34e405c66ab936c51dd1041965bb9e2",
+    "notes":  "一键解说第一步落地：新增「原片分声」——把原片音轨按段切分并行做 AI 分离，得到纯人声和纯背景乐；人声用来做克隆参考，背景乐直接当 BGM（没指定 BGM 时自动使用）\r\n一键成片新增「原片分声」勾选（默认开），慢机器可分多段并行，最后自动合并",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
