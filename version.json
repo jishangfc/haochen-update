@@ -1,8 +1,8 @@
 {
-    "version":  "15.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v15.0.8/haochen_v15.0.8.zip",
-    "sha256":  "00bc6f6c5e2e6800a173d66d821181e0e052e6ddd160eb04a84b5fc4ed0a4721",
-    "notes":  "升级失败时会给出一键修复：自动关闭软件并用管理员权限重新安装，装完提示重启\r\n升级过程会记一份安装日志（软件目录里 update_install.log），失败时能看出是哪几个文件没写进去\r\n装完会核对版本号，版本没变会当场提示并给出修复选项",
+    "version":  "15.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v15.0.9/haochen_v15.0.9.zip",
+    "sha256":  "fd0cd2625a8dfd906ee3985bb674d9e3de10e69a0eac467d30b394820e9801c2",
+    "notes":  "修复一键解说任务失败：之前会多跑一步旧的声音克隆，因为没带独立文案而中断；现在只走音色库克隆，不再冲突\r\n克隆配音步骤更稳：找不到独立文案时会自动跳过，不会让整条任务失败",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
