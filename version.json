@@ -1,8 +1,8 @@
 {
-    "version":  "21.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v21.0.6/haochen_v21.0.6.zip",
-    "sha256":  "9108e7f7c4b03e93be4325eb409c40c363ff84a165a3fa4a0684df9267d75d01",
-    "notes":  "任务状态栏重新排版：按钮分 5 行排列，不再堆在一起\r\n第1行：开始队列 / 暂停 / 停止 / 移除 / 清空队列 / 打开输出 / 字幕开关 / BGM开关 / 克隆开关 / 清显存 / 清内存 / 清除已完成\r\n第2行：失败重试次数与间隔 / 通知设置 / 对比预览 / 定时开跑 / 完成后关机\r\n第3行：素材库索引 / 环境自检 / 清除记忆 / 字幕AI纠错 / 生成剪映工程 / 片尾接未剪素材\r\n第4行：抹除画面文字 / 排除含字镜头 / 快速质检 / OCR采样 / 一键清显存+内存 / 任务前后自动清理 / 小显存模式\r\n第5行：高精度音画同步 / 卡点 / 运镜 / 平台转场 / 字幕识别 / 字幕精修 / 碎剪强度",
+    "version":  "21.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v21.0.7/haochen_v21.0.7.zip",
+    "sha256":  "36bcad423aa456d5a9088336f04a14a47a942fb02d26f898df2aca5e80125d1e",
+    "notes":  "任务状态栏第一行按钮加宽、统一 9 号字：「清空队列」「打开输出」「字幕开关」「BGM开关」「克隆开关」「清除已完成」不再折行截断\r\n按钮总宽重新分配，正好铺满面板一行",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
