@@ -1,8 +1,8 @@
 {
-    "version":  "11.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v11.0.9/haochen_v11.0.9.zip",
-    "sha256":  "2d1494fd29cde03335e0b33721653a0e360f891773869a3e1dfee0ad0dea7f38",
-    "notes":  "任务失败必留记录：失败时在素材文件夹（和成品文件夹）生成「剪辑失败原因_任务名.txt」，里面有失败原因、软件版本、ffmpeg、显卡显存、平台服务状态、本次参数（敏感项自动隐藏）和最后几十行日志，发给售后能一眼分清是素材问题还是软件问题\r\n启动失败、运行异常也会写这份记录，不再只有正常退出才写",
+    "version":  "11.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v11.0.10/haochen_v11.0.10.zip",
+    "sha256":  "d468595bc2404d9e2e61687aa64252d35240de43b6ecea5e70d5157dcfabfc79",
+    "notes":  "带字幕素材处理优化：检测到画面底部有烧录字幕时，第一步就自动裁掉字幕带，后面的识别与匹配更干净（素材标记「无字幕」的任务不裁）\r\n新增「运镜」档位：关/轻/中/重。觉得画面晃、推拉太猛就选「轻」或「关」，默认中\r\n加任务时自动检查输出目录：已经有成片的任务直接标为已完成（不重复剪），没有成片的保持待处理，方便二次加工",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
