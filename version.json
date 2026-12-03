@@ -1,8 +1,8 @@
 {
-    "version":  "13.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v13.0.3/haochen_v13.0.3.zip",
-    "sha256":  "22d1f7598f790259e4a0c2b0769379e0addef64c9e907959d55a3e9ee496b17f",
-    "notes":  "BGM 设置窗口支持拖拽：把音频文件直接拖进窗口（或拖到那行路径文字上）就设置好了，不用再一层层点文件夹\r\n拖进来的文件也会检查是不是网盘占位，0字节会当场提示",
+    "version":  "13.0.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v13.0.4/haochen_v13.0.4.zip",
+    "sha256":  "93b1846955812ab9c3901bb6f7420896888e63c13521c3a0e15ae83b34e83696",
+    "notes":  "配音与 BGM 支持更多格式：wav / mp3 / m4a / aac / flac / ogg / opus / wma / ape / aiff / ac3 / amr / wv / mka / mp2，甚至可以直接丢视频文件（自动提取音轨）\r\n格式不对也没关系，程序会自动转成标准 wav 再处理（克隆参考音色、配音、BGM 都适用）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
