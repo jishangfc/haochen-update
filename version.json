@@ -1,8 +1,8 @@
 {
-    "version":  "20.0.10",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v20.0.10/haochen_v20.0.10.zip",
-    "sha256":  "7c4cb1c71ebdcef3af142b209b4e858f6ea7bd73c9b4428815c9075fdd6b632d",
-    "notes":  "修好拖文件夹识别不到视频：扫描改为忽略大小写、找不到就再往下看一层，并在日志里报「找到 N 个视频」\r\n文案下拉改为直接打开窗口（不再依赖隐藏按钮），点「手动输入 / 粘贴文案…」和「AI 按主题写文案…」都能正常弹窗",
+    "version":  "21.0.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v21.0.1/haochen_v21.0.1.zip",
+    "sha256":  "4a62c31e5fb65379f91eb6fc30ced27e04498d0992ee1b1f368543bca456fe3e",
+    "notes":  "有字幕的素材：文案格自动显示「按字幕 AI 改写（N 条）」，不需要填文案，入队自动按 SRT 逐句改写并做时间戳对齐\r\n拖入诊断：日志会打印收到的路径、扫描到几个视频，方便定位「没有视频」；路径支持去掉引号、忽略大小写、多层查找",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
