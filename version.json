@@ -1,8 +1,8 @@
 {
-    "version":  "14.0.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.5/haochen_v14.0.5.zip",
-    "sha256":  "b8ba7d137f43e6907663ae8f20a5a257a9db09b43603630d27d5b799602983e1",
-    "notes":  "一键成片新增解说工作流：素材带同名 SRT 时，自动用素材音频校正/补全时间戳，再让 AI 按「不新增内容、提高原创度」逐句改写，并把每句映射回原片时间戳，剪辑时优先用对应时间段的画面\r\n新增「SRT校正+AI改写」开关（默认开）和「写作指令…」按钮：指令可自行优化，改完保存即生效\r\n自动截取原片 15 秒做克隆参考音，配音默认用影片原声克隆（也可自己选音色或现成配音）",
+    "version":  "14.0.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.6/haochen_v14.0.6.zip",
+    "sha256":  "5223628336428639bc6967bfd0ea06a116bf02350967aac825c08a33d1021475",
+    "notes":  "影视解说流程修正：SRT 由用户事先准备，表格新增「SRT字幕」列（双击可单独指定），也可点底部「选字幕…」统一选；没指定时才按文件名自动匹配\r\n解说素材通常已去掉烧录字幕：勾选「无字幕」列即可完全不做字幕带裁剪",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
