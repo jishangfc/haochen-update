@@ -1,8 +1,8 @@
 {
-    "version":  "12.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v12.0.9/haochen_v12.0.9.zip",
-    "sha256":  "312559179c1b366e05ab06bad90cc9f2539f44a134040581481cd7ac5361aa6e",
-    "notes":  "新增音画同步技能：字幕时间与配音严格对应，每句都必须有画面覆盖，缺一块质检直接报出来\r\n字幕与画面建立时间戳映射：任务目录里生成 sync_map.json，记录每句字幕的时间、对应镜头、源片入点，方便回溯\r\n原片台词优先：原视频自带台词/字幕和文案某句意思相近时，自动优先选用那些片段，画面和内容更贴合",
+    "version":  "12.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v12.0.10/haochen_v12.0.10.zip",
+    "sha256":  "3aa14e2d368d038e3ad639de8a2827e4adb6b436357ba4f73cd6ddfadd1ae946",
+    "notes":  "新增原片字幕技能：素材旁边有同名 SRT/ASS 字幕时，自动读进来，并用素材音频识别结果校正每条字幕的时间戳\r\n原片字幕和画面关联：校正后的台词会挂到对应镜头，文案某句和原片台词意思相近时优先选那段，画面和内容更贴\r\n字幕文件格式支持 .srt / .ass / .vtt，放成「视频同名.srt」即可自动生效",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
