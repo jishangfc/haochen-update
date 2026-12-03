@@ -1,8 +1,8 @@
 {
-    "version":  "16.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v16.0.7/haochen_v16.0.7.zip",
-    "sha256":  "7c15f0b22a8d65fd702c9c879055470b8361e96e7feab1cd0c350c0bddfa24e4",
-    "notes":  "整体更名完成：程序目录、主程序文件、安装包文件名统一为 HCEditing，界面显示为 HC超级智剪\r\n内部引擎调用统一走 HCEngine，旧目录名不再使用；打包前自动清理旧文件，避免混淆",
+    "version":  "16.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v16.0.8/haochen_v16.0.8.zip",
+    "sha256":  "31201928a14763a7af19c188fc88ffaf5da58698d54c3f79fcf08cf2e08c1149",
+    "notes":  "一键成片新增「保留原片原声」：自动把原片里和文案意思相近的原声片段插回对应句子后面，更有临场感（每段不超过 4 秒）\r\n质检报告会统计原声插入段数",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
