@@ -1,8 +1,8 @@
 {
-    "version":  "20.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v20.0.9/haochen_v20.0.9.zip",
-    "sha256":  "98ce5a0c87d0c702ccf5f2001133a796de2a45410a0d35fb5524b4668b44d286",
-    "notes":  "文案下拉精简为 3 项：AI 改写文案（默认）/ 手动输入·粘贴文案… / AI 按主题写文案…\r\n修好下拉点了没反应的问题（原来调用的按钮被隐藏导致点击无效），现在点任一选项都会正常打开对应窗口\r\n单元格默认提示统一为「AI 改写文案（默认）」",
+    "version":  "20.0.10",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v20.0.10/haochen_v20.0.10.zip",
+    "sha256":  "7c4cb1c71ebdcef3af142b209b4e858f6ea7bd73c9b4428815c9075fdd6b632d",
+    "notes":  "修好拖文件夹识别不到视频：扫描改为忽略大小写、找不到就再往下看一层，并在日志里报「找到 N 个视频」\r\n文案下拉改为直接打开窗口（不再依赖隐藏按钮），点「手动输入 / 粘贴文案…」和「AI 按主题写文案…」都能正常弹窗",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
