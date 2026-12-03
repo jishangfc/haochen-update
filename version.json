@@ -1,8 +1,8 @@
 {
-    "version":  "13.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v13.0.2/haochen_v13.0.2.zip",
-    "sha256":  "0ba5ca60e32e92049569f5e03d140bd9c578f9f36854c79bff9c5a0ebd7319fc",
-    "notes":  "BGM 缺失提前拦：勾了「加 BGM」但文件读不到（网盘没下载/改名）时，开剪前就弹窗问「继续无BGM / 跳过这条」，不再闷头剪完才发现没音乐\r\nBGM 设置窗口会显示文件状态：「[已找到]」或「[文件缺失/未下载]」，一眼看出问题",
+    "version":  "13.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v13.0.3/haochen_v13.0.3.zip",
+    "sha256":  "22d1f7598f790259e4a0c2b0769379e0addef64c9e907959d55a3e9ee496b17f",
+    "notes":  "BGM 设置窗口支持拖拽：把音频文件直接拖进窗口（或拖到那行路径文字上）就设置好了，不用再一层层点文件夹\r\n拖进来的文件也会检查是不是网盘占位，0字节会当场提示",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
