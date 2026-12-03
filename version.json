@@ -1,8 +1,8 @@
 {
-    "version":  "19.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v19.0.4/haochen_v19.0.4.zip",
-    "sha256":  "13014c48174d15527db96f543d025ca4bf5087870e2b767dc556fd5ffdfb980b",
-    "notes":  "通知带失败截图：任务失败时自动从半成品抽一帧存成「失败画面.jpg」，邮件通知会附上，一眼看出问题在哪\r\n队列支持拖拽排序：按住某一行拖动即可调整处理顺序，勾选和参数不会丢\r\n归档可同步网盘：归档设置里填个网盘同步目录（如百度网盘同步空间），出片后自动复制过去由网盘上传",
+    "version":  "19.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v19.0.5/haochen_v19.0.5.zip",
+    "sha256":  "3a6a6e23022d2fb54d8f88117e965bfc642bd2ae763c88cece35cea1806cb552",
+    "notes":  "一键成片一次接入 12 项能力：场景评分选帧、BGM 人声避让、字幕 LLM 纠错、人声降噪、统一调色、卡点对齐、黄金三秒钩子句、智能断句、剪映工程包、胶片颗粒、多集色彩统一、BGM BPM 检测\r\n界面新增：人声降噪 / BGM避让 / 胶片颗粒 / 调色下拉 / 卡点 / 智能断句 / 剪映包 / 色彩统一(含参考帧选择)\r\n已用合成素材跑通完整链路：质检通过、剪映工程包生成、封面优选正常",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
