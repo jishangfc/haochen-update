@@ -1,8 +1,8 @@
 {
-    "version":  "14.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.7/haochen_v14.0.7.zip",
-    "sha256":  "92095f791f4587d163c7c43c8f47fb6b76a0f3c868d20aa3e4ecfb2948aa09ef",
-    "notes":  "解说字幕改为全自动：不再需要手动选 SRT，加素材时自动读取旁边的字幕文件，表格「字幕状态」列直接显示「已读取 N 条（文件名）」或「无字幕文件」\r\n剪辑技能库照旧，字幕/时间戳对齐自动完成",
+    "version":  "14.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v14.0.8/haochen_v14.0.8.zip",
+    "sha256":  "b967e102f19d5af42215371371d66df43814b2646061a81bd45e12ff3207008b",
+    "notes":  "修复「视频数」显示：现在等于本次实际加入的视频数量——拖一个视频就是 1，选几个文件就是几个；加文件夹只取第一层视频，不再递归统计整棵目录",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
