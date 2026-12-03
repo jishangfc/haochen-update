@@ -1,8 +1,8 @@
 {
-    "version":  "12.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v12.0.3/haochen_v12.0.3.zip",
-    "sha256":  "585366a28b9f5b20a93a573f3dc5fd23deb244fed54f26b91aadf49ac194f2f6",
-    "notes":  "拖拽音频进来时会先检查文件是否真的在本地（网盘占位/0 字节当场提示，不会白跑一趟）\r\n重新任务省时：输出目录里已有配音就直接复用（不再重复生成），已有成片的任务自动标为已完成\r\n带货任务同样生效：已有配音不再重新克隆",
+    "version":  "12.0.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v12.0.4/haochen_v12.0.4.zip",
+    "sha256":  "156eb48e7846b04318a6f78d173a8f0a8d183148281788bb1970eeeac2301454",
+    "notes":  "裁掉字幕带后保持原始比例：画布仍用原视频分辨率，画面等比放大铺满、不拉伸不留黑边（实测 1280×720 原比例，四边无黑）\r\n质检新增黑边检测：成片任何一边出现黑边直接判失败，并写出可画面尺寸，方便定位",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
