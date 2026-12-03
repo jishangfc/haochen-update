@@ -1,8 +1,8 @@
 {
-    "version":  "16.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v16.0.6/haochen_v16.0.6.zip",
-    "sha256":  "ddae3ce2eeb5fdd8d3ed894f8b72777405348a6f0a720e0a50d069e9917b5cc4",
-    "notes":  "打包流程改进：每次打包前自动把旧程序文件与备份文件移出程序目录，避免旧文件被打进安装包",
+    "version":  "16.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v16.0.7/haochen_v16.0.7.zip",
+    "sha256":  "7c15f0b22a8d65fd702c9c879055470b8361e96e7feab1cd0c350c0bddfa24e4",
+    "notes":  "整体更名完成：程序目录、主程序文件、安装包文件名统一为 HCEditing，界面显示为 HC超级智剪\r\n内部引擎调用统一走 HCEngine，旧目录名不再使用；打包前自动清理旧文件，避免混淆",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
