@@ -1,8 +1,8 @@
 {
-    "version":  "19.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v19.0.6/haochen_v19.0.6.zip",
-    "sha256":  "b38d1abc13e53f19e0b4bd33a8ea9a8886c4947a001107b66e21ba684e6afa03",
-    "notes":  "新增「技能链」动态调用：一键成片里的「技能链…」可浏览技能库全部 243 项，勾选后按顺序自动调用\r\n某项不支持或参数不匹配会自动跳过，不影响出片；另有「自动推荐（安全集）」一键选 10 项常用能力\r\n实测：音频响度、降噪、BPM 检测等接口调用成功，缺参数的项会给出明确跳过原因",
+    "version":  "19.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v19.0.7/haochen_v19.0.7.zip",
+    "sha256":  "a6dbc68638d982ff6cb7d7939cb86dd3670b92cc4648c953174fa3176808246c",
+    "notes":  "技能链默认开启：第一次用会自动启用实测稳定的 6 项（响度、降噪、BPM、节拍、分镜、字幕带检测），不用任何设置就能跑\r\n已补齐字幕带检测的参数推断；默认以外的高级技能仍在「技能链…」里按需勾选",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
