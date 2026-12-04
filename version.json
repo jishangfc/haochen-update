@@ -1,8 +1,8 @@
 {
-    "version":  "23.8.0",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.0/haochen_v23.8.0.zip",
-    "sha256":  "282f9d9be432f07f8abd56001bb15423ba718a25622635c4c59185eb23eac4bd",
-    "notes":  "「技能链…」默认只勾「响度标准化」+「人声降噪」两项，出片更快更稳；想加别的可以在弹窗里再勾",
+    "version":  "23.8.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.1/haochen_v23.8.1.zip",
+    "sha256":  "6bf2bb8d6ec23535d6dabb3079e058ae7b30b70ad7bbde20a89f1ae022f8400d",
+    "notes":  "原创文案与原字幕结构不同也能匹配：先把原创文案用 AI 语义对齐到字幕区间，再按区间挑镜头，不再靠字数或关键词硬配\r\n镜头不够时长时向后借用画面并慢放补齐，画面与配音差从 20 秒收到 0.4 秒\r\n实测：17 句原创文案对应 88 条字幕、112 个镜头，成片 87.9 秒，QC PASS",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
