@@ -1,8 +1,8 @@
 {
-    "version":  "23.5.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.9/haochen_v23.5.9.zip",
-    "sha256":  "42dca6c2be957fd5182c0d1241ab81523199810c884d32b0f19bc7f9c37285ed",
-    "notes":  "极速模式：跳过原片分声，配音参考音直接从原片截 10 秒，背景音直接用原片音轨（小音量），不依赖本地音色库和本地BGM\r\n实测：8 段剪辑 + 混音只用 9.9 秒出片（不含改写与配音）\r\n整条流程省掉约 40 秒分声时间；想恢复分声把环境变量 HC_FAST 设为 0 即可",
+    "version":  "23.6.0",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.0/haochen_v23.6.0.zip",
+    "sha256":  "ef298379b7e1455b0029ff0671fbf412d7af7f0fc7486b7beb8aa26553778137",
+    "notes":  "恢复干净模式（默认先分声）：参考音用分离出的人声截 10 秒，BGM 用分离伴奏并做高通/低通净化 + 随配音自动避让压低\r\n通用消重保留并加强：每段首尾各抽 4%、变速抖动、每 3 段轻微放大、每 4 段镜像翻转\r\n实测：8 段剪辑成 34 秒成片，7.1 秒完成，时长与配音完全对齐",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
