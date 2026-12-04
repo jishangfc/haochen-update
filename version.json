@@ -1,8 +1,8 @@
 {
-    "version":  "23.6.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.5/haochen_v23.6.5.zip",
-    "sha256":  "607107250e32e94afab03bfe99cd2b589960d57c66672e80b8cb5032b982dee8",
-    "notes":  "一键成片默认方案定型：本地默认音色克隆 + 音乐库随机BGM，默认不分声，稳定不爆显存\r\n音画同步修正：按字幕区间取画面时自动向外扩展补足，画面与配音时长差从 20 秒收到 1 秒内\r\n防止字幕被整篇文案塌成一条：条数异常时自动从 SRT 重建（实测 88 条）\r\n实测一条 552 字文案：20 句配音 88.2 秒，成片 88.2 秒，QC PASS、打包成功",
+    "version":  "23.6.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.6/haochen_v23.6.6.zip",
+    "sha256":  "e221cbe668707b75924f5f386db682f9245882f5df1b05c9ea86c9ff37a5bc3c",
+    "notes":  "剪辑节奏改为「按配音时长取画面、接近 1 倍速」：取消区间外扩与补末帧，避免画面错位和跳帧\r\n字幕区间以 AI 判定的起点为准顺序取画面，变速只用 0.92~1.0 倍（只补抽首尾的差额），观看更顺\r\n实测：20 段变速全部 0.92 倍、0 段触顶，画面 87.96s / 配音 87.12s（差 0.84s），QC PASS",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
