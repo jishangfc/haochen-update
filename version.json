@@ -1,8 +1,8 @@
 {
-    "version":  "23.3.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.3.3/haochen_v23.3.3.zip",
-    "sha256":  "fa894684291744cb815379e1c816d77198567a5bcbc0e19e9296ea4da1a6e24f",
-    "notes":  "新建任务行默认勾上「无字幕」，此时「AI去水印」变灰锁死、不能勾；取消「无字幕」后自动解锁，两者互锁",
+    "version":  "23.3.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.3.4/haochen_v23.3.4.zip",
+    "sha256":  "da71dd732d8f682f5349707489f1e684c50cab733b86ba93f73abe3b6be1c458",
+    "notes":  "文案弹窗新增「清除所有」按钮：一键清空输入框和地址；清空后点保存也能通过，该行回退为「AI 自动生成文案」",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
