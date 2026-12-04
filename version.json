@@ -1,8 +1,8 @@
 {
-    "version":  "23.6.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.4/haochen_v23.6.4.zip",
-    "sha256":  "44a51de958973af95c51554cd5520f9068ca000061846c7b15cbf6e09475d0fb",
-    "notes":  "一键成片默认方案调整：配音改用本地默认音色克隆，BGM 改用音乐库随机，默认不再做原片分声，避免分离占满显存导致崩溃\r\n克隆服务未启动时自动拉起并等待就绪，不再出现整篇配音全部连不上\r\n音画同步加强：画面比配音短时自动用最后一帧补足，结尾不再被截断\r\n修好日志文件提前关闭导致任务一步都没跑就判失败的问题",
+    "version":  "23.6.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.5/haochen_v23.6.5.zip",
+    "sha256":  "607107250e32e94afab03bfe99cd2b589960d57c66672e80b8cb5032b982dee8",
+    "notes":  "一键成片默认方案定型：本地默认音色克隆 + 音乐库随机BGM，默认不分声，稳定不爆显存\r\n音画同步修正：按字幕区间取画面时自动向外扩展补足，画面与配音时长差从 20 秒收到 1 秒内\r\n防止字幕被整篇文案塌成一条：条数异常时自动从 SRT 重建（实测 88 条）\r\n实测一条 552 字文案：20 句配音 88.2 秒，成片 88.2 秒，QC PASS、打包成功",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
