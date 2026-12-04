@@ -1,8 +1,8 @@
 {
-    "version":  "23.8.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.2/haochen_v23.8.2.zip",
-    "sha256":  "a98fead4eaf625267c2a57c81904cef7e1c8aaecffa6b3dcb8379e66ec5c6ee3",
-    "notes":  "支持原创文案打乱顺序：结尾先写、开头后写、中途跳写都能正确对应到原字幕时间戳，再据此取画面\r\n对齐不再强制顺序递增，按内容意思逐句判断对应区间",
+    "version":  "23.8.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.3/haochen_v23.8.3.zip",
+    "sha256":  "d37579166f4573a6da2301b2887374613a1d44a8b10b15ad447c3f002689f56f",
+    "notes":  "对齐兜底升级：AI 对齐不足时改用本地语义相似度补配，仍支持乱序，不再退回按字数顺序硬配\r\n低配模式：显存低于 6GB 自动改用 Windows 系统语音，不加载克隆模型，零显存占用出配音\r\n出片尾部新增「步骤耗时汇总」，列出最慢的 5 步和总耗时，方便定位瓶颈",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
