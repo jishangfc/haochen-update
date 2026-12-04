@@ -1,8 +1,8 @@
 {
-    "version":  "23.3.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.3.5/haochen_v23.3.5.zip",
-    "sha256":  "ee901f93852f61af7e872d4f840b45d89e40be886dad537761a87c1e36a310f0",
-    "notes":  "「默认克隆音色」旁的按钮改成「音色库…」：点开就是带货混剪同一套音色库，可试听、导入新音色、设为默认，关掉后下拉自动刷新",
+    "version":  "23.3.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.3.6/haochen_v23.3.6.zip",
+    "sha256":  "215c451a89a8c36fc5b8e0acdd0b59e102df38f180d8665a686c3ae58fe42d7d",
+    "notes":  "「默认克隆音色」和「音色库…」不再灰掉，任何时候都能改；下拉一改就立刻保存为默认克隆音色",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
