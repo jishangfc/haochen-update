@@ -1,8 +1,8 @@
 {
-    "version":  "23.7.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.7.7/haochen_v23.7.7.zip",
-    "sha256":  "8f4aa319b6d3ed8e517a153e1385aa086b7416bbc41fac6f96c478ee61edcc1c",
-    "notes":  "修好「批量与效率区」重叠：AI文案/BGM 提示行不再被保存、打开项目按钮压住，区域加高到 146 像素",
+    "version":  "23.7.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.7.8/haochen_v23.7.8.zip",
+    "sha256":  "3980bfd7344f06d0a472a1a79ebb2bb705be2e49d058f3c9875ff71abca64c5c",
+    "notes":  "插件调度优化：一键成片直出模式不再预热 ASR/OCR 模型，省显存也省启动时间\r\n克隆模型已就绪时跳过重复加载（省几十秒）；分声前先看显存/内存/CPU，紧张时自动跳过并改用原片音轨\r\n任务开始会打印资源快照：显存、内存、CPU 占用，方便判断瓶颈",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
