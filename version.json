@@ -1,8 +1,8 @@
 {
-    "version":  "23.8.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.1/haochen_v23.8.1.zip",
-    "sha256":  "6bf2bb8d6ec23535d6dabb3079e058ae7b30b70ad7bbde20a89f1ae022f8400d",
-    "notes":  "原创文案与原字幕结构不同也能匹配：先把原创文案用 AI 语义对齐到字幕区间，再按区间挑镜头，不再靠字数或关键词硬配\r\n镜头不够时长时向后借用画面并慢放补齐，画面与配音差从 20 秒收到 0.4 秒\r\n实测：17 句原创文案对应 88 条字幕、112 个镜头，成片 87.9 秒，QC PASS",
+    "version":  "23.8.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.2/haochen_v23.8.2.zip",
+    "sha256":  "a98fead4eaf625267c2a57c81904cef7e1c8aaecffa6b3dcb8379e66ec5c6ee3",
+    "notes":  "支持原创文案打乱顺序：结尾先写、开头后写、中途跳写都能正确对应到原字幕时间戳，再据此取画面\r\n对齐不再强制顺序递增，按内容意思逐句判断对应区间",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
