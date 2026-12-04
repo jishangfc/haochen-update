@@ -1,8 +1,8 @@
 {
-    "version":  "23.2.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.2.8/haochen_v23.2.8.zip",
-    "sha256":  "25c6b32dc59627c70f30ca980193bb3b4307b416bf423225c6bfae68dcb40611",
-    "notes":  "配音方式五个选项加上①②③④⑤编号，每项右侧可「设为默认」；单元格里只显示编号加简写，一眼看出选的是第几种",
+    "version":  "23.2.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.2.9/haochen_v23.2.9.zip",
+    "sha256":  "d5e3350a421f9002587261cc2b2dd4af01fd16e4e607f1c73a0d16177b386ae8",
+    "notes":  "「配音文件」列改名为「配音方式」；单元格默认显示编号简写（①默认音色克隆～⑤上传配音），一眼看出用哪种方式",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
