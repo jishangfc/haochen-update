@@ -1,8 +1,8 @@
 {
-    "version":  "23.5.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.3/haochen_v23.5.3.zip",
-    "sha256":  "f6349f37d98556771f4246c15bcc115c6c8399598b72a7a4bf670e9df2022951",
-    "notes":  "修好字幕一直\"跳过\"的问题：管线现在和界面用同一套模糊匹配，_no_sub / 1080P 这类后缀不再影响匹配（实测一键解说_no_sub.mp4 ↔ 一键解说.srt 相似度 100，读到 88 句）\r\n万一真没有字幕：不再跳过配音，自动用文案或人声转写切段生成配音脚本\r\n失败重试次数会记住（改成 0 下次打开还是 0），重试=0 时首次失败即判失败，不再自动重跑",
+    "version":  "23.5.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.4/haochen_v23.5.4.zip",
+    "sha256":  "ef6c5fe127aaf9a480f1b3347749061a7a3f34ab750c68d9b9d4f082b4d4759b",
+    "notes":  "按字幕时间轴直接对齐：有字幕时跳过 ASR 识别，配音时间轴直接用 SRT 的时间戳，出片更快更准\r\n修正配音兜底时机：以前配音还没开始就被判定\"没有配音\"，导致误用原片原声；现在等配音跑完才决定\r\n启动提示里的音色名显示的是你实际设置的默认音色，不再固定显示旧值",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
