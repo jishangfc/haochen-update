@@ -1,8 +1,8 @@
 {
-    "version":  "23.7.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.7.3/haochen_v23.7.3.zip",
-    "sha256":  "b55ce8e6135d3163d406ec62508de3f43ec0a96dbfe8d18e11cbb3e2a5848f3e",
-    "notes":  "右侧「执行监视」重新并入主界面：窗口按屏幕加宽，面板固定贴右、高度与内容区一致，两者互不遮挡\r\n恢复上次窗口尺寸时同步修正面板位置，避免压住任务列表",
+    "version":  "23.7.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.7.4/haochen_v23.7.4.zip",
+    "sha256":  "0afd7603f1fe3580529f64d4779564f181f105b33779b45148ef37b9bc87a81e",
+    "notes":  "切换页签自动锁定功能：一键成片页会把「原声智能剪辑/带货混剪/卡点/字幕精修/推近」变灰，带货混剪页会锁解说专用项\r\n通用互斥：抹除画面文字 ↔ 排除含字镜头；影视解说二创 ↔ 原声/卡点/带货；小显存 ↔ 高精度/卡点/去水印",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
