@@ -1,8 +1,8 @@
 {
-    "version":  "23.1.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.1.6/haochen_v23.1.6.zip",
-    "sha256":  "fe53e28f67ff416610dc20506a40b427c682fe318b8b710c3139f60a7a635ac8",
-    "notes":  "点一下「解说文案」格就弹出编辑窗口：可直接粘贴、可上传 TXT（显示文件地址）、可让 AI 自动生成合格文案\r\n保存时自动写一份到素材目录并显示完整路径；单元格只显示开头一小段，点开看全文",
+    "version":  "23.1.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.1.7/haochen_v23.1.7.zip",
+    "sha256":  "3432e537fd169373a24ebbc6e1f19329a7c373be7458d5cfa552ca0625915f61",
+    "notes":  "修好点「解说文案」弹窗报错（窗体所有者设置错误），现在能正常打开编辑窗口\r\n拖放增强：表格、顶部提示条、整页空白处都能接视频与 TXT，并在日志里记录拖入格式，便于定位问题",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
