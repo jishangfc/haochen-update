@@ -1,8 +1,8 @@
 {
-    "version":  "23.4.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.4.8/haochen_v23.4.8.zip",
-    "sha256":  "a34a5a967162e4f44f7f14803d93a5f14601f09008cca57b5e61ec19a4d48641",
-    "notes":  "拖入素材后日志会补一行「字幕状态 / 配音方式 / BGM」，一眼能看出这行是否读到了字幕、用的是哪种配音和 BGM",
+    "version":  "23.4.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.4.9/haochen_v23.4.9.zip",
+    "sha256":  "976aa623e4ee005e14e52f1c7a859dec852737df2c8b5c15794be31a54f181ed",
+    "notes":  "「无字幕」勾选会完整传到管线：跳过去字幕/含字镜头排除/字幕遮盖，同时日志会写「无字幕素材（跳过去字幕处理）」\r\n勾了无字幕就不再走 AI 去水印；只有取消无字幕并勾 AI 去水印才执行去水印",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
