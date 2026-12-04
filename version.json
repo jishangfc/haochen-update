@@ -1,8 +1,8 @@
 {
-    "version":  "23.3.0",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.3.0/haochen_v23.3.0.zip",
-    "sha256":  "f2ee9c68dc4e5e221b70ec0a08645ea1149ea4d991f1a89d3d09a4b474bc6401",
-    "notes":  "配音方式列在渲染层兜底：即使行没写入值，也会显示默认方式的编号简写，不会再空白",
+    "version":  "23.3.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.3.1/haochen_v23.3.1.zip",
+    "sha256":  "8dc9c1b4705567a98bb72242dcb2a575a8cb805ceec0c7aa9ff0d715b34e956b",
+    "notes":  "配音方式默认改成第②项「原片分声克隆（10秒）」：每次打开都默认选它，单元格也显示「②原片10秒克隆」",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
