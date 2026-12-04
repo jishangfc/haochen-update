@@ -1,8 +1,8 @@
 {
-    "version":  "23.7.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.7.1/haochen_v23.7.1.zip",
-    "sha256":  "2ffebfb18fbf37304124e0b4675b9c5ccbb65092f65f4fca41c120f0722915cd",
-    "notes":  "保留右侧监视面板：窗口按屏幕加宽到能同时容纳表格与面板，表格宽度自动收窄，不再互相遮挡",
+    "version":  "23.7.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.7.2/haochen_v23.7.2.zip",
+    "sha256":  "02f4812a43d5e74770873b76ca38bff239f06aec15ee47414aa028491692311f",
+    "notes":  "恢复成你习惯的布局：主界面保持 1150 宽不变，右侧「执行监视」变成独立小窗，贴在主窗右边跟随移动，不再压住任务列表",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
