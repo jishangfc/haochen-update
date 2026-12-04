@@ -1,8 +1,8 @@
 {
-    "version":  "23.7.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.7.2/haochen_v23.7.2.zip",
-    "sha256":  "02f4812a43d5e74770873b76ca38bff239f06aec15ee47414aa028491692311f",
-    "notes":  "恢复成你习惯的布局：主界面保持 1150 宽不变，右侧「执行监视」变成独立小窗，贴在主窗右边跟随移动，不再压住任务列表",
+    "version":  "23.7.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.7.3/haochen_v23.7.3.zip",
+    "sha256":  "b55ce8e6135d3163d406ec62508de3f43ec0a96dbfe8d18e11cbb3e2a5848f3e",
+    "notes":  "右侧「执行监视」重新并入主界面：窗口按屏幕加宽，面板固定贴右、高度与内容区一致，两者互不遮挡\r\n恢复上次窗口尺寸时同步修正面板位置，避免压住任务列表",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
