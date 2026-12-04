@@ -1,8 +1,8 @@
 {
-    "version":  "23.6.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.6/haochen_v23.6.6.zip",
-    "sha256":  "e221cbe668707b75924f5f386db682f9245882f5df1b05c9ea86c9ff37a5bc3c",
-    "notes":  "剪辑节奏改为「按配音时长取画面、接近 1 倍速」：取消区间外扩与补末帧，避免画面错位和跳帧\r\n字幕区间以 AI 判定的起点为准顺序取画面，变速只用 0.92~1.0 倍（只补抽首尾的差额），观看更顺\r\n实测：20 段变速全部 0.92 倍、0 段触顶，画面 87.96s / 配音 87.12s（差 0.84s），QC PASS",
+    "version":  "23.6.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.7/haochen_v23.6.7.zip",
+    "sha256":  "7ef9f582c82ae5c9c6a5e265e713a0b93ac21423d2b78b8dc7442ee367c1b10a",
+    "notes":  "全新分镜方案上线（默认）：先智能切分镜，再用字幕给镜头归类，原创文案按语义挑镜头；不再按字幕硬切画面\r\n镜头比配音长：先缩首尾再变速（上限 1.5 倍）；镜头短：拼接相邻镜头并慢放（下限 0.5 倍），不跳帧不重复\r\n未用到的镜头会记到素材目录的「未被抽取素材.txt」，方便回看与二次补缺\r\n实测：17 句文案匹配 53 个镜头，成片 84.2 秒，QC PASS",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
