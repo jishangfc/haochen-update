@@ -1,8 +1,8 @@
 {
-    "version":  "23.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.0.8/haochen_v23.0.8.zip",
-    "sha256":  "8f1e742f7ee96f83801c0d30660d6ef56233630e4fa1b1344284737704f0dc5f",
-    "notes":  "修好原片分声：改用引擎自带的音源分离接口，能稳定产出「人声轨」和「伴奏轨」，不再报分离失败\r\n分声成功后，BGM 自动使用原片分离出的伴奏（并挖掉残留人声），配音可用原声 10 秒做克隆参考",
+    "version":  "23.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.0.9/haochen_v23.0.9.zip",
+    "sha256":  "3f88035b1c3a93ed6e15965f9a39448878078b21a8565e10291bb673ac0baece",
+    "notes":  "修好克隆配音的接口字段问题（参考音未被识别导致合成失败），原声 10 秒参考克隆现在可以正常合成\r\n原片分声改用引擎自带分离接口后，人声轨与伴奏轨都能稳定产出",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
