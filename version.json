@@ -1,8 +1,8 @@
 {
-    "version":  "23.4.0",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.4.0/haochen_v23.4.0.zip",
-    "sha256":  "b120beb2a27e61bff0980453e255de54cc723e891201094782bc6034a8bbd26d",
-    "notes":  "带货混剪页的「自定义加入」也改成「加入选中队列」：勾选一行或多行只加这些，没勾选时用点选的行；同样自动去重",
+    "version":  "23.4.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.4.1/haochen_v23.4.1.zip",
+    "sha256":  "862d7bf12723e4a04bdb8fcf4df0e5e3474ddbfc0fbf3000b843abe0deec4182",
+    "notes":  "一键成片页删除「从剪贴板…」按钮，工具栏更简洁",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
