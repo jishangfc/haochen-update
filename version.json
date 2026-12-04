@@ -1,8 +1,8 @@
 {
-    "version":  "23.4.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.4.4/haochen_v23.4.4.zip",
-    "sha256":  "a7ac3bd80eeeddc11c630f4571ef8e6e3afc1fc3cb90734ef231be94748914dc",
-    "notes":  "BGM 弹窗的「浏览…」「音乐文件夹…」都会弹出带拖放区的选择窗口：可把文件/文件夹直接拖进去，也可点「选择…」，选完显示完整地址，软件直接用该地址",
+    "version":  "23.4.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.4.5/haochen_v23.4.5.zip",
+    "sha256":  "38c1d361fae8675f10c4e8e659289f8b97b37f37165429179d43dd594ac0fec0",
+    "notes":  "一键成片新增「保存项目…」「打开项目…」：把当前所有行（素材、文案、配音方式、BGM 方式、无字幕/去水印）和下方设置一起存成 .hcproj.json，下次一键还原",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
