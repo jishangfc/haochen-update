@@ -1,8 +1,8 @@
 {
-    "version":  "23.7.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.7.8/haochen_v23.7.8.zip",
-    "sha256":  "3980bfd7344f06d0a472a1a79ebb2bb705be2e49d058f3c9875ff71abca64c5c",
-    "notes":  "插件调度优化：一键成片直出模式不再预热 ASR/OCR 模型，省显存也省启动时间\r\n克隆模型已就绪时跳过重复加载（省几十秒）；分声前先看显存/内存/CPU，紧张时自动跳过并改用原片音轨\r\n任务开始会打印资源快照：显存、内存、CPU 占用，方便判断瓶颈",
+    "version":  "23.7.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.7.9/haochen_v23.7.9.zip",
+    "sha256":  "58d29eb30b995d7ae3e4e8e84a34171c9aeb70546c610dc92eee63630bcb48a3",
+    "notes":  "「技能链…」现在对一键成片也生效：选中的技能会在合成后、质检前依次执行（音频响度/降噪/节拍、视频分镜等）\r\n一键成片页去掉多余的「AI文案/BGM 保存路径」提示行，界面更清爽",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
