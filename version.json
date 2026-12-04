@@ -1,8 +1,8 @@
 {
-    "version":  "23.1.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.1.1/haochen_v23.1.1.zip",
-    "sha256":  "98441ed6c04eaf8670f806ccaf5a227d00e8e693f2a92ebc800cb53203317b29",
-    "notes":  "原片分声已能稳定产出「人声轨 + 伴奏轨」；分声与配音前会自动检查引擎服务，服务掉了自动拉起\r\n分声失败会自动重试一次，避免偶发网络/加载失败中断整条任务",
+    "version":  "23.1.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.1.2/haochen_v23.1.2.zip",
+    "sha256":  "585000eb767316d5ef9efa9e1aba0ae78f07a43c41def314d9164be11cdae6bd",
+    "notes":  "彻底修掉「Invoke-WebRequest 安全提醒」弹窗：AI 改写工具单独运行时也默认关闭网页脚本解析，不会再弹",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
