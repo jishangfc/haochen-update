@@ -1,8 +1,8 @@
 {
-    "version":  "23.5.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.4/haochen_v23.5.4.zip",
-    "sha256":  "ef6c5fe127aaf9a480f1b3347749061a7a3f34ab750c68d9b9d4f082b4d4759b",
-    "notes":  "按字幕时间轴直接对齐：有字幕时跳过 ASR 识别，配音时间轴直接用 SRT 的时间戳，出片更快更准\r\n修正配音兜底时机：以前配音还没开始就被判定\"没有配音\"，导致误用原片原声；现在等配音跑完才决定\r\n启动提示里的音色名显示的是你实际设置的默认音色，不再固定显示旧值",
+    "version":  "23.5.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.5/haochen_v23.5.5.zip",
+    "sha256":  "b5e0d7d964b8546615c668ad00796ea342bbc46e1216eb43f7e2c46c89bcf821",
+    "notes":  "按你要求的顺序重做剪辑主线：字幕时间戳 → 逐句克隆配音 → 按字幕区间切原片画面 → 拼接 → 加分离伴奏，跳过分镜语义分析\r\n新增「字幕直出模式」：每句单独配音并记录真实时长，画面按该句字幕时间区间取，自动对齐，不再靠 ASR 反推\r\n实测：5 句切片 7.0 秒成片正常输出",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
