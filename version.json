@@ -1,8 +1,8 @@
 {
-    "version":  "23.5.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.5/haochen_v23.5.5.zip",
-    "sha256":  "b5e0d7d964b8546615c668ad00796ea342bbc46e1216eb43f7e2c46c89bcf821",
-    "notes":  "按你要求的顺序重做剪辑主线：字幕时间戳 → 逐句克隆配音 → 按字幕区间切原片画面 → 拼接 → 加分离伴奏，跳过分镜语义分析\r\n新增「字幕直出模式」：每句单独配音并记录真实时长，画面按该句字幕时间区间取，自动对齐，不再靠 ASR 反推\r\n实测：5 句切片 7.0 秒成片正常输出",
+    "version":  "23.5.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.6/haochen_v23.5.6.zip",
+    "sha256":  "57567921bad5e78c2cc0c5d577b6e2bbe2fc732a5dce87f2db2d3156af801aef",
+    "notes":  "补上缺失的「原创文案生成」环节：先按字幕逐句生成原创文案（每句字数不超过原字幕、意思一致用词换新），存为「AI重写原创文案.txt」\r\n原创文案与原字幕一句对一句，时间戳直接沿用该句字幕的时间，再据此对应到原片画面\r\n顺序改为：字幕→原创文案→分声→逐句克隆原创文案→按句切画面→加伴奏→质检打包\r\n实测 8 句改写全部成功（如「片头沈腾饰演的厨子徐福在」→「开场沈腾演的厨师徐福在」）",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
