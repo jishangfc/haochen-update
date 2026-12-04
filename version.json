@@ -1,8 +1,8 @@
 {
-    "version":  "23.5.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.6/haochen_v23.5.6.zip",
-    "sha256":  "57567921bad5e78c2cc0c5d577b6e2bbe2fc732a5dce87f2db2d3156af801aef",
-    "notes":  "补上缺失的「原创文案生成」环节：先按字幕逐句生成原创文案（每句字数不超过原字幕、意思一致用词换新），存为「AI重写原创文案.txt」\r\n原创文案与原字幕一句对一句，时间戳直接沿用该句字幕的时间，再据此对应到原片画面\r\n顺序改为：字幕→原创文案→分声→逐句克隆原创文案→按句切画面→加伴奏→质检打包\r\n实测 8 句改写全部成功（如「片头沈腾饰演的厨子徐福在」→「开场沈腾演的厨师徐福在」）",
+    "version":  "23.5.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.7/haochen_v23.5.7.zip",
+    "sha256":  "23f2cf08fe0fe6118030dbf743125db5ec8526550e39d952d613c1ab2e5d69ee",
+    "notes":  "改成整篇处理：字幕先拼成一篇原文 → 整篇生成一篇原创文案（字数不超过原文）→ 整篇配音（按句记录真实时长）\r\n再把原创文案按字数比例对应回原字幕句子，得到每句原创文案对应的原片画面时间段\r\n最后逐段抽掉首尾、按配音时长变速、拼接、混入分离伴奏（整套消重规则内置）\r\n实测：原文 690 字 → 改写 664 字（合规），文案连贯不再是一句一句硬改",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
