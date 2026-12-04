@@ -1,8 +1,8 @@
 {
-    "version":  "23.2.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.2.5/haochen_v23.2.5.zip",
-    "sha256":  "541ddd34871c25eb1dfa0ed984d361a8eb4289e11254c5f94e2a6391769196b8",
-    "notes":  "配音区改清楚：默认配音方式下拉（和弹窗同一套五项）+ 默认克隆音色，两个互锁——只有选「系统默认音色克隆」时音色下拉才能改\r\n点配音列弹窗里的选项与下方默认设置完全一致，行内选择优先于默认设置",
+    "version":  "23.2.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.2.6/haochen_v23.2.6.zip",
+    "sha256":  "73adcbd35558f72c257fecf1ec1805e8675d17e095f076241931d1fdb6bcf283",
+    "notes":  "配音列现在默认显示「未设置（点我设置）」，选完会显示所选方式或上传的文件名；双击该格也能打开设置窗口\r\n入队时该列会变成「将生成：xxx_配音.wav」，方便批量核对",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
