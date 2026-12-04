@@ -1,8 +1,8 @@
 {
-    "version":  "23.6.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.1/haochen_v23.6.1.zip",
-    "sha256":  "55955c1669caaac667e4a9ee297bf7f03835475300ff521d0140cccc448ce70d",
-    "notes":  "修好任务秒失败：日志文件提前关闭导致的写入异常已加保护，不会再一步都没跑就判失败\r\n顺序按你的要求：先整篇生成原创文案 → 再分声（超 3 分钟只分前 3 分钟）→ 再整篇配音 → 对齐 → 剪辑\r\n显存清理改成按需：只有剩余显存低于 1600MB 才清，不再每单都停平台重载",
+    "version":  "23.6.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.2/haochen_v23.6.2.zip",
+    "sha256":  "e51dcd672b93b860edcd22d7ce6dea3efa31f4ce5bd5e98d132d76f599fca6db",
+    "notes":  "改写指令加入黄金钩子：开头前两句必须抛悬念/冲突/反常识\r\n去掉原作者的自我介绍与结尾署名：不再出现「大家好我是XX」「关注我」「下期再见」这类内容，程序里也做了自动清洗\r\n实测：开头直接进入剧情钩子，结尾收在内容金句，全文 507 字（原文 690 字）",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
