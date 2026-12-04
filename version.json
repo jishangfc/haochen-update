@@ -1,8 +1,8 @@
 {
-    "version":  "23.7.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.7.4/haochen_v23.7.4.zip",
-    "sha256":  "0afd7603f1fe3580529f64d4779564f181f105b33779b45148ef37b9bc87a81e",
-    "notes":  "切换页签自动锁定功能：一键成片页会把「原声智能剪辑/带货混剪/卡点/字幕精修/推近」变灰，带货混剪页会锁解说专用项\r\n通用互斥：抹除画面文字 ↔ 排除含字镜头；影视解说二创 ↔ 原声/卡点/带货；小显存 ↔ 高精度/卡点/去水印",
+    "version":  "23.7.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.7.5/haochen_v23.7.5.zip",
+    "sha256":  "007d64af9444e51fda54e9e087697f32896fb1e1df0de0c0538f058773254473",
+    "notes":  "统一命名：页签「单个文件（项目制）」改为「项目制」；一键成片页的功能列与队列模式名统一为「一键成片」；批量页队列统一显示「批量文件夹」",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
