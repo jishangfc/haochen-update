@@ -1,8 +1,8 @@
 {
-    "version":  "23.7.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.7.5/haochen_v23.7.5.zip",
-    "sha256":  "007d64af9444e51fda54e9e087697f32896fb1e1df0de0c0538f058773254473",
-    "notes":  "统一命名：页签「单个文件（项目制）」改为「项目制」；一键成片页的功能列与队列模式名统一为「一键成片」；批量页队列统一显示「批量文件夹」",
+    "version":  "23.7.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.7.6/haochen_v23.7.6.zip",
+    "sha256":  "b71dd776bef377b9bec701cd8f5c1a415e7d13515a195390af551b0285970d1c",
+    "notes":  "修好一键成片工具栏重叠：「加入选中队列」不再压住「剪辑模式」标签，剪辑模式下拉与添加按钮重新排开",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
