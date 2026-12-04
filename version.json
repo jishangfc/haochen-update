@@ -1,8 +1,8 @@
 {
-    "version":  "23.2.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.2.6/haochen_v23.2.6.zip",
-    "sha256":  "73adcbd35558f72c257fecf1ec1805e8675d17e095f076241931d1fdb6bcf283",
-    "notes":  "配音列现在默认显示「未设置（点我设置）」，选完会显示所选方式或上传的文件名；双击该格也能打开设置窗口\r\n入队时该列会变成「将生成：xxx_配音.wav」，方便批量核对",
+    "version":  "23.2.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.2.7/haochen_v23.2.7.zip",
+    "sha256":  "f87ccb6b5bcf4f52414aaf2a2705eabd819268abe2e94fe3f941175098c73482",
+    "notes":  "修好「默认克隆音色」一直显示未设置的问题：音色文件按相对路径解析到音色库目录，现在能正确读到「武侠配音」\r\n弹窗选项措辞写清楚：原片分声克隆=截原片 10 秒人声做参考，分声失败自动改用默认音色；系统默认音色克隆=用音色库默认音色",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
