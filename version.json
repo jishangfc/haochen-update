@@ -1,8 +1,8 @@
 {
-    "version":  "23.5.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.7/haochen_v23.5.7.zip",
-    "sha256":  "23f2cf08fe0fe6118030dbf743125db5ec8526550e39d952d613c1ab2e5d69ee",
-    "notes":  "改成整篇处理：字幕先拼成一篇原文 → 整篇生成一篇原创文案（字数不超过原文）→ 整篇配音（按句记录真实时长）\r\n再把原创文案按字数比例对应回原字幕句子，得到每句原创文案对应的原片画面时间段\r\n最后逐段抽掉首尾、按配音时长变速、拼接、混入分离伴奏（整套消重规则内置）\r\n实测：原文 690 字 → 改写 664 字（合规），文案连贯不再是一句一句硬改",
+    "version":  "23.5.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.8/haochen_v23.5.8.zip",
+    "sha256":  "b68bb5424ddf45061491858982944281de33ed52aca0e311bb7f66f40ce49221",
+    "notes":  "原创文案与字幕的对应关系改由 AI 判断：一条原创文案可以对应多条字幕（2句对5条、3句对2条都行），按内容语义对齐，不再按字数硬配\r\n原创文案允许重组：该合并合并、该拆的拆，句数不必与原文一致，总字数不超过原文\r\n实测 8 句原创文案成功对齐到 88 条字幕，每句都拿到画面区间",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
