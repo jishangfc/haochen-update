@@ -1,8 +1,8 @@
 {
-    "version":  "23.3.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.3.2/haochen_v23.3.2.zip",
-    "sha256":  "29e581b7a2a0fec7568e1468736fbd4b71fbf925f8e3ce8d385509541545296b",
-    "notes":  "配音区下拉与弹窗用同一套五个选项文案（①②③④⑤），不再一边短名一边长说明\r\n配音区选的默认方式会记住，下次启动仍是它；每行单独改过就按行内的执行，批量时不互相覆盖",
+    "version":  "23.3.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.3.3/haochen_v23.3.3.zip",
+    "sha256":  "fa894684291744cb815379e1c816d77198567a5bcbc0e19e9296ea4da1a6e24f",
+    "notes":  "新建任务行默认勾上「无字幕」，此时「AI去水印」变灰锁死、不能勾；取消「无字幕」后自动解锁，两者互锁",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
