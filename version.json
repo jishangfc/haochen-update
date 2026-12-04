@@ -1,8 +1,8 @@
 {
-    "version":  "23.3.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.3.9/haochen_v23.3.9.zip",
-    "sha256":  "2ff6622dd9623ab9586572d3493a6dcedfe864887ea5a88c17b163b1e18ce059",
-    "notes":  "加入队列自动去重：同一条（同名+同输出目录）已在队列里就跳过，提示「跳过已在队列 N 条」，不会重复排队",
+    "version":  "23.4.0",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.4.0/haochen_v23.4.0.zip",
+    "sha256":  "b120beb2a27e61bff0980453e255de54cc723e891201094782bc6034a8bbd26d",
+    "notes":  "带货混剪页的「自定义加入」也改成「加入选中队列」：勾选一行或多行只加这些，没勾选时用点选的行；同样自动去重",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
