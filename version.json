@@ -1,8 +1,8 @@
 {
-    "version":  "23.6.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.8/haochen_v23.6.8.zip",
-    "sha256":  "7902e668cf44fe8317ef2fbf70606291864a4a93b3a0a9cd9cd62a0d481eba69",
-    "notes":  "BGM 三个入口同步了：「默认BGM…」选文件会自动把「默认BGM方式」切到②上传BGM；「选BGM…」同样；「不用BGM」切到④不加BGM\r\n下拉切换非上传方式时，会清掉之前选定的BGM文件，避免两处设置打架",
+    "version":  "23.6.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.9/haochen_v23.6.9.zip",
+    "sha256":  "d46dd267b2a8e525f829a7f48d3ddd8e572defc342aa4f5d0c7f48f20f2307d2",
+    "notes":  "修好最大化后界面错位：主窗口锁定在设计尺寸（1150×1005），不再支持最大化拉伸，避免控件挤在左上角\r\n需要更大窗口时按屏幕自动适配（不超过 1160×1020）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
