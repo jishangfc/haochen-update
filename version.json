@@ -1,8 +1,8 @@
 {
-    "version":  "23.4.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.4.1/haochen_v23.4.1.zip",
-    "sha256":  "862d7bf12723e4a04bdb8fcf4df0e5e3474ddbfc0fbf3000b843abe0deec4182",
-    "notes":  "一键成片页删除「从剪贴板…」按钮，工具栏更简洁",
+    "version":  "23.4.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.4.2/haochen_v23.4.2.zip",
+    "sha256":  "fcb52b405d4fc3d588d2a3d1d9b93d59c512785bc33fffaf1cf36b8fa5297b26",
+    "notes":  "BGM 列可点开设置：①原片分离伴奏（默认）②上传 BGM（支持把音频拖进弹窗）③音乐库随机 ④不加 BGM\r\n下方 BGM 区新增「默认BGM方式」和「音乐库目录…」；分离不出伴奏时自动退回音乐库随机，不会没声音",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
