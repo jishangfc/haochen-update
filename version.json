@@ -1,8 +1,8 @@
 {
-    "version":  "23.2.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.2.3/haochen_v23.2.3.zip",
-    "sha256":  "7f5cfe6c000e0039e54d1219585849458d08487e3fa90d3b6e2360ca34ea532e",
-    "notes":  "点「配音文件」格里会弹出配音方式选择：系统默认音色克隆 / 原片分声克隆（10秒）/ 原声分音色克隆 / 保留原片原声 / 上传自己的配音\r\n选完入队按对应方式执行；原片原声会按字幕时间戳接在句后，没有台词的片段也按原声片段处理",
+    "version":  "23.2.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.2.4/haochen_v23.2.4.zip",
+    "sha256":  "65f634be342164a28cee58d881cd7d103fe88b13e1875661159f50bff0e1f402",
+    "notes":  "修好点「配音文件」格没反应的问题（被单元格点击的提前判断挡住了），现在会正常弹出配音方式窗口\r\n配音文件列会显示「将生成：xxx_配音.wav」；生成后自动把配音存到素材根目录，批量任务可直接核对\r\n拖进来的若是文字，自动当文案填入当前行；若是文件路径则照常加素材",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
