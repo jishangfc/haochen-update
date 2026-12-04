@@ -1,8 +1,8 @@
 {
-    "version":  "23.3.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.3.6/haochen_v23.3.6.zip",
-    "sha256":  "215c451a89a8c36fc5b8e0acdd0b59e102df38f180d8665a686c3ae58fe42d7d",
-    "notes":  "「默认克隆音色」和「音色库…」不再灰掉，任何时候都能改；下拉一改就立刻保存为默认克隆音色",
+    "version":  "23.3.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.3.7/haochen_v23.3.7.zip",
+    "sha256":  "ae9ae34cef135e09d8758042eec434e88c818b9eaf8fd856ee6faa10aa5aa433",
+    "notes":  "音色库窗口重排：窗口加大到 700×780，参考文本框加高到 130 像素（可滚动），按钮分成三排不再互相压住",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
