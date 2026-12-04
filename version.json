@@ -1,8 +1,8 @@
 {
-    "version":  "23.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.0.9/haochen_v23.0.9.zip",
-    "sha256":  "3f88035b1c3a93ed6e15965f9a39448878078b21a8565e10291bb673ac0baece",
-    "notes":  "修好克隆配音的接口字段问题（参考音未被识别导致合成失败），原声 10 秒参考克隆现在可以正常合成\r\n原片分声改用引擎自带分离接口后，人声轨与伴奏轨都能稳定产出",
+    "version":  "23.1.0",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.1.0/haochen_v23.1.0.zip",
+    "sha256":  "4d8a73ecf2b408d8b0d5ff61a721f67ffb3e864438db7c354d6d457c1e7a8858",
+    "notes":  "克隆配音：参考音自动用识别结果校正，合成速度恢复正常，不再超时\r\n说话人分离改走引擎接口，客户机器上更稳；分声与配音之间自动释放显存，8G 显卡也能跑完",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
