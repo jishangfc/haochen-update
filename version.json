@@ -1,8 +1,8 @@
 {
-    "version":  "23.1.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.1.3/haochen_v23.1.3.zip",
-    "sha256":  "81cc299b7e923359e0b8a2e1d3831ed7c0575037d1bfcd17c1a17ad792476dba",
-    "notes":  "任务行恢复「文案 / 配音 / BGM」三列：点格子右侧小按钮可选 AI 自动生成、手动粘贴、上传文件\r\n界面取消锁定：各功能区都可以自由设置；文案区加原创度下限，配音区可设默认克隆音色，BGM 区可设默认音乐\r\n上传了文案就跳过 AI 改写，上传了配音就不再自动配音，上传了 BGM 就用你的音乐；AI 生成的文案会自动存到素材目录",
+    "version":  "23.1.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.1.4/haochen_v23.1.4.zip",
+    "sha256":  "fc5119adcbfeddabbe7c792d3f418bbefc94fc30ce907610318c0a6341248fb8",
+    "notes":  "把 TXT 直接拖进任务行，会自动读成该行文案；AI 生成的文案与清洗后的 BGM 会保存到素材目录\r\n批量与效率区新增路径回显：显示本次生成的「AI文案」和「BGM」实际文件位置\r\nBGM 用原片分离时会先挖掉残留人声，再另存一份到素材目录，方便复用",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
