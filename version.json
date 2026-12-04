@@ -1,8 +1,8 @@
 {
-    "version":  "23.3.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.3.4/haochen_v23.3.4.zip",
-    "sha256":  "da71dd732d8f682f5349707489f1e684c50cab733b86ba93f73abe3b6be1c458",
-    "notes":  "文案弹窗新增「清除所有」按钮：一键清空输入框和地址；清空后点保存也能通过，该行回退为「AI 自动生成文案」",
+    "version":  "23.3.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.3.5/haochen_v23.3.5.zip",
+    "sha256":  "ee901f93852f61af7e872d4f840b45d89e40be886dad537761a87c1e36a310f0",
+    "notes":  "「默认克隆音色」旁的按钮改成「音色库…」：点开就是带货混剪同一套音色库，可试听、导入新音色、设为默认，关掉后下拉自动刷新",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
