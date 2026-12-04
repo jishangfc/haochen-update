@@ -1,8 +1,8 @@
 {
-    "version":  "23.2.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.2.1/haochen_v23.2.1.zip",
-    "sha256":  "e813a395e011e4603ffe7ca979ac45510fe7ce4d2dffec4faf44d00a4ee174bc",
-    "notes":  "文案区重新排版：原创度开关、原创度下限、节奏下拉、两个提示词按钮都不再被裁切，配音区与效率区同步微调",
+    "version":  "23.2.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.2.2/haochen_v23.2.2.zip",
+    "sha256":  "e85bd6466d24e3690e07822b13890d132c5af90450c1d8f6f3b919447c56492a",
+    "notes":  "文案弹窗里也加了「原创度不够自动重写」勾选框，和文案区那个联动，勾一个两边同时生效\r\nAI 生成或重写完成后，自动在视频目录存一份「AI重写原创文案.txt」，即使用户不点保存也留档",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
