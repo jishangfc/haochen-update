@@ -1,8 +1,8 @@
 {
-    "version":  "23.6.0",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.0/haochen_v23.6.0.zip",
-    "sha256":  "ef298379b7e1455b0029ff0671fbf412d7af7f0fc7486b7beb8aa26553778137",
-    "notes":  "恢复干净模式（默认先分声）：参考音用分离出的人声截 10 秒，BGM 用分离伴奏并做高通/低通净化 + 随配音自动避让压低\r\n通用消重保留并加强：每段首尾各抽 4%、变速抖动、每 3 段轻微放大、每 4 段镜像翻转\r\n实测：8 段剪辑成 34 秒成片，7.1 秒完成，时长与配音完全对齐",
+    "version":  "23.6.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.1/haochen_v23.6.1.zip",
+    "sha256":  "55955c1669caaac667e4a9ee297bf7f03835475300ff521d0140cccc448ce70d",
+    "notes":  "修好任务秒失败：日志文件提前关闭导致的写入异常已加保护，不会再一步都没跑就判失败\r\n顺序按你的要求：先整篇生成原创文案 → 再分声（超 3 分钟只分前 3 分钟）→ 再整篇配音 → 对齐 → 剪辑\r\n显存清理改成按需：只有剩余显存低于 1600MB 才清，不再每单都停平台重载",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
