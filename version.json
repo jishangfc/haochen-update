@@ -1,8 +1,8 @@
 {
-    "version":  "23.4.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.4.6/haochen_v23.4.6.zip",
-    "sha256":  "f39ce8b95b6aeff8fe84a3d67e2a76e22f88b4f8b5eaad42adc19e959476810e",
-    "notes":  "修好一键成片失败链：入队现在会把素材目录传给管线，字幕/SRT 能找到，配音脚本不再为空\r\n配音兜底链补齐：多音色→默认克隆→原声音轨，任一步失败都自动换下一步，不再直接判任务失败\r\n失败归类不再把「缺配音/没字幕」误标成「显存不足」",
+    "version":  "23.4.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.4.7/haochen_v23.4.7.zip",
+    "sha256":  "e56c9e60dcefbafbb540e48e575ab58a390ca480b4cbd3572b514b3ca590d3eb",
+    "notes":  "修复重复执行：同一集不再重复生成两次配音脚本与配音，出片更快\r\n配音兜底链已生效，实测 QC PASS、成功出片",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
