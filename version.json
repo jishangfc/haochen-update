@@ -1,8 +1,8 @@
 {
-    "version":  "23.1.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.1.7/haochen_v23.1.7.zip",
-    "sha256":  "3432e537fd169373a24ebbc6e1f19329a7c373be7458d5cfa552ca0625915f61",
-    "notes":  "修好点「解说文案」弹窗报错（窗体所有者设置错误），现在能正常打开编辑窗口\r\n拖放增强：表格、顶部提示条、整页空白处都能接视频与 TXT，并在日志里记录拖入格式，便于定位问题",
+    "version":  "23.1.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.1.8/haochen_v23.1.8.zip",
+    "sha256":  "69ff84dbc7def3fdcb9333bd33c5fe2262c7a9c8f524b976c5bbb39e718eaa99",
+    "notes":  "修好 AI 生成文案乱码：接口返回按 UTF-8 解码，不再出现「å¤§å®¶」这类乱码\r\n「改写提示词…」升级为指令编辑器：可上传 Word/文本、可粘贴自己的指令、可恢复内置默认\r\n内置指令加了硬约束：不得新增原文没有的信息、总字数不得多于原文，超字数会自动压缩重写",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
