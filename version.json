@@ -1,8 +1,8 @@
 {
-    "version":  "23.6.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.2/haochen_v23.6.2.zip",
-    "sha256":  "e51dcd672b93b860edcd22d7ce6dea3efa31f4ce5bd5e98d132d76f599fca6db",
-    "notes":  "改写指令加入黄金钩子：开头前两句必须抛悬念/冲突/反常识\r\n去掉原作者的自我介绍与结尾署名：不再出现「大家好我是XX」「关注我」「下期再见」这类内容，程序里也做了自动清洗\r\n实测：开头直接进入剧情钩子，结尾收在内容金句，全文 507 字（原文 690 字）",
+    "version":  "23.6.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.3/haochen_v23.6.3.zip",
+    "sha256":  "b238e5eb4f4c94377c84462966323ffffb1fd6f2a278f090f49d38734d3edeba",
+    "notes":  "支持\"选定文案后固定使用\"：素材目录里放了 AI重写原创文案.txt 和同名 .keep 标记时，跑队列会直接复用这篇，不再重新改写",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
