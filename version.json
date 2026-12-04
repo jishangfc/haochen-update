@@ -1,8 +1,8 @@
 {
-    "version":  "23.5.0",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.0/haochen_v23.5.0.zip",
-    "sha256":  "1cffe73fbacbeb7f826887b89e5b6b3d3263b60e4534973e0da6c7cb313363ed",
-    "notes":  "拖入单个视频时补齐默认值：文案占位、配音方式②、BGM①、无字幕勾上且 AI 去水印锁灰；日志会打印字幕/配音/BGM 三项",
+    "version":  "23.5.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.1/haochen_v23.5.1.zip",
+    "sha256":  "82ab1eff2b499746e7a5e152459c77678110b9699be8a85e5ec80107dc87e341",
+    "notes":  "修好配音区联动：只剩一个「默认克隆音色」下拉，改完立即生效并保存；默认配音方式也能记住，不再每次变回第一项\r\n修复文案被改成 0 的问题：单元格写入参数顺序修正，文案格不再被误改；空文案一律走 AI 改写\r\n配音方式/BGM 现在按每行设置执行，不再被默认值覆盖",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
