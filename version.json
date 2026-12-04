@@ -1,8 +1,8 @@
 {
-    "version":  "23.8.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.3/haochen_v23.8.3.zip",
-    "sha256":  "d37579166f4573a6da2301b2887374613a1d44a8b10b15ad447c3f002689f56f",
-    "notes":  "对齐兜底升级：AI 对齐不足时改用本地语义相似度补配，仍支持乱序，不再退回按字数顺序硬配\r\n低配模式：显存低于 6GB 自动改用 Windows 系统语音，不加载克隆模型，零显存占用出配音\r\n出片尾部新增「步骤耗时汇总」，列出最慢的 5 步和总耗时，方便定位瓶颈",
+    "version":  "23.8.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.4/haochen_v23.8.4.zip",
+    "sha256":  "cbf7e2cda502890ea903abf2214afd832b8e69df92ddbb2e56b3c5f3cc17921a",
+    "notes":  "修复步骤耗时汇总重复打印（现在只在打包完成后输出一次）\r\n克隆配音分块加大（32→40字），减少请求次数、略微提速",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
