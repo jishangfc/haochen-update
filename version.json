@@ -1,9 +1,9 @@
 {
-    "version":  "23.6.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.3/haochen_v23.6.3.zip",
-    "sha256":  "b238e5eb4f4c94377c84462966323ffffb1fd6f2a278f090f49d38734d3edeba",
-    "notes":  "支持\"选定文案后固定使用\"：素材目录里放了 AI重写原创文案.txt 和同名 .keep 标记时，跑队列会直接复用这篇，不再重新改写",
-    "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
+    "version":  "23.6.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.6.4/haochen_v23.6.4.zip",
+    "sha256":  "44a51de958973af95c51554cd5520f9068ca000061846c7b15cbf6e09475d0fb",
+    "notes":  "一键成片默认方案调整：配音改用本地默认音色克隆，BGM 改用音乐库随机，默认不再做原片分声，避免分离占满显存导致崩溃\r\n克隆服务未启动时自动拉起并等待就绪，不再出现整篇配音全部连不上\r\n音画同步加强：画面比配音短时自动用最后一帧补足，结尾不再被截断\r\n修好日志文件提前关闭导致任务一步都没跑就判失败的问题",
+    "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
 }
