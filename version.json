@@ -1,8 +1,8 @@
 {
-    "version":  "23.3.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.3.1/haochen_v23.3.1.zip",
-    "sha256":  "8dc9c1b4705567a98bb72242dcb2a575a8cb805ceec0c7aa9ff0d715b34e956b",
-    "notes":  "配音方式默认改成第②项「原片分声克隆（10秒）」：每次打开都默认选它，单元格也显示「②原片10秒克隆」",
+    "version":  "23.3.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.3.2/haochen_v23.3.2.zip",
+    "sha256":  "29e581b7a2a0fec7568e1468736fbd4b71fbf925f8e3ce8d385509541545296b",
+    "notes":  "配音区下拉与弹窗用同一套五个选项文案（①②③④⑤），不再一边短名一边长说明\r\n配音区选的默认方式会记住，下次启动仍是它；每行单独改过就按行内的执行，批量时不互相覆盖",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
