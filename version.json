@@ -1,8 +1,8 @@
 {
-    "version":  "23.5.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.1/haochen_v23.5.1.zip",
-    "sha256":  "82ab1eff2b499746e7a5e152459c77678110b9699be8a85e5ec80107dc87e341",
-    "notes":  "修好配音区联动：只剩一个「默认克隆音色」下拉，改完立即生效并保存；默认配音方式也能记住，不再每次变回第一项\r\n修复文案被改成 0 的问题：单元格写入参数顺序修正，文案格不再被误改；空文案一律走 AI 改写\r\n配音方式/BGM 现在按每行设置执行，不再被默认值覆盖",
+    "version":  "23.5.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.2/haochen_v23.5.2.zip",
+    "sha256":  "950bad0ad45e2b08d82763e9542a5ca469c8f85c97b9ef653bf79dc3a7af67ec",
+    "notes":  "修复点配音方式报错「rowIndex 超出范围」：改成整行刷新，不再调用会越界的接口\r\n防止文案被误改：误拖的单字符文字、手滑输入的短文字都会被忽略，不会把文案变成 0",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
