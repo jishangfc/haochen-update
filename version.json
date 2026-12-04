@@ -1,8 +1,8 @@
 {
-    "version":  "23.7.0",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.7.0/haochen_v23.7.0.zip",
-    "sha256":  "a70b83c8bc19907f3cfaf7c7c197ec9c7ebe35a3fbc1e4aef92efae02902bc6d",
-    "notes":  "修好右侧监视面板遮挡任务列表：屏幕不够宽时不再显示监视面板，标签区占满全窗\r\n屏幕足够宽时窗口加宽并按比例缩小标签区，面板与内容不再重叠",
+    "version":  "23.7.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.7.1/haochen_v23.7.1.zip",
+    "sha256":  "2ffebfb18fbf37304124e0b4675b9c5ccbb65092f65f4fca41c120f0722915cd",
+    "notes":  "保留右侧监视面板：窗口按屏幕加宽到能同时容纳表格与面板，表格宽度自动收窄，不再互相遮挡",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
