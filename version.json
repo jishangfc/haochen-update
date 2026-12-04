@@ -1,8 +1,8 @@
 {
-    "version":  "23.1.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.1.4/haochen_v23.1.4.zip",
-    "sha256":  "fc5119adcbfeddabbe7c792d3f418bbefc94fc30ce907610318c0a6341248fb8",
-    "notes":  "把 TXT 直接拖进任务行，会自动读成该行文案；AI 生成的文案与清洗后的 BGM 会保存到素材目录\r\n批量与效率区新增路径回显：显示本次生成的「AI文案」和「BGM」实际文件位置\r\nBGM 用原片分离时会先挖掉残留人声，再另存一份到素材目录，方便复用",
+    "version":  "23.1.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.1.5/haochen_v23.1.5.zip",
+    "sha256":  "6ca969580bf0e81b6ce7f44660598fc975da6d8c03301a1c57ead102de493b31",
+    "notes":  "拖 TXT 更稳：拖到表格、拖到顶部提示条、拖到文案区都能读入当前行的文案，失败会写日志而不是没反应\r\n文案区新增「读TXT…」按钮，不方便拖拽时直接选文件",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
