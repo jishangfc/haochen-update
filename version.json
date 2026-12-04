@@ -1,8 +1,8 @@
 {
-    "version":  "23.1.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.1.8/haochen_v23.1.8.zip",
-    "sha256":  "69ff84dbc7def3fdcb9333bd33c5fe2262c7a9c8f524b976c5bbb39e718eaa99",
-    "notes":  "修好 AI 生成文案乱码：接口返回按 UTF-8 解码，不再出现「å¤§å®¶」这类乱码\r\n「改写提示词…」升级为指令编辑器：可上传 Word/文本、可粘贴自己的指令、可恢复内置默认\r\n内置指令加了硬约束：不得新增原文没有的信息、总字数不得多于原文，超字数会自动压缩重写",
+    "version":  "23.1.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.1.9/haochen_v23.1.9.zip",
+    "sha256":  "460ee04b7ae970fd2f4cb7b4948aadba3547aa20c4fd79647d7187b9fb8cfcd0",
+    "notes":  "AI 文案自动补标点、按句换行；弹窗新增「自动断句换行」，方便在 Word/TXT 里继续修改\r\n保存后「解说文案」单元格会立即显示开头预览（修好不刷新的问题）\r\n内置指令补充：必须中文标点、每句一行、单句不超过 40 字",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
