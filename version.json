@@ -1,8 +1,8 @@
 {
-    "version":  "23.5.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.8/haochen_v23.5.8.zip",
-    "sha256":  "b68bb5424ddf45061491858982944281de33ed52aca0e311bb7f66f40ce49221",
-    "notes":  "原创文案与字幕的对应关系改由 AI 判断：一条原创文案可以对应多条字幕（2句对5条、3句对2条都行），按内容语义对齐，不再按字数硬配\r\n原创文案允许重组：该合并合并、该拆的拆，句数不必与原文一致，总字数不超过原文\r\n实测 8 句原创文案成功对齐到 88 条字幕，每句都拿到画面区间",
+    "version":  "23.5.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.5.9/haochen_v23.5.9.zip",
+    "sha256":  "42dca6c2be957fd5182c0d1241ab81523199810c884d32b0f19bc7f9c37285ed",
+    "notes":  "极速模式：跳过原片分声，配音参考音直接从原片截 10 秒，背景音直接用原片音轨（小音量），不依赖本地音色库和本地BGM\r\n实测：8 段剪辑 + 混音只用 9.9 秒出片（不含改写与配音）\r\n整条流程省掉约 40 秒分声时间；想恢复分声把环境变量 HC_FAST 设为 0 即可",
     "pan":  "https://pan.baidu.com/s/1VtvPJNeShAscyDKOFTdS7w?pwd=awmm",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
