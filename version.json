@@ -1,8 +1,8 @@
 {
-    "version":  "23.9.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.9.4/haochen_v23.9.4.zip",
-    "sha256":  "f9fc1412fcdccbd5c6d348fa020746b00dd7aed480bb31045adb34ad2d99b764",
-    "notes":  "项目制页新增「性能模式」下拉（影视解说二创模式右边）：快速 / 性能（推荐）/ 质量 / 一键成片（字幕驱动）\r\n快速档自动关闭并锁灰 运镜、推近、平台转场、去水印；质量档自动开高精度音画同步；一键成片档把该任务切到分镜直出流程\r\n默认停在「性能（推荐）」，加入项目队列时会按所选模式带上对应参数",
+    "version":  "23.9.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.9.5/haochen_v23.9.5.zip",
+    "sha256":  "9304e8caf8ca62834d6e7265803a5294ef5985e734466d448d65c26ae47c8500",
+    "notes":  "带货混剪页新增「性能模式」下拉（从剪贴板按钮右边）：快速 / 性能（推荐）/ 质量 / 一键成片（字幕驱动）\r\n快速档自动关闭并锁灰 运镜、推近、平台转场、去水印；质量档自动开高精度音画同步\r\n现在四个页签都有性能模式：一键成片、批量文件夹、项目制、带货混剪",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
