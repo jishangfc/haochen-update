@@ -1,8 +1,8 @@
 {
-    "version":  "24.0.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.0.9/haochen_v24.0.9.zip",
-    "sha256":  "0696935add9c5e392b4c1b84173e25946d7105047ff1f4d43daddde6e6ef0d24",
-    "notes":  "拖素材文件夹时，自动识别更宽松：不再只认固定名字的子文件夹，任意子文件夹里的 txt/音频都会按同名匹配（支持「原创文案和配音」这种合并文件夹）\r\n文件夹里的 .srt/.ass 会自动读进「字幕状态」，显示「已读取 N 条（文件名）」，不再显示未匹配\r\n实测：拖入含 一键解说.srt + 一键解说_no_sub.mp4 + 原创文案和配音/BGM 的文件夹，会自动绑定文案、配音、字幕、BGM",
+    "version":  "24.1.0",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.1.0/haochen_v24.1.0.zip",
+    "sha256":  "ccfc2566c9b245010bf075aeba6d6703307aa5ebda02e4b4044c5bc1479316bb",
+    "notes":  "批量文件夹模式改了：不再只查根目录，素材放在子文件夹里也能识别（支持「原创文案和配音」这种合并目录）\r\n自动到两层子目录里找 文案/配音/视频，按同名优先匹配；只查根目录时仍和以前一样\r\n日志会写明「批量：文案取自子目录 xxx.txt」「批量：配音取自 xxx.wav」，方便核对",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
