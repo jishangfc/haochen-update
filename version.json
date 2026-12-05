@@ -1,8 +1,8 @@
 {
-    "version":  "24.3.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.3/haochen_v24.3.3.zip",
-    "sha256":  "5aaacd03200760bf0e7d5a1671469f16ad0d8244dda914157ac70b8d1f5d7c6d",
-    "notes":  "配音区新增「单次配音字数」参数：范围 20~200，默认 40，改完自动记住，下次启动还是你设的值\r\n这个参数控制克隆配音每次送出多少字：调大后请求次数变少（实测 40 字时 18 次、80 字时 9 次）\r\n实测：80 字 vs 40 字，成片时长 136.3 秒 vs 140.4 秒，总耗时 417 秒 vs 428 秒，两种设置都能跑通 1/1 成功",
+    "version":  "24.3.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.4/haochen_v24.3.4.zip",
+    "sha256":  "f45b3f8fb7e97494c888dff9bea9e7cdd958e35187641eab0322afe5e727a3c1",
+    "notes":  "「单次配音字数」挪到不挡视线的地方：批量与效率区右下角、画幅下拉框右边，和画幅同一行\r\n鼠标悬停在输入框或标签上会弹出说明：克隆配音每次送出多少个字、默认 40、范围 20~200、接口不稳时调小到 30 或 20\r\n顺手修复：上一次挪动时误删了「放大表格」按钮的代码，已完整还原",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
