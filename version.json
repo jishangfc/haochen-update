@@ -1,8 +1,8 @@
 {
-    "version":  "24.3.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.8/haochen_v24.3.8.zip",
-    "sha256":  "bc77a856bf1188e6c0d8d69083360bbfa4c99fea4706f5d1cd823d1a0f6f0318",
-    "notes":  "右上角「更新」按钮加了 🌐 标记，鼠标悬停提示「🌐 需要联网：检查与下载新版本（要连网）」\r\n这样一眼就能分清：🤖 需要 AI（先填 Key）、🌐 需要联网、无标记纯本地",
+    "version":  "24.3.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.9/haochen_v24.3.9.zip",
+    "sha256":  "b75a3d0ce8de38f1a1abf3ad961c8ccc75e36d12a1e4c26c8eaf481d6017d14c",
+    "notes":  "加入队列时不再弹窗：没填 API Key 但队列里有需要 AI 的任务时，只在日志里写一行提醒（黄色），不打断操作\r\n两个入队按钮（全部加入队列 / 加入选中队列）都会写这行提醒\r\n真正点「开始队列」时仍然会弹窗二选一（去填 Key / 本地模式跑），避免闷头跑出匹配很差的片子",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
