@@ -1,8 +1,8 @@
 {
-    "version":  "24.2.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.2/haochen_v24.2.2.zip",
-    "sha256":  "0e0acd1174fd8ace32c4f64114fd84f66da1d5c0ab78656c483af0aaffb32367",
-    "notes":  "修掉一个关键联动 bug：切到「有文案有配音」时，程序又把「AI 改写」勾上了、还把配音方式改成原片分声克隆——现在改成不勾改写、配音方式自动指向「⑤上传自己的配音」\r\n「有文案无配音」同样不再勾 AI 改写\r\n新增联动：改「默认配音方式」下拉 → 没有上传文件的行走同步更新；改「默认BGM方式」下拉 → BGM 格同步更新\r\n实测你的「有文案有配音」文件夹：跳过改写、配音对齐 16/16 句（覆盖 98%）、补缺 1 段 1.4 秒、BGM 用你文件夹里的音乐、画面 125.17s vs 配音 125.41s、QC PASS、1/1 成功",
+    "version":  "24.2.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.3/haochen_v24.2.3.zip",
+    "sha256":  "74ee7ec809fcd35ae4b1bb945ca85354267b3b0b9cfba176b2b7550898fb4522",
+    "notes":  "修好一键成片不出字幕：切片合成后按「配音真实时间戳」生成 ASS 字幕并直接烧进画面（微软雅黑、白字黑边、底部居中，字号按画幅自动缩放）\r\n字幕文字取自你的原创文案分句，时间轴用配音 ASR 对齐结果，所以字幕跟人声是对上的\r\n实测：字幕已烧录 16 条，抽帧确认画面底部有字幕；QC PASS、1/1 成功",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
