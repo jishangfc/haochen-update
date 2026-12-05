@@ -1,8 +1,8 @@
 {
-    "version":  "24.3.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.6/haochen_v24.3.6.zip",
-    "sha256":  "006b6a201cd225a5a53027f2d0dfd3ec926f65bad33d70972fe0ac0594ce85ff",
-    "notes":  "所有需要 AI 的功能都加了 🤖 标记，鼠标悬停会说明\"需要先填 API Key\"：SRT校正+AI改写、AI自动改写文案、改写提示词、原创度不够自动重写、文案风格、AI写文案、立即改写选中行\r\n一键成片页顶部加了一行图例：🤖 需要 AI（先填 API Key）　🌐 需要联网　无标记 = 纯本地可用\r\n点需要 AI 的功能但没填 Key 时，弹窗改成三句话讲清楚：这功能要 AI、在哪填 Key、不想用 AI 也能出片",
+    "version":  "24.3.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.7/haochen_v24.3.7.zip",
+    "sha256":  "623ac817b6cca04fdba9d5e726f62e4e56e4ec39b8e119168b1ba4e52cb64160",
+    "notes":  "点「开始队列」时校验 API Key：一键成片的任务需要 AI 语义分析，没填 Key 会先弹窗拦住，不会闷头跑出一条匹配很差的片子\r\n弹窗给两个选择：「去填 API Key（推荐）」直接打开填 Key 界面；「用本地模式跑（匹配率会降）」则改用时间轴+关键词匹配继续\r\n弹窗里把代价写清楚了：本地模式可能\"说到这道菜画面却是别的镜头\"，个别片段补不上会跳过，严重时整条可能失败",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
