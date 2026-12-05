@@ -1,8 +1,8 @@
 {
-    "version":  "24.3.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.4/haochen_v24.3.4.zip",
-    "sha256":  "f45b3f8fb7e97494c888dff9bea9e7cdd958e35187641eab0322afe5e727a3c1",
-    "notes":  "「单次配音字数」挪到不挡视线的地方：批量与效率区右下角、画幅下拉框右边，和画幅同一行\r\n鼠标悬停在输入框或标签上会弹出说明：克隆配音每次送出多少个字、默认 40、范围 20~200、接口不稳时调小到 30 或 20\r\n顺手修复：上一次挪动时误删了「放大表格」按钮的代码，已完整还原",
+    "version":  "24.3.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.5/haochen_v24.3.5.zip",
+    "sha256":  "bbe04ac9aa936f94928b464e5c6eaec808768c661c6fdedc8fa6966809d576c2",
+    "notes":  "修掉「跑完一键成片后任务栏冒出几十个图标」的问题：剪辑过程里每次调用视频处理程序都会弹一个黑色控制台窗口，一条片子要调 20~40 次，窗口就在任务栏堆成一片\r\n现在所有内部调用都在后台静默执行，不再弹窗、不再往任务栏塞图标（实测：跑完前后系统控制台进程数 13 → 13，没有任何新增）\r\n出一键成片的画面、字幕、转场、质检都没受影响：实测 16 段、15 处转场、字幕 45 条、画面 124.73s vs 配音 125.41s、QC PASS、1/1 成功",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
