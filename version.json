@@ -1,8 +1,8 @@
 {
-    "version":  "24.2.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.5/haochen_v24.2.5.zip",
-    "sha256":  "f693dbbff3007373d34d4da267e91b858212408dbe514b07c27b3e76db8bf670",
-    "notes":  "字幕按标点打断：逗号、句号、顿号、破折号都切开，每条不超过 16 字，标点全部去掉（实测一句长文案切成 45 条短字幕）\r\n字幕时间按字数比例分配在该句配音时长内，跟人声对得上\r\n实测：字幕 45 条、画面 125.57s vs 配音 125.41s（差 0.16s）、QC PASS、1/1 成功",
+    "version":  "24.2.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.6/haochen_v24.2.6.zip",
+    "sha256":  "79599e8ed87cf5797e7115bb0bd19dd1b046305ff14ba77bc160e317315611fa",
+    "notes":  "把「功能模块与参数」面板的设置全部接进一键成片的剪辑链：对比/饱和、降噪、推近、宽%/高%（数字变焦）、画面比例、配音增益、BGM增益、限幅、字幕字号/颜色/描边/位置\r\n修掉宽高缩放导致的奇数尺寸崩溃（现在先按宽高%裁切，再统一缩放裁剪到目标尺寸，保证偶数分辨率）\r\n实测：带全部参数跑通——16 段、变速 0.50~1.20x、首尾缩 0、字幕 45 条、画面 125.57s vs 配音 125.41s、响度 -15 LUFS、QC PASS、1/1 成功",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
