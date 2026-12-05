@@ -1,8 +1,8 @@
 {
-    "version":  "24.2.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.8/haochen_v24.2.8.zip",
-    "sha256":  "1c4ad8c9cca11ab6eb39d921cce6b8d29cfc0c437d5c151805e7e3175120e8be",
-    "notes":  "一键成片现在会额外产出剪映工程所需的数据：剪辑过程目录下生成 plan.json（镜头入出点/速度/镜像）和 subs.srt（逐条字幕）\r\n剪映工程生成还有一道门槛：本机剪映的草稿文件不是明文格式，读不到可复用的模板，需要一份明文模板草稿才能生成；这部分我下一步处理\r\n本版同时包含多素材按序号合并、功能模块参数全部接入等改动",
+    "version":  "24.2.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.9/haochen_v24.2.9.zip",
+    "sha256":  "c34b63dc1d650bf16d020a341930caeec9586466abeff75872aed7bda934217b",
+    "notes":  "剪映工程通了：模板改为从剪映内部的子草稿里找明文草稿（之前只找顶层草稿所以一直提示\"找不到模板\"）\r\n剪映工程保留原素材原声：视频段音量 1.0，不会被静音；另加配音轨与字幕轨，打开剪映可继续编辑\r\n实测：生成草稿到 D:\\JianyingPro Drafts\\一键成片_验证，16 个视频段 / 1 条配音 / 45 条字幕 / 3 条轨道 / 时长 125.4 秒",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
