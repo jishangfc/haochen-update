@@ -1,8 +1,8 @@
 {
-    "version":  "24.3.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.2/haochen_v24.3.2.zip",
-    "sha256":  "c2bab49a4162bdc5a69cbdf74ea931360fc0854af48559d85dedf2613a9a3ee6",
-    "notes":  "修正另外两种模式的流程，与已跑通的「有文案有配音」保持一致：有文案无配音 = 先用你的文案生成配音 → 再对齐时间戳；只用素材+字幕 = 先用字幕生成文案 → 再克隆配音 → 再对齐时间戳\r\n修掉一个会丢文案的老问题：克隆配音时超过 40 字的长句被截断，只念前半句；现在按标点自动拆开逐句配音，一句不丢\r\n实测（有文案无配音，777 字）：生成配音 18 句 140.4 秒 → 切片 18 段 → 字幕 52 条 → 画面 140.17s/配音 140.40s → QC PASS、1/1 成功\r\n实测（只用素材+字幕，88 条字幕）：生成文案与配音 16 句 98.6 秒 → 切片 16 段 → 字幕 40 条 → 画面 98.87s/配音 98.64s → QC PASS、1/1 成功",
+    "version":  "24.3.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.3/haochen_v24.3.3.zip",
+    "sha256":  "5aaacd03200760bf0e7d5a1671469f16ad0d8244dda914157ac70b8d1f5d7c6d",
+    "notes":  "配音区新增「单次配音字数」参数：范围 20~200，默认 40，改完自动记住，下次启动还是你设的值\r\n这个参数控制克隆配音每次送出多少字：调大后请求次数变少（实测 40 字时 18 次、80 字时 9 次）\r\n实测：80 字 vs 40 字，成片时长 136.3 秒 vs 140.4 秒，总耗时 417 秒 vs 428 秒，两种设置都能跑通 1/1 成功",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
