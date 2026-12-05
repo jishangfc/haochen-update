@@ -1,8 +1,8 @@
 {
-    "version":  "24.1.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.1.8/haochen_v24.1.8.zip",
-    "sha256":  "e8c1cc60ebbca1204096dc7c4f610ee03e3b2d8b12993bc1013896fd90b2d3d9",
-    "notes":  "用真实素材（功能模拟测试）跑通一键成片，修了 9 个 bug：配音识别、过程归档挪文件、字幕映射缺失、输出目录不存在、质检缺 plan.json、质检时长基准、响度标准化、质检缺 audio_report、打包缺字段\r\n配音识别修正：行上已有默认标签时也会继续找文件夹里的 wav，日志显示「自动绑定配音：xxx.wav」\r\n分镜模式（一键成片默认流程）现在质检与打包都能正常通过，不再因为缺 plan.json/meta.json 报错\r\n混音后统一响度标准化到 -16 LUFS 并强制 48kHz，上传配音不会再因响度被卡\r\n实测这条素材：成片 123.7 秒、画面/配音差 1.7 秒、QC PASS、PACK True、1/1 成功，过程文件归档 26 个",
+    "version":  "24.1.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.1.9/haochen_v24.1.9.zip",
+    "sha256":  "c365220ff5ea2977e2c088975c9d3281967f0d35b8c02fbdeb09c02d65311854",
+    "notes":  "有文案有配音模式不再浪费算力：用户已写好原创文案 → 跳过 AI 改写；已上传配音 → 跳过克隆，直接按配音出片\r\n第一步先做「原创文案 ↔ 原创配音」真实时间戳：用配音 ASR 字级时间戳 + 序列对齐，16/16 句全部锚定（字符覆盖 98%），不再用字数比例估算\r\n画面不够用时自动用「未被抽取的镜头」补齐：同样先缩首尾再变速，实测补了 1.4 秒，画面与配音只差 0.24 秒\r\n变速上限改为 1.2 倍（原来 1.5），减速下限仍 0.5 倍\r\n实测这条素材：跳过改写、配音对齐 16/16、补缺 1 段、125.17s vs 125.41s、QC PASS、PACK True、1/1 成功",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
