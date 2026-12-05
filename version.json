@@ -1,8 +1,8 @@
 {
-    "version":  "24.2.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.4/haochen_v24.2.4.zip",
-    "sha256":  "741e7ded6d5ae0d49f872ee615a8a3f7a0b31a86782edd99fc82c58eb836c5de",
-    "notes":  "一键成片取消首尾裁剪：现在每段不再掐头去尾，全靠变速对齐（实测日志显示「首尾缩 0.00/0.00s」）\r\n新增曲线变速消重：同一片里每段速度错开 0.96/1.00/1.04 倍，画面时长不变但节奏不再整齐划一\r\n消重手段现在是：镜像 60% + 曲线变速 + 每段运镜（推/拉/摇/移/旋转）+ 变速限幅 0.5~1.2 倍 + 不抽重复镜头\r\n实测：16 段、变速 0.50~1.20x、字幕 16 条、画面 125.57s vs 配音 125.41s（差 0.16s）、QC PASS、1/1 成功",
+    "version":  "24.2.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.5/haochen_v24.2.5.zip",
+    "sha256":  "f693dbbff3007373d34d4da267e91b858212408dbe514b07c27b3e76db8bf670",
+    "notes":  "字幕按标点打断：逗号、句号、顿号、破折号都切开，每条不超过 16 字，标点全部去掉（实测一句长文案切成 45 条短字幕）\r\n字幕时间按字数比例分配在该句配音时长内，跟人声对得上\r\n实测：字幕 45 条、画面 125.57s vs 配音 125.41s（差 0.16s）、QC PASS、1/1 成功",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
