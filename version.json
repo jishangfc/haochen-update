@@ -1,8 +1,8 @@
 {
-    "version":  "24.4.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.4.3/haochen_v24.4.3.zip",
-    "sha256":  "b97d90e543c642e51b3c3fa7ae0a265e8054bc755d65ec98aeba299c828fc44b",
-    "notes":  "重新排了音色库窗口：关掉自动缩放、列表行高固定 26 像素并指定字体，名称不再上下叠在一起；「单次配音字数」标签加宽、数字框右移，文字不再被压掉",
+    "version":  "24.4.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.4.4/haochen_v24.4.4.zip",
+    "sha256":  "6521091798a0b5a2b6592a987281c89c58498ce1a13bbc8da8fa127d32f314ef",
+    "notes":  "修项目制质检误判：之前拿「成片混音（配音+BGM）」去做语音回读，BGM 一响就识别成乱码，相似度 0.15 被判失败。现在改成优先用「纯配音文件」回读；没有纯配音可比的只警告不判死\r\n相似度门槛也合理了：纯配音回读低于 0.45 才算失败（克隆音色本身有误差），混音回读一律放行\r\n修平台转场那行红字：之前把「文件夹」当文件传给引擎，必然报错；现在传第一个片段，失败时只提示一行「平台转场不可用，改用本地拼接（不影响出片）」",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
