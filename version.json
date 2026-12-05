@@ -1,8 +1,8 @@
 {
-    "version":  "24.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.0.8/haochen_v24.0.8.zip",
-    "sha256":  "3066e77881af55c420af1c775f3399222235ae5ca6a1e6f6972f11a886710e6d",
-    "notes":  "命名优先级确认为「配音文件 \u003e 文案文件 \u003e 素材名+时间」：同一行既绑了配音又绑了文案时，用配音文件名\r\n日志新增一行「本次成片命名：xxx（来源：配音文件名）」，可当场核对用的是哪个名字",
+    "version":  "24.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.0.9/haochen_v24.0.9.zip",
+    "sha256":  "0696935add9c5e392b4c1b84173e25946d7105047ff1f4d43daddde6e6ef0d24",
+    "notes":  "拖素材文件夹时，自动识别更宽松：不再只认固定名字的子文件夹，任意子文件夹里的 txt/音频都会按同名匹配（支持「原创文案和配音」这种合并文件夹）\r\n文件夹里的 .srt/.ass 会自动读进「字幕状态」，显示「已读取 N 条（文件名）」，不再显示未匹配\r\n实测：拖入含 一键解说.srt + 一键解说_no_sub.mp4 + 原创文案和配音/BGM 的文件夹，会自动绑定文案、配音、字幕、BGM",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
