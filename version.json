@@ -1,8 +1,8 @@
 {
-    "version":  "24.1.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.1.4/haochen_v24.1.4.zip",
-    "sha256":  "c6e7413743aea0a33695e618b9d41628d125fae27968ee685d0b2c7491a46d7b",
-    "notes":  "傻瓜式联动：拖入素材后自动判模式（有文案+配音→有文案有配音；只有文案→有文案无配音；只有视频→只用素材+字幕），配音方式也跟着改，点「全部加入队列」就行\r\n任务跑完后自动回填表格：文案格显示「已生成：xxx.txt」（鼠标悬停看完整路径），BGM 格显示实际用的那首歌名（即使设的是音乐库随机也回填真实文件）\r\n成片目录新增「声音清单.json」，记录这次用的配音、BGM、文案三个文件，后期能查自己视频用了哪些声音",
+    "version":  "24.1.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.1.5/haochen_v24.1.5.zip",
+    "sha256":  "479b237a92fd244790293e900db7ed0ce591d20602e35dea3b7f8460da7a7acc",
+    "notes":  "一键成片改成完全文件夹驱动：把含视频/字幕/文案/配音/BGM 的文件夹拖进来，程序自己判每行该走哪种模式，点「全部加入队列」即可\r\n一批里混着三种情况也能各跑各的：有文案+配音→有文案有配音；只有文案→有文案无配音（保留原声不克隆）；只有视频→只用素材+字幕\r\n日志逐行写「本行自动判模式：xxx（文案=True 配音=False）」，可核对每行判断",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
