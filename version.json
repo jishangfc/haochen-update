@@ -1,8 +1,8 @@
 {
-    "version":  "24.1.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.1.3/haochen_v24.1.3.zip",
-    "sha256":  "90162dbe8e24202d4e9d2ce29951fa56840a436adc3bd6fe41ece71dc54dbe75",
-    "notes":  "拖入素材后自动判断：有文案且有配音 → 剪辑模式切「有文案有配音」；只有文案没配音 → 自动切「有文案无配音」，并把配音方式改成「④原片原声」（不去做克隆）\r\n只有视频没有文案 → 自动切「只用素材+字幕」\r\n日志会写「剪辑模式自动切为：xxx（文案=True 配音=False）」，可核对",
+    "version":  "24.1.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.1.4/haochen_v24.1.4.zip",
+    "sha256":  "c6e7413743aea0a33695e618b9d41628d125fae27968ee685d0b2c7491a46d7b",
+    "notes":  "傻瓜式联动：拖入素材后自动判模式（有文案+配音→有文案有配音；只有文案→有文案无配音；只有视频→只用素材+字幕），配音方式也跟着改，点「全部加入队列」就行\r\n任务跑完后自动回填表格：文案格显示「已生成：xxx.txt」（鼠标悬停看完整路径），BGM 格显示实际用的那首歌名（即使设的是音乐库随机也回填真实文件）\r\n成片目录新增「声音清单.json」，记录这次用的配音、BGM、文案三个文件，后期能查自己视频用了哪些声音",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
