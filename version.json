@@ -1,8 +1,8 @@
 {
-    "version":  "24.4.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.4.1/haochen_v24.4.1.zip",
-    "sha256":  "63be4f765ac3e3cdbcbcc03f547ca85c9ee9c3a3fdfe4b2969ef5c62c6bb8675",
-    "notes":  "修「设为默认克隆音色」报“这个音色没有可用的参考音频”：原来只拿文件名去判断文件在不在，没拼音色库目录，所以全都判成缺失；现在会正确找到音频\r\n顺手把音色库窗口加高、改名那一行下移，按键不再挤在一起",
+    "version":  "24.4.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.4.2/haochen_v24.4.2.zip",
+    "sha256":  "d36a84056976766bae51fbc0eaf83a090b86daf81dff2532be062668fda89ca5",
+    "notes":  "彻底修好「设为默认克隆音色」：报“空路径名是非法”的原因是记录默认音色的文件路径变量从来没赋过值，写文件时空路径直接报错。现在路径已正确指向用户目录下的 default_voice.txt，写入前还有兜底\r\n音色库列表刷新后强制重绘，避免出现重复行/叠字",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
