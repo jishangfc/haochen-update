@@ -1,8 +1,8 @@
 {
-    "version":  "24.2.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.9/haochen_v24.2.9.zip",
-    "sha256":  "c34b63dc1d650bf16d020a341930caeec9586466abeff75872aed7bda934217b",
-    "notes":  "剪映工程通了：模板改为从剪映内部的子草稿里找明文草稿（之前只找顶层草稿所以一直提示\"找不到模板\"）\r\n剪映工程保留原素材原声：视频段音量 1.0，不会被静音；另加配音轨与字幕轨，打开剪映可继续编辑\r\n实测：生成草稿到 D:\\JianyingPro Drafts\\一键成片_验证，16 个视频段 / 1 条配音 / 45 条字幕 / 3 条轨道 / 时长 125.4 秒",
+    "version":  "24.3.0",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.0/haochen_v24.3.0.zip",
+    "sha256":  "4722500a10393bc2a6aa254b49c40575a3349544612f3b50f0aeeb1da4bf247f",
+    "notes":  "剪映工程补上 BGM 轨：现在草稿里有「视频轨 + 配音轨 + 字幕轨 + BGM轨」四条，BGM 音量 0.4（与成片一致）\r\nBGM 来源按优先级取用：声音清单里记录的那首（也就是你拖进去的 BGM 文件夹里的音乐）\r\n实测：草稿音频素材 2 个（voice_full.wav + 几行 - 梦该醒了），轨道 video/audio/text/audio，时长 125.4 秒",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
