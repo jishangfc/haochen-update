@@ -1,8 +1,8 @@
 {
-    "version":  "23.9.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.9.8/haochen_v23.9.8.zip",
-    "sha256":  "253a6588f41c8fea933ddeb073995a886c65bfdede1bc97ac95794efad59af5c",
-    "notes":  "新功能：运镜转场 6 种（推近 / 拉远 / 左摇 / 右摇 / 上移 / 旋转微动），每段开头 0.5 秒做运镜，一键成片页工具栏下方可选「关/自动/指定」\r\n新功能：文案风格库 6 种（默认 / 男频爽文 / 女频情感 / 悬疑推理 / 影视混剪 / 带货口播），选什么风格 AI 就按什么口吻改写文案\r\n修掉分段缓存不失效的问题：以前改运镜/镜像/首尾缩会误用旧分段，现在按参数指纹重新切\r\n实测：运镜自动档跑通，成片 83.3 秒，QC PASS；文案风格「悬疑推理」实测改写出钩子句",
+    "version":  "23.9.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.9.9/haochen_v23.9.9.zip",
+    "sha256":  "e0209422394632108361ed1b2776b8b59e759c145e96c49e0a917ece69419c98",
+    "notes":  "新功能：画幅比例模板（原比例 / 9:16 竖屏 / 16:9 横屏 / 1:1 方形 / 4:5 小红书 / 4:3 / 2.35:1 宽银幕 / 21:9），一键切换抖音竖屏或横屏\r\n竖屏按\"满屏裁切\"处理，不留黑边；实测 9:16 输出 1080x1920，成片 83.3 秒，质检通过\r\n质检适配画幅模板：会按成片实际尺寸判定黑边，竖屏不再误报",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
