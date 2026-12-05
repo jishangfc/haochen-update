@@ -1,8 +1,8 @@
 {
-    "version":  "24.1.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.1.7/haochen_v24.1.7.zip",
-    "sha256":  "ababe8aa2ac4ebd243638598dc4fb4b62b50d68dd786bf6aec1e5316234e3ce8",
-    "notes":  "过程缓存全部落在素材目录：素材根目录下新建「剪辑过程\\\u003c任务名\u003e」，不再放在系统临时目录\r\n自动分类归档成 01_分析（json）/ 02_配音（wav）/ 03_分段（sh_*.mp4）/ 04_质检（报告+抽帧）/ 05_日志（run.log），并附 README 说明\r\n成品仍在「\u003c名字\u003e_成品」目录，过程文件可随时删除，不影响成片；实测 6 个文件全部正确归类",
+    "version":  "24.1.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.1.8/haochen_v24.1.8.zip",
+    "sha256":  "e8c1cc60ebbca1204096dc7c4f610ee03e3b2d8b12993bc1013896fd90b2d3d9",
+    "notes":  "用真实素材（功能模拟测试）跑通一键成片，修了 9 个 bug：配音识别、过程归档挪文件、字幕映射缺失、输出目录不存在、质检缺 plan.json、质检时长基准、响度标准化、质检缺 audio_report、打包缺字段\r\n配音识别修正：行上已有默认标签时也会继续找文件夹里的 wav，日志显示「自动绑定配音：xxx.wav」\r\n分镜模式（一键成片默认流程）现在质检与打包都能正常通过，不再因为缺 plan.json/meta.json 报错\r\n混音后统一响度标准化到 -16 LUFS 并强制 48kHz，上传配音不会再因响度被卡\r\n实测这条素材：成片 123.7 秒、画面/配音差 1.7 秒、QC PASS、PACK True、1/1 成功，过程文件归档 26 个",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
