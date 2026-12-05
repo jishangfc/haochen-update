@@ -1,8 +1,8 @@
 {
-    "version":  "23.8.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.9/haochen_v23.8.9.zip",
-    "sha256":  "ac5e970d97ae157a03bcdcdd2d403273ceadfba4e5424689b279407a294ac88e",
-    "notes":  "发版流程加固：以后每个版本必须写清更新说明，打包时没写会直接中止，避免客户端只看到「界面优化」这类套话\r\n每版更新提示会列出具体改动（新功能、修复的问题、实测数据），客户一眼能看懂这版改了什么",
+    "version":  "23.9.0",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.9.0/haochen_v23.9.0.zip",
+    "sha256":  "15108349d0ba62f523fa89a8afd45ec0bb836b0a127213eaf808230b10337c26",
+    "notes":  "修好「性能模式」三档没显示/不生效的问题：下拉现在正确放在「批量与效率区」里，选项为 快速 / 性能（推荐）/ 质量\r\n选项切换会真正锁定相关开关：快速锁定并关闭原片分声、多音色分段、人声降噪；质量自动勾上原片分声+人声降噪\r\n实测确认：三档下拉已创建，默认停在「性能（推荐）」",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
