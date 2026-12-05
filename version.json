@@ -1,8 +1,8 @@
 {
-    "version":  "24.3.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.7/haochen_v24.3.7.zip",
-    "sha256":  "623ac817b6cca04fdba9d5e726f62e4e56e4ec39b8e119168b1ba4e52cb64160",
-    "notes":  "点「开始队列」时校验 API Key：一键成片的任务需要 AI 语义分析，没填 Key 会先弹窗拦住，不会闷头跑出一条匹配很差的片子\r\n弹窗给两个选择：「去填 API Key（推荐）」直接打开填 Key 界面；「用本地模式跑（匹配率会降）」则改用时间轴+关键词匹配继续\r\n弹窗里把代价写清楚了：本地模式可能\"说到这道菜画面却是别的镜头\"，个别片段补不上会跳过，严重时整条可能失败",
+    "version":  "24.3.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.8/haochen_v24.3.8.zip",
+    "sha256":  "bc77a856bf1188e6c0d8d69083360bbfa4c99fea4706f5d1cd823d1a0f6f0318",
+    "notes":  "右上角「更新」按钮加了 🌐 标记，鼠标悬停提示「🌐 需要联网：检查与下载新版本（要连网）」\r\n这样一眼就能分清：🤖 需要 AI（先填 Key）、🌐 需要联网、无标记纯本地",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
