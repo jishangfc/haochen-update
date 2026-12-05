@@ -1,8 +1,8 @@
 {
-    "version":  "23.8.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.7/haochen_v23.8.7.zip",
-    "sha256":  "1bc8005c86b4962e3839318a65c447828828ed1a5daede77f3061a716486afb7",
-    "notes":  "一键成片支持拖整个素材文件夹：自动识别「原创文案 / 配音 / BGM」三个子文件夹并按名称绑定到对应行\r\n如果文件夹里缺这三项，会自动创建并提示把素材放进去，重新拖入即可自动绑定\r\n新增「性能模式」三档：快速（不分声轻质检，约40秒）/ 性能（默认）/ 质量（分声+降噪+严格质检），切换时自动锁定相关开关",
+    "version":  "23.8.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.8/haochen_v23.8.8.zip",
+    "sha256":  "c89cf8a45934829c5f0bd7b8934ddadaa7d53ebc0dfaba519494558d68be5b5b",
+    "notes":  "修好最小化后无法还原：右下角托盘新增软件图标，双击即可还原主窗口；右键可「显示主窗口 / 退出软件」\r\n窗口始终保留任务栏按钮，任务运行时最小化后点任务栏也能回来",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
