@@ -1,8 +1,8 @@
 {
-    "version":  "23.8.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.4/haochen_v23.8.4.zip",
-    "sha256":  "cbf7e2cda502890ea903abf2214afd832b8e69df92ddbb2e56b3c5f3cc17921a",
-    "notes":  "修复步骤耗时汇总重复打印（现在只在打包完成后输出一次）\r\n克隆配音分块加大（32→40字），减少请求次数、略微提速",
+    "version":  "23.8.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.5/haochen_v23.8.5.zip",
+    "sha256":  "4a9ba869c4f7552c25c737402365f5ec672c54dc8ecca728e4189a3e0cb15d5d",
+    "notes":  "质检提速：有字幕时间轴对齐时跳过重复的 ASR 回读校验，省 1~2 分钟",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
