@@ -1,8 +1,8 @@
 {
-    "version":  "24.2.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.1/haochen_v24.2.1.zip",
-    "sha256":  "855364db73e3e2b2dd9e33d731e96671370604c3551f33c0ecc58e133c1025d0",
-    "notes":  "拖入带原创文案+配音的素材后，界面自动联动：有文案就关闭并锁定「SRT校正+AI改写」，有配音就锁住配音方式下拉，有 BGM 文件就锁住 BGM 方式下拉\r\n表格格子直接显示读到的真实状态：文案显示具体内容开头、配音显示「⑤上传：文件名」、BGM 显示「②上传BGM：文件名」、字幕显示「已读取 N 条」\r\n日志逐行打印「第 N 行状态：字幕=已读，文案=已读（关闭AI改写），配音=上传文件（已锁定），BGM=上传文件（已锁定）」",
+    "version":  "24.2.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.2/haochen_v24.2.2.zip",
+    "sha256":  "0e0acd1174fd8ace32c4f64114fd84f66da1d5c0ab78656c483af0aaffb32367",
+    "notes":  "修掉一个关键联动 bug：切到「有文案有配音」时，程序又把「AI 改写」勾上了、还把配音方式改成原片分声克隆——现在改成不勾改写、配音方式自动指向「⑤上传自己的配音」\r\n「有文案无配音」同样不再勾 AI 改写\r\n新增联动：改「默认配音方式」下拉 → 没有上传文件的行走同步更新；改「默认BGM方式」下拉 → BGM 格同步更新\r\n实测你的「有文案有配音」文件夹：跳过改写、配音对齐 16/16 句（覆盖 98%）、补缺 1 段 1.4 秒、BGM 用你文件夹里的音乐、画面 125.17s vs 配音 125.41s、QC PASS、1/1 成功",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
