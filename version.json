@@ -1,8 +1,8 @@
 {
-    "version":  "24.4.0",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.4.0/haochen_v24.4.0.zip",
-    "sha256":  "6df0c22728daea18f12d8e726929db6f42e676ae6b51de9b0bf179defbcbeadc",
-    "notes":  "音色库新增「改名…」：选中任意音色改显示名称，重名会自动加序号；只改名字不动物理音频，改的若是默认音色，默认记录一起更新\r\n音色库新增「单次配音字数」：和一键成片那个是同一个设置，在哪改都同步，默认 40、范围 20~200，鼠标悬停有说明",
+    "version":  "24.4.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.4.1/haochen_v24.4.1.zip",
+    "sha256":  "63be4f765ac3e3cdbcbcc03f547ca85c9ee9c3a3fdfe4b2969ef5c62c6bb8675",
+    "notes":  "修「设为默认克隆音色」报“这个音色没有可用的参考音频”：原来只拿文件名去判断文件在不在，没拼音色库目录，所以全都判成缺失；现在会正确找到音频\r\n顺手把音色库窗口加高、改名那一行下移，按键不再挤在一起",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
