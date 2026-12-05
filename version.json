@@ -1,8 +1,8 @@
 {
-    "version":  "23.9.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.9.7/haochen_v23.9.7.zip",
-    "sha256":  "95d587525eaeb5a82e7250707ad751008e798df6c27074c88b0b647a015f9d66",
-    "notes":  "修掉一个每次都白等 5 分钟的 bug：克隆服务健康检查误用了 POST，实际要 GET，导致永远判定\"未就绪\"并空转 300 秒\r\n实测同一条任务：总耗时 577 秒 → 207 秒；配音 493 秒 → 160 秒\r\n一键成片消重参数已验证生效：日志显示「镜像 60%，首尾缩 0.20/0.28s」",
+    "version":  "23.9.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.9.8/haochen_v23.9.8.zip",
+    "sha256":  "253a6588f41c8fea933ddeb073995a886c65bfdede1bc97ac95794efad59af5c",
+    "notes":  "新功能：运镜转场 6 种（推近 / 拉远 / 左摇 / 右摇 / 上移 / 旋转微动），每段开头 0.5 秒做运镜，一键成片页工具栏下方可选「关/自动/指定」\r\n新功能：文案风格库 6 种（默认 / 男频爽文 / 女频情感 / 悬疑推理 / 影视混剪 / 带货口播），选什么风格 AI 就按什么口吻改写文案\r\n修掉分段缓存不失效的问题：以前改运镜/镜像/首尾缩会误用旧分段，现在按参数指纹重新切\r\n实测：运镜自动档跑通，成片 83.3 秒，QC PASS；文案风格「悬疑推理」实测改写出钩子句",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
