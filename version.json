@@ -1,8 +1,8 @@
 {
-    "version":  "23.9.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.9.6/haochen_v23.9.6.zip",
-    "sha256":  "e066b0c98eaf9fdf93fcf159b62e835decf923cb44d106ea83ad18660e47a203",
-    "notes":  "四页签消重参数打通：一键成片现在也用「功能模块与参数」里的镜像比例、分镜去首尾、去重强度、变速区间\r\n一键成片切片日志会打印实际使用的消重参数（镜像百分比、首尾缩秒数、变速范围），方便核对\r\n批量/项目制/带货本来就用引擎消重（镜像+微变速+碎剪+曲线变速），现在一键成片补齐到同一套",
+    "version":  "23.9.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.9.7/haochen_v23.9.7.zip",
+    "sha256":  "95d587525eaeb5a82e7250707ad751008e798df6c27074c88b0b647a015f9d66",
+    "notes":  "修掉一个每次都白等 5 分钟的 bug：克隆服务健康检查误用了 POST，实际要 GET，导致永远判定\"未就绪\"并空转 300 秒\r\n实测同一条任务：总耗时 577 秒 → 207 秒；配音 493 秒 → 160 秒\r\n一键成片消重参数已验证生效：日志显示「镜像 60%，首尾缩 0.20/0.28s」",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
