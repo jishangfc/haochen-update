@@ -1,8 +1,8 @@
 {
-    "version":  "23.9.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.9.1/haochen_v23.9.1.zip",
-    "sha256":  "94def2a3d924c90d0b3a79c4719bf81351d9aad74540e43de7a9cabc7527d1f7",
-    "notes":  "「性能模式」移到顶部工具栏最右侧（添加文件夹按钮右边），不再占用批量与效率区\r\n修掉批量与效率区里重叠折叠的文字（AI文案/BGM 提示行已彻底移除）\r\n选项仍是 快速 / 性能（推荐）/ 质量，切换会锁定相关开关",
+    "version":  "23.9.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.9.2/haochen_v23.9.2.zip",
+    "sha256":  "278cc0f32fa08ed77b6bd397527a4333f23a840da66941f08d7739a37fa941dd",
+    "notes":  "托盘图标改为使用软件自身图标（蓝底 HC 图标），更容易认出来\r\n首次启动和每次最小化时会弹气泡提示，告诉你「图标在右下角、看不见就点 ^ 展开」；Windows 11 默认会把新图标收进隐藏区\r\n实测确认：托盘图标已创建（日志 tray: created visible=True icon=True）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
