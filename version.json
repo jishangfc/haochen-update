@@ -1,8 +1,8 @@
 {
-    "version":  "24.3.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.1/haochen_v24.3.1.zip",
-    "sha256":  "fa13f5c675788fb0dd4ab23f46280784fb669d0c2638c269d3da0d9c6c10969c",
-    "notes":  "一键成片新增「镜头体检」：剪辑前逐段抽帧识别有没有文字，含字的段自动换成其他未用镜头（对应「去水印」和「排除含字镜头」）\r\n新增「真转场」：片段之间用淡入淡出叠化，档位低/中/高 = 0.22/0.30/0.40 秒；会预先补偿时长，不会音画不同步\r\n实测：16 段体检出 6 段含字并替换、15 处转场各 0.30 秒、画面 124.83s vs 配音 125.41s（差 0.58s）、QC PASS、1/1 成功",
+    "version":  "24.3.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.2/haochen_v24.3.2.zip",
+    "sha256":  "c2bab49a4162bdc5a69cbdf74ea931360fc0854af48559d85dedf2613a9a3ee6",
+    "notes":  "修正另外两种模式的流程，与已跑通的「有文案有配音」保持一致：有文案无配音 = 先用你的文案生成配音 → 再对齐时间戳；只用素材+字幕 = 先用字幕生成文案 → 再克隆配音 → 再对齐时间戳\r\n修掉一个会丢文案的老问题：克隆配音时超过 40 字的长句被截断，只念前半句；现在按标点自动拆开逐句配音，一句不丢\r\n实测（有文案无配音，777 字）：生成配音 18 句 140.4 秒 → 切片 18 段 → 字幕 52 条 → 画面 140.17s/配音 140.40s → QC PASS、1/1 成功\r\n实测（只用素材+字幕，88 条字幕）：生成文案与配音 16 句 98.6 秒 → 切片 16 段 → 字幕 40 条 → 画面 98.87s/配音 98.64s → QC PASS、1/1 成功",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
