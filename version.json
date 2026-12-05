@@ -1,8 +1,8 @@
 {
-    "version":  "24.2.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.7/haochen_v24.2.7.zip",
-    "sha256":  "a550b8ad4f95f131a174a4f7745ff8c58db6394e77a6cd968f7a4fab34bda39b",
-    "notes":  "一键成片支持多素材合并：同一项目拖进多个带序号的文件（1.xx / 01-xx / 第1集），程序先按序号把视频拼成一个连续视频，字幕按累计时长往后平移合并，再走正常流程\r\n实测：2 个素材（故意倒序传入）→ 自动排成 1.第一集 → 2.第二集，合并成 80.2 秒；第二集字幕自动平移 +40.1 秒\r\n为后续批量剪电视剧打底：一季多集可直接拖进同一项目，序号即集号",
+    "version":  "24.2.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.8/haochen_v24.2.8.zip",
+    "sha256":  "1c4ad8c9cca11ab6eb39d921cce6b8d29cfc0c437d5c151805e7e3175120e8be",
+    "notes":  "一键成片现在会额外产出剪映工程所需的数据：剪辑过程目录下生成 plan.json（镜头入出点/速度/镜像）和 subs.srt（逐条字幕）\r\n剪映工程生成还有一道门槛：本机剪映的草稿文件不是明文格式，读不到可复用的模板，需要一份明文模板草稿才能生成；这部分我下一步处理\r\n本版同时包含多素材按序号合并、功能模块参数全部接入等改动",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
