@@ -1,8 +1,8 @@
 {
-    "version":  "24.2.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.6/haochen_v24.2.6.zip",
-    "sha256":  "79599e8ed87cf5797e7115bb0bd19dd1b046305ff14ba77bc160e317315611fa",
-    "notes":  "把「功能模块与参数」面板的设置全部接进一键成片的剪辑链：对比/饱和、降噪、推近、宽%/高%（数字变焦）、画面比例、配音增益、BGM增益、限幅、字幕字号/颜色/描边/位置\r\n修掉宽高缩放导致的奇数尺寸崩溃（现在先按宽高%裁切，再统一缩放裁剪到目标尺寸，保证偶数分辨率）\r\n实测：带全部参数跑通——16 段、变速 0.50~1.20x、首尾缩 0、字幕 45 条、画面 125.57s vs 配音 125.41s、响度 -15 LUFS、QC PASS、1/1 成功",
+    "version":  "24.2.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.7/haochen_v24.2.7.zip",
+    "sha256":  "a550b8ad4f95f131a174a4f7745ff8c58db6394e77a6cd968f7a4fab34bda39b",
+    "notes":  "一键成片支持多素材合并：同一项目拖进多个带序号的文件（1.xx / 01-xx / 第1集），程序先按序号把视频拼成一个连续视频，字幕按累计时长往后平移合并，再走正常流程\r\n实测：2 个素材（故意倒序传入）→ 自动排成 1.第一集 → 2.第二集，合并成 80.2 秒；第二集字幕自动平移 +40.1 秒\r\n为后续批量剪电视剧打底：一季多集可直接拖进同一项目，序号即集号",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
