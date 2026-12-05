@@ -1,8 +1,8 @@
 {
-    "version":  "24.1.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.1.9/haochen_v24.1.9.zip",
-    "sha256":  "c365220ff5ea2977e2c088975c9d3281967f0d35b8c02fbdeb09c02d65311854",
-    "notes":  "有文案有配音模式不再浪费算力：用户已写好原创文案 → 跳过 AI 改写；已上传配音 → 跳过克隆，直接按配音出片\r\n第一步先做「原创文案 ↔ 原创配音」真实时间戳：用配音 ASR 字级时间戳 + 序列对齐，16/16 句全部锚定（字符覆盖 98%），不再用字数比例估算\r\n画面不够用时自动用「未被抽取的镜头」补齐：同样先缩首尾再变速，实测补了 1.4 秒，画面与配音只差 0.24 秒\r\n变速上限改为 1.2 倍（原来 1.5），减速下限仍 0.5 倍\r\n实测这条素材：跳过改写、配音对齐 16/16、补缺 1 段、125.17s vs 125.41s、QC PASS、PACK True、1/1 成功",
+    "version":  "24.2.0",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.0/haochen_v24.2.0.zip",
+    "sha256":  "b4798fed78eba864dc170c57bf71b8d30a672190360e9d71c9253e8180780483",
+    "notes":  "背景音乐音量提上来了：BGM 混音音量 0.16 → 0.40（仍保留人声闪避，说话时自动压低）\r\nBGM 优先级按你要求改成三级：① 你拖进 BGM 文件夹的音频 → ② 原片分离出来的伴奏（已去人声）→ ③ 音乐库随机 / 你设置的单个音乐\r\n分离失败或没开分声时自动跳到下一级，不会卡住；日志会写明这次用的是哪一种\r\n实测：BGM 用的是「几行 - 梦该醒了 (怪物之歌) 精剪版.wav」，成片响度 -16 LUFS、QC PASS、1/1 成功",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
