@@ -1,8 +1,8 @@
 {
-    "version":  "24.3.0",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.0/haochen_v24.3.0.zip",
-    "sha256":  "4722500a10393bc2a6aa254b49c40575a3349544612f3b50f0aeeb1da4bf247f",
-    "notes":  "剪映工程补上 BGM 轨：现在草稿里有「视频轨 + 配音轨 + 字幕轨 + BGM轨」四条，BGM 音量 0.4（与成片一致）\r\nBGM 来源按优先级取用：声音清单里记录的那首（也就是你拖进去的 BGM 文件夹里的音乐）\r\n实测：草稿音频素材 2 个（voice_full.wav + 几行 - 梦该醒了），轨道 video/audio/text/audio，时长 125.4 秒",
+    "version":  "24.3.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.1/haochen_v24.3.1.zip",
+    "sha256":  "fa13f5c675788fb0dd4ab23f46280784fb669d0c2638c269d3da0d9c6c10969c",
+    "notes":  "一键成片新增「镜头体检」：剪辑前逐段抽帧识别有没有文字，含字的段自动换成其他未用镜头（对应「去水印」和「排除含字镜头」）\r\n新增「真转场」：片段之间用淡入淡出叠化，档位低/中/高 = 0.22/0.30/0.40 秒；会预先补偿时长，不会音画不同步\r\n实测：16 段体检出 6 段含字并替换、15 处转场各 0.30 秒、画面 124.83s vs 配音 125.41s（差 0.58s）、QC PASS、1/1 成功",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
