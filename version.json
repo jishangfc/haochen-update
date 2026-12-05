@@ -1,8 +1,8 @@
 {
-    "version":  "24.1.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.1.1/haochen_v24.1.1.zip",
-    "sha256":  "5abde1a84c549d582da11dd8176f6f2719f034017390f8a49077f671b37834e9",
-    "notes":  "一键成片拖文件夹时，缺素材目录会自动建两个：「原创文案和配音」和「BGM」，并提示把文件放进去后重拖一次\r\n拖进来后自动把表格设置弄对：没有文案 → 显示「AI 改写文案（默认）」；没有配音 → 显示默认音色克隆；没有 BGM → 音乐库随机；有 srt → 自动读字幕条数\r\n日志会写「第 N 行已就绪：文案/配音/字幕/BGM 按默认设置」",
+    "version":  "24.1.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.1.2/haochen_v24.1.2.zip",
+    "sha256":  "a99a8f637713505e43576fc66ec72146463beff47e7a182c6b2144a3bdfbd531",
+    "notes":  "剪辑模式选项改名：「有配音有文案」→「有文案有配音」，并把默认选中项设成它（原来默认是「只用素材+字幕」）\r\n同时文案改动的地方日志也统一成「剪辑模式：有文案有配音（AI改写+多音色克隆）」",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
