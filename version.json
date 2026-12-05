@@ -1,8 +1,8 @@
 {
-    "version":  "24.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.0.2/haochen_v24.0.2.zip",
-    "sha256":  "10c490009bee0dfca54610fedee0092de7dbca79aab2c55b2a0a4e0d95f6686b",
-    "notes":  "一键成片页「运镜转场 / 文案风格 / 画幅比例」整行下移，不再被上方蓝条压住（已截图确认）\r\n一键成片页隐藏「功能模块与参数」面板（那个面板是批量用的），让下方功能区不被盖住\r\n批量与效率区里参考帧输入框下方那行残缺小字已彻底移除",
+    "version":  "24.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.0.3/haochen_v24.0.3.zip",
+    "sha256":  "e453f42da1e52b1a21c1f7a30c0e3a238bbaf166a8a109a79ad50fd05e80f072",
+    "notes":  "恢复「功能模块与参数」面板：一键成片页也有（按你的要求还原，不再隐藏）\r\n批量与效率区里参考帧输入框下方那行残缺小字，改为递归清扫所有含「AI文案/BGM/保存到/未设置」的残留标签，彻底不再露半行",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
