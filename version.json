@@ -1,8 +1,8 @@
 {
-    "version":  "24.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.0.6/haochen_v24.0.6.zip",
-    "sha256":  "281d01c3be4e206fbc84679e70cb2517e513b51ff8348ba5d7ebe1bd26ab853a",
-    "notes":  "一键成片页新增「放大表格」按钮：点一下表格铺到 520 高（一次看十几行），再点一次还原\r\n运镜转场 / 文案风格 / 画幅比例 三个下拉收进「批量与效率区」独立两行，顶部让出的空间给表格，表格高度 126→150\r\n排版已逐项核对：保存项目/打开项目、放大表格、三个下拉、不用AI 勾选框互不重叠",
+    "version":  "24.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.0.7/haochen_v24.0.7.zip",
+    "sha256":  "dd0e33f86d618995da75a608dfb0feca935b4445f8003826011befea90cfbdc9",
+    "notes":  "一键成片成品命名规则改了：有配音文件就用配音名、有原创文案文件就用文案名（两者默认同名，取其一即可）\r\n只拖原始素材时，成品名自动为「素材名_一键成片_年月日时分秒」，例如 一键解说_no_sub_一键成片_20261205144202\r\nAI 改写后的文案会以「名字_一键成片文案.txt」同名保存在素材目录，方便和配音/素材配对\r\n实测：原文 690 字 → 改写 565 字，已生成「解说素材_一键成片文案.txt」",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
