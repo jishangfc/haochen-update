@@ -1,8 +1,8 @@
 {
-    "version":  "24.1.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.1.5/haochen_v24.1.5.zip",
-    "sha256":  "479b237a92fd244790293e900db7ed0ce591d20602e35dea3b7f8460da7a7acc",
-    "notes":  "一键成片改成完全文件夹驱动：把含视频/字幕/文案/配音/BGM 的文件夹拖进来，程序自己判每行该走哪种模式，点「全部加入队列」即可\r\n一批里混着三种情况也能各跑各的：有文案+配音→有文案有配音；只有文案→有文案无配音（保留原声不克隆）；只有视频→只用素材+字幕\r\n日志逐行写「本行自动判模式：xxx（文案=True 配音=False）」，可核对每行判断",
+    "version":  "24.1.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.1.6/haochen_v24.1.6.zip",
+    "sha256":  "c295309e3be1d0cd00a31d42705120e7ca88cf84950e3ed42fc5880f654cf6f8",
+    "notes":  "按你的三态规则判定模式，并逐行打印判断依据：字幕=有 文案=有 配音=无 → 自动模式：有文案无配音\r\n三态规则：只有素材+字幕 → 只用素材+字幕；有 txt 没 wav → 有文案无配音；有 txt 也有 wav → 有文案有配音\r\n缺字幕会单独提醒「建议把 srt 放到视频同一层再重拖」",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
