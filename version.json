@@ -1,8 +1,8 @@
 {
-    "version":  "23.9.0",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.9.0/haochen_v23.9.0.zip",
-    "sha256":  "15108349d0ba62f523fa89a8afd45ec0bb836b0a127213eaf808230b10337c26",
-    "notes":  "修好「性能模式」三档没显示/不生效的问题：下拉现在正确放在「批量与效率区」里，选项为 快速 / 性能（推荐）/ 质量\r\n选项切换会真正锁定相关开关：快速锁定并关闭原片分声、多音色分段、人声降噪；质量自动勾上原片分声+人声降噪\r\n实测确认：三档下拉已创建，默认停在「性能（推荐）」",
+    "version":  "23.9.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.9.1/haochen_v23.9.1.zip",
+    "sha256":  "94def2a3d924c90d0b3a79c4719bf81351d9aad74540e43de7a9cabc7527d1f7",
+    "notes":  "「性能模式」移到顶部工具栏最右侧（添加文件夹按钮右边），不再占用批量与效率区\r\n修掉批量与效率区里重叠折叠的文字（AI文案/BGM 提示行已彻底移除）\r\n选项仍是 快速 / 性能（推荐）/ 质量，切换会锁定相关开关",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
