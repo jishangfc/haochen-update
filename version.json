@@ -1,8 +1,8 @@
 {
-    "version":  "23.8.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.8/haochen_v23.8.8.zip",
-    "sha256":  "c89cf8a45934829c5f0bd7b8934ddadaa7d53ebc0dfaba519494558d68be5b5b",
-    "notes":  "修好最小化后无法还原：右下角托盘新增软件图标，双击即可还原主窗口；右键可「显示主窗口 / 退出软件」\r\n窗口始终保留任务栏按钮，任务运行时最小化后点任务栏也能回来",
+    "version":  "23.8.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.9/haochen_v23.8.9.zip",
+    "sha256":  "ac5e970d97ae157a03bcdcdd2d403273ceadfba4e5424689b279407a294ac88e",
+    "notes":  "发版流程加固：以后每个版本必须写清更新说明，打包时没写会直接中止，避免客户端只看到「界面优化」这类套话\r\n每版更新提示会列出具体改动（新功能、修复的问题、实测数据），客户一眼能看懂这版改了什么",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
