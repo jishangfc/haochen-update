@@ -1,8 +1,8 @@
 {
-    "version":  "24.0.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.0.5/haochen_v24.0.5.zip",
-    "sha256":  "23cfd5d646404ba086ea92f34274d48becfa43998b16db5538feb99b59ef51fb",
-    "notes":  "一键成片表格开启双向滚动条：任务行多了右侧会出现竖直滑块，可直接拖动查看，也支持鼠标滚轮\r\n表头高度 34→30、行高 28→26，同样高度能多显示一行",
+    "version":  "24.0.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.0.6/haochen_v24.0.6.zip",
+    "sha256":  "281d01c3be4e206fbc84679e70cb2517e513b51ff8348ba5d7ebe1bd26ab853a",
+    "notes":  "一键成片页新增「放大表格」按钮：点一下表格铺到 520 高（一次看十几行），再点一次还原\r\n运镜转场 / 文案风格 / 画幅比例 三个下拉收进「批量与效率区」独立两行，顶部让出的空间给表格，表格高度 126→150\r\n排版已逐项核对：保存项目/打开项目、放大表格、三个下拉、不用AI 勾选框互不重叠",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
