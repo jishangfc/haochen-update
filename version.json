@@ -1,8 +1,8 @@
 {
-    "version":  "24.1.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.1.6/haochen_v24.1.6.zip",
-    "sha256":  "c295309e3be1d0cd00a31d42705120e7ca88cf84950e3ed42fc5880f654cf6f8",
-    "notes":  "按你的三态规则判定模式，并逐行打印判断依据：字幕=有 文案=有 配音=无 → 自动模式：有文案无配音\r\n三态规则：只有素材+字幕 → 只用素材+字幕；有 txt 没 wav → 有文案无配音；有 txt 也有 wav → 有文案有配音\r\n缺字幕会单独提醒「建议把 srt 放到视频同一层再重拖」",
+    "version":  "24.1.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.1.7/haochen_v24.1.7.zip",
+    "sha256":  "ababe8aa2ac4ebd243638598dc4fb4b62b50d68dd786bf6aec1e5316234e3ce8",
+    "notes":  "过程缓存全部落在素材目录：素材根目录下新建「剪辑过程\\\u003c任务名\u003e」，不再放在系统临时目录\r\n自动分类归档成 01_分析（json）/ 02_配音（wav）/ 03_分段（sh_*.mp4）/ 04_质检（报告+抽帧）/ 05_日志（run.log），并附 README 说明\r\n成品仍在「\u003c名字\u003e_成品」目录，过程文件可随时删除，不影响成片；实测 6 个文件全部正确归类",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
