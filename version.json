@@ -1,8 +1,8 @@
 {
-    "version":  "24.3.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.3.9/haochen_v24.3.9.zip",
-    "sha256":  "b75a3d0ce8de38f1a1abf3ad961c8ccc75e36d12a1e4c26c8eaf481d6017d14c",
-    "notes":  "加入队列时不再弹窗：没填 API Key 但队列里有需要 AI 的任务时，只在日志里写一行提醒（黄色），不打断操作\r\n两个入队按钮（全部加入队列 / 加入选中队列）都会写这行提醒\r\n真正点「开始队列」时仍然会弹窗二选一（去填 Key / 本地模式跑），避免闷头跑出匹配很差的片子",
+    "version":  "24.4.0",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.4.0/haochen_v24.4.0.zip",
+    "sha256":  "6df0c22728daea18f12d8e726929db6f42e676ae6b51de9b0bf179defbcbeadc",
+    "notes":  "音色库新增「改名…」：选中任意音色改显示名称，重名会自动加序号；只改名字不动物理音频，改的若是默认音色，默认记录一起更新\r\n音色库新增「单次配音字数」：和一键成片那个是同一个设置，在哪改都同步，默认 40、范围 20~200，鼠标悬停有说明",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
