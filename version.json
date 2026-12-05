@@ -1,8 +1,8 @@
 {
-    "version":  "23.9.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.9.9/haochen_v23.9.9.zip",
-    "sha256":  "e0209422394632108361ed1b2776b8b59e759c145e96c49e0a917ece69419c98",
-    "notes":  "新功能：画幅比例模板（原比例 / 9:16 竖屏 / 16:9 横屏 / 1:1 方形 / 4:5 小红书 / 4:3 / 2.35:1 宽银幕 / 21:9），一键切换抖音竖屏或横屏\r\n竖屏按\"满屏裁切\"处理，不留黑边；实测 9:16 输出 1080x1920，成片 83.3 秒，质检通过\r\n质检适配画幅模板：会按成片实际尺寸判定黑边，竖屏不再误报",
+    "version":  "24.0.0",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.0.0/haochen_v24.0.0.zip",
+    "sha256":  "1578efc621ee4253e48cf5d12d0f9963b6e34cd862fd033a0ec66b4579ca04e8",
+    "notes":  "修掉一键成片页表格压住工具栏按钮的问题：表格下方「添加视频 / 添加文件夹 / 性能模式」现在完整可见可点\r\n修掉封面被重复生成 8 次的问题：以前每个步骤后都重跑一遍（还用的是没定稿的成片），现在全流程结束只生成一次\r\n实测竖屏全流程：1080x1920、85.0 秒、封面 1080x1920、QC PASS、打包成功，总耗时 207 秒",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
