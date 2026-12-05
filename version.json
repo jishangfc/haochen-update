@@ -1,8 +1,8 @@
 {
-    "version":  "24.2.0",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.0/haochen_v24.2.0.zip",
-    "sha256":  "b4798fed78eba864dc170c57bf71b8d30a672190360e9d71c9253e8180780483",
-    "notes":  "背景音乐音量提上来了：BGM 混音音量 0.16 → 0.40（仍保留人声闪避，说话时自动压低）\r\nBGM 优先级按你要求改成三级：① 你拖进 BGM 文件夹的音频 → ② 原片分离出来的伴奏（已去人声）→ ③ 音乐库随机 / 你设置的单个音乐\r\n分离失败或没开分声时自动跳到下一级，不会卡住；日志会写明这次用的是哪一种\r\n实测：BGM 用的是「几行 - 梦该醒了 (怪物之歌) 精剪版.wav」，成片响度 -16 LUFS、QC PASS、1/1 成功",
+    "version":  "24.2.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.2.1/haochen_v24.2.1.zip",
+    "sha256":  "855364db73e3e2b2dd9e33d731e96671370604c3551f33c0ecc58e133c1025d0",
+    "notes":  "拖入带原创文案+配音的素材后，界面自动联动：有文案就关闭并锁定「SRT校正+AI改写」，有配音就锁住配音方式下拉，有 BGM 文件就锁住 BGM 方式下拉\r\n表格格子直接显示读到的真实状态：文案显示具体内容开头、配音显示「⑤上传：文件名」、BGM 显示「②上传BGM：文件名」、字幕显示「已读取 N 条」\r\n日志逐行打印「第 N 行状态：字幕=已读，文案=已读（关闭AI改写），配音=上传文件（已锁定），BGM=上传文件（已锁定）」",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
