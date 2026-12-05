@@ -1,8 +1,8 @@
 {
-    "version":  "23.8.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.5/haochen_v23.8.5.zip",
-    "sha256":  "4a9ba869c4f7552c25c737402365f5ec672c54dc8ecca728e4189a3e0cb15d5d",
-    "notes":  "质检提速：有字幕时间轴对齐时跳过重复的 ASR 回读校验，省 1~2 分钟",
+    "version":  "23.8.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v23.8.6/haochen_v23.8.6.zip",
+    "sha256":  "1beae5af62547f452eccfdbfa6828b86701b5d6a058ad11c306c5799de2f836e",
+    "notes":  "自带文案+配音极速通道：用户自己提供文案和配音时，跳过 AI 改写与克隆，实测 42 秒出片（原来 580 秒）\r\n微软系统语音不再自动顶替克隆音色，只有手动开「低配模式」才使用，默认永远用你选的克隆音色（如武侠配音）\r\n无字幕素材质检改为轻量抽检（20 帧），画面零星文字只警告不判失败，质检从 71 秒降到 18 秒",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
