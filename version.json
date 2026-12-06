@@ -1,8 +1,8 @@
 {
-    "version":  "24.9.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.9.3/haochen_v24.9.3.zip",
-    "sha256":  "ab6f04c6106ed954c476d20a8e96e47c7ca0747f12210f8539be8965c41410c1",
-    "notes":  "无 SRT 铁律（按你要求写死）：素材比配音短时，先把视频智能分解，每个分镜首尾各抽 0.1 秒，抽完不足 0.1 秒的镜头直接删除，再把整批分镜统一变速到配音时长\r\n素材比配音长时：同样每镜首尾抽 0.1 秒、删掉太短镜头，然后再做时间戳对齐\r\n同时修三处：平台转场产出的坏片（尺寸/时长/黑边不合格）自动改用本地拼接；失败归类只看最后几十行输出；出片前抽 12 帧查空白\r\n实测：40 个分镜 → 抽帧后剩 38 个，素材 45.3 秒统一放慢 0.52 倍 → 成片 87.1 秒，静态画面 0 段，QC PASS",
+    "version":  "24.9.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.9.4/haochen_v24.9.4.zip",
+    "sha256":  "ff8ef0eff599f401a0c24c6adb9441115b1ef8f8b56ff8b9b4b1518dcfe8e700",
+    "notes":  "克隆配音稳定性大改：找到三个真原因并修掉——① 旧插件进程卡死仍占着端口和 6.5G 显存，新进程起不来；② 参考文本和参考音频对不上，克隆会变慢到几分钟、只出几百毫秒杂音；③ 8G 卡上并行跑 2 个克隆请求会互相挤爆\r\n现在：开跑前先清理残留插件进程、释放显存；参考文本自动按音色库原文校正；克隆默认单线程；每段合成后检查时长，太短自动重试\r\n速度：插件冷启动 22 秒，热启动 2 秒；队列开跑前自动预热一次，后续任务不再等\r\n安全网：克隆卡住超过预算就立刻放弃，自动改用系统音色出片，任务不会挂死",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
