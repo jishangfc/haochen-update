@@ -1,8 +1,8 @@
 {
-    "version":  "24.5.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.5.6/haochen_v24.5.6.zip",
-    "sha256":  "79248d901d5137e972fa5336aadc795bc4d33875576fd705201fa159c4c5eeaa",
-    "notes":  "原声智能剪辑加「对话垫底」：原片一直在说话的镜头（人声占比 ≥55%），把整段原声压到 -20dB 铺在解说下面，听感不再干；句子说完仍然会冒出原片台词\r\n功能模块新增「对话」输入框（默认 -20dB）：想更有氛围调到 -16，嫌吵调到 -26\r\n实测：原片人声段 497，对话垫底 10 段、台词垫音 10 段、动作/环境原声 6 段，垫音轨 125.5 秒，QC PASS、1/1 成功",
+    "version":  "24.5.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.5.7/haochen_v24.5.7.zip",
+    "sha256":  "3f7e877175dfbac29e43a4b0c43c5a5ad3fdf1ca96f27ea2810cc2b33a4c485a",
+    "notes":  "新增独立开关「动作节奏匹配」：打开后会先检测每个动作镜头的画面运动峰值（场景变化），只在这几处塞一小段原声（默认 0.35 秒、-3dB），其余时间用低底噪，出拳/爆炸的声音能对上画面\r\n开关独立，不勾选就沿用原来的「整段铺」方式，不影响其他功能\r\n实测：8 个动作镜头 → 峰值爆点 7 处，垫音轨 125.4 秒，混音后 QC PASS、1/1 成功",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
