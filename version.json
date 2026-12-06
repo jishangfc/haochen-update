@@ -1,8 +1,8 @@
 {
-    "version":  "24.8.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.8.4/haochen_v24.8.4.zip",
-    "sha256":  "af8eb142d96f6c3d22501db98e289677daa94ce79f23d2068b31464234eee3de",
-    "notes":  "修「设了默认音色，下次进来又变回牙刷女声A」：以前只写了一个 txt，界面读的是配置文件，两边没同步；现在设置默认时会同时写进配置\r\n打开音色库会自动选中当前默认音色，并在名字后面标「★默认」，不会再看错\r\n如果默认音色的音频文件找不到，启动日志会写明原因（哪个音色、哪个文件），不再静默回退",
+    "version":  "24.8.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.8.5/haochen_v24.8.5.zip",
+    "sha256":  "cd8a4715e136b234f6fc60de434a601a03fab22f33e33d494e06446821353633",
+    "notes":  "强制对齐（整片变速）只在「素材没有 SRT 字幕」时生效；素材带 SRT 时一律按标准流程剪，不做整片变速\r\n实测带 SRT 的素材：日志写「素材带 SRT 字幕 → 按标准流程剪辑，不做整片变速」，走字幕语义匹配，QC PASS",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
