@@ -1,8 +1,8 @@
 {
-    "version":  "24.5.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.5.5/haochen_v24.5.5.zip",
-    "sha256":  "75390cac694275e53411215cc832f5c77387e3e793b1f1d78035cdec9db97be2",
-    "notes":  "功能模块加了三个可调输入框：原声台词（默认 -9dB）、动作原声（默认 -6dB）、台词最长（默认 2.5 秒），鼠标悬停都有说明\r\n台词响度：嫌听不清调到 -6，嫌吵调到 -14；动作响度：爆炸/武打想更猛调到 -3；台词最长：想让原片多说两句调到 4~6",
+    "version":  "24.5.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.5.6/haochen_v24.5.6.zip",
+    "sha256":  "79248d901d5137e972fa5336aadc795bc4d33875576fd705201fa159c4c5eeaa",
+    "notes":  "原声智能剪辑加「对话垫底」：原片一直在说话的镜头（人声占比 ≥55%），把整段原声压到 -20dB 铺在解说下面，听感不再干；句子说完仍然会冒出原片台词\r\n功能模块新增「对话」输入框（默认 -20dB）：想更有氛围调到 -16，嫌吵调到 -26\r\n实测：原片人声段 497，对话垫底 10 段、台词垫音 10 段、动作/环境原声 6 段，垫音轨 125.5 秒，QC PASS、1/1 成功",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
