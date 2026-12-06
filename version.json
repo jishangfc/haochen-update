@@ -1,8 +1,8 @@
 {
-    "version":  "24.5.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.5.8/haochen_v24.5.8.zip",
-    "sha256":  "0aba4051fdd2499d4b37465d12b7ac55f326a01240328ca6103f92cf91c9371d",
-    "notes":  "修「后面全是静态画面」：源镜头太短会触发末帧定格补足，连续多段就变成一整片静图。现在凡是需要定格补帧的片段，会先从还没用过的镜头里找一段够长的替换（仍受消重约束：不重复、不用已用过的），替换后重算变速\r\n实测：32 段原本要定格，替换后只剩 2 段定格（素材确实不够时无法避免）\r\n修「保存原创文案失败：No such file or directory」：写文案前先确保目录存在，目录不可用就退回工作目录；改写、配音、字幕改写三处都修了",
+    "version":  "24.5.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.5.9/haochen_v24.5.9.zip",
+    "sha256":  "7dd0c0def790f5fcbba3549cd1f95f96c6895f41ce2a053c050b526ab290c2e9",
+    "notes":  "剪映工程现在会额外留一份在「素材根目录\\剪映工程\\\u003c工程名\u003e」（如果文案/配音在单独目录，就放在那个目录下），打开就能拿到完整工程文件\r\n无 SRT、画面无文字、ASR 也没结果时，自动跳过语义匹配，改用未剪素材随机填充（仍遵守不重复规则）\r\n实测纯画面素材：日志写「无字幕/画面无文字/ASR 无结果：跳过语义匹配，改用未剪素材随机填充（含消重）」，QC PASS、1/1 成功",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
