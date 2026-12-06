@@ -1,8 +1,8 @@
 {
-    "version":  "24.4.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.4.8/haochen_v24.4.8.zip",
-    "sha256":  "1ad016b71ac2e487180922f6ffde7a7c1f59f2a4343c4a68b409bfa66a11ded9",
-    "notes":  "批量页「性能模式」去掉「一键成片（字幕驱动）」这一项，现在只剩 快速 / 性能（推荐）/ 质量 三个，批量模式不再自动配音\r\n批量匹配的依据已核对：按你的原创文案分句 + 配音时长排时间轴，再与素材的字幕/OCR 文本做词重合打分选镜头",
+    "version":  "24.4.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.4.9/haochen_v24.4.9.zip",
+    "sha256":  "978281512117f241232a0ec7407589af7bb464f524d158c17036b9358c3ffa96",
+    "notes":  "批量模式语义匹配加智能开关：镜头数 ≤80 自动启用 AI 语义（给每个镜头生成画面描述+关键词再比对）；镜头数 \u003e80（长电影）自动跳过，改用词重合匹配，速度优先\r\n实测两条：112 镜头素材 → 自动跳过 AI 语义、词重合匹配、QC PASS；24 镜头素材 → 自动启用 AI 语义（多花 93 秒）、QC PASS\r\n批量匹配语句也核对过：45 句文案全部映射到镜头，其中 15 句与原片台词对上",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
