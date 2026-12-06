@@ -1,8 +1,8 @@
 {
-    "version":  "24.8.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.8.6/haochen_v24.8.6.zip",
-    "sha256":  "27f966bb003eaabdfb83d1f9a0691f66b057690535cce3a6bb2d06a945aeed6a",
-    "notes":  "用你的素材把项目制无 SRT 模式跑通了：自动配音 → 剪辑 → 混音 → 渲染 → 质检 → 封面 → 剪映工程，全流程 1/1 成功、QC PASS\r\n实测数据：素材 61.4 秒 / 配音 87.1 秒 → 成片 87.1 秒，41 条字幕覆盖到片尾，静态画面 0.7%\r\n修一个问题：剪映工程包以前在成片还没生成时就跑，报「成品目录不存在」；现在等成片真的出来才生成，实测已正常产出 zip",
+    "version":  "24.8.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.8.7/haochen_v24.8.7.zip",
+    "sha256":  "f9b16d85264e4df7e6f92fd0ae2697dd46ebe929a9ef161a1abed34c2f99ec61",
+    "notes":  "无 SRT 的任务改成「快速消重模式」：只跑 分镜/ASR/OCR 三件套 + 消重剪辑，不再跑语义匹配、镜头文字巡检、曲线变速、原声节奏\r\n实测该模式：日志会写「快速消重模式：只跑 分镜/ASR/OCR + 消重剪辑」，QC PASS、静态画面 1.8%\r\n要高质量的用户自己提供 SRT，走标准流程（字幕语义匹配）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
