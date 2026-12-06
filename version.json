@@ -1,8 +1,8 @@
 {
-    "version":  "24.8.0",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.8.0/haochen_v24.8.0.zip",
-    "sha256":  "9e098566e027aabedef1d9b87647fd7db7a6c2f979d4ea4baa9fd9d51691a597",
-    "notes":  "任务列表加了右键菜单：开始选中（单独跑）/ 停止选中 / 重新排队 / 查看这条状态详情 / 打开输出目录 / 打开日志目录 / 移除选中\r\n静态镜头变速下限从 0.5 降到 0.3（你要求的），剧烈运动仍不低于 0.7\r\n质检新增静态画面统计：日志写「静态画面：N 段 / X 秒（占比 Y%）」，并在成品目录写一份「\u003c成片名\u003e_静态画面报告.txt」列出每一段的起止时间；占比超 12% 会提醒你补素材",
+    "version":  "24.8.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.8.1/haochen_v24.8.1.zip",
+    "sha256":  "34c5857ecdb84d6add869bb0d6f3969ed3ec6524025fcca6ab8364759e92832f",
+    "notes":  "强制加入时改成「整条视频按顺序放慢」：不再重复用镜头、不再定格，直接把素材从头到尾拉长到和配音一样长\r\n实测 61.4 秒素材 / 87.1 秒配音：全片放慢 0.705 倍 → 成片 88.4 秒，53 段按顺序拉长，静态画面只剩 2.7%\r\n批量模式点「仍然开始」时，那些素材偏短的任务会自动带上这个模式；项目制点「仍然加入」同理",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
