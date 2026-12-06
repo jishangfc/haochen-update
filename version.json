@@ -1,8 +1,8 @@
 {
-    "version":  "24.9.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.9.2/haochen_v24.9.2.zip",
-    "sha256":  "7265d0a535d6fe0d8554c53431c956dbe4919bf1a7294fc81ebef716434a6dfe",
-    "notes":  "修「平台转场把成片做坏」：转场产物现在会先校验（体积、时长、有没有大面积黑边），不合格自动改用本地拼接，不会再把坏片交出来\r\n失败记录归类修正：以前只因为参数里出现 REF_WAV 就判成「配音问题」，现在只看最后几十行输出，按真实原因归类",
+    "version":  "24.9.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.9.3/haochen_v24.9.3.zip",
+    "sha256":  "ab6f04c6106ed954c476d20a8e96e47c7ca0747f12210f8539be8965c41410c1",
+    "notes":  "无 SRT 铁律（按你要求写死）：素材比配音短时，先把视频智能分解，每个分镜首尾各抽 0.1 秒，抽完不足 0.1 秒的镜头直接删除，再把整批分镜统一变速到配音时长\r\n素材比配音长时：同样每镜首尾抽 0.1 秒、删掉太短镜头，然后再做时间戳对齐\r\n同时修三处：平台转场产出的坏片（尺寸/时长/黑边不合格）自动改用本地拼接；失败归类只看最后几十行输出；出片前抽 12 帧查空白\r\n实测：40 个分镜 → 抽帧后剩 38 个，素材 45.3 秒统一放慢 0.52 倍 → 成片 87.1 秒，静态画面 0 段，QC PASS",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
