@@ -1,8 +1,8 @@
 {
-    "version":  "24.5.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.5.4/haochen_v24.5.4.zip",
-    "sha256":  "9934aa6351d5e12d425d13041380c9a1b14326e7abc362ec56b3fec0df1c9613",
-    "notes":  "原声智能剪辑升级：按镜头内容分两类处理——原片有人说话的镜头，把台词垫在句子结束后的空隙；没有说话的镜头（武打、动作、环境）直接用那段原声铺在解说下面\r\n实测：原片人声段 497，台词垫音 10 段，动作/环境原声 6 段，垫音轨 125.5 秒，混音后 QC PASS、1/1 成功\r\n修一处严重问题：上一版生成垫音轨的命令写错，生成了一个 74GB 的临时音频把磁盘写满；现已改为严格限长",
+    "version":  "24.5.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.5.5/haochen_v24.5.5.zip",
+    "sha256":  "75390cac694275e53411215cc832f5c77387e3e793b1f1d78035cdec9db97be2",
+    "notes":  "功能模块加了三个可调输入框：原声台词（默认 -9dB）、动作原声（默认 -6dB）、台词最长（默认 2.5 秒），鼠标悬停都有说明\r\n台词响度：嫌听不清调到 -6，嫌吵调到 -14；动作响度：爆炸/武打想更猛调到 -3；台词最长：想让原片多说两句调到 4~6",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
