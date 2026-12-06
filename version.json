@@ -1,8 +1,8 @@
 {
-    "version":  "24.7.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.7.1/haochen_v24.7.1.zip",
-    "sha256":  "ceb43e408b41deb4c41b9f1a2bdd98ccf1126f83f986344437d344f3405b74c9",
-    "notes":  "修项目制页文字被挡：「影视解说二创模式」勾选框原来压住了「性能模式」标签和下拉框，现在整行重新排开\r\n现在这一行显示完整：融帧… | 封面设置… | ☐影视解说二创模式 | 性能模式 | 性能（推荐）",
+    "version":  "24.7.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.7.2/haochen_v24.7.2.zip",
+    "sha256":  "78a068b5c9bb6f0cccbc719c993954ad04e96a7f61309cb7a79ee914db1ad169",
+    "notes":  "修「封面预览失败：Object[] 不包含 op_Subtraction」：这是 PowerShell 逗号优先级坑——长方形参数里写了 0, $h - $band，被解析成 (0, $h) 减 $band\r\n同类问题还有一处（画笔粗细），一起修了；用独立脚本复现验证，现在画预览不再报错",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
