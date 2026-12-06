@@ -1,8 +1,8 @@
 {
-    "version":  "24.8.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.8.2/haochen_v24.8.2.zip",
-    "sha256":  "3bb3948f07c4a9200bab6f461d5bd30579111aa61bc72467da35e085dac87826",
-    "notes":  "新增「静帧推近」（Ken Burns）：静止的镜头会缓慢放大 6%，看起来一直在动，专门治「素材本身不动」的情况\r\n功能模块里加了开关（默认勾选），不喜欢推近效果的可以取消勾选\r\n实测同一条素材：开推近前静态画面 2.4 秒（2.7%），开推近后降到 0.5 秒（0.6%）",
+    "version":  "24.8.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.8.3/haochen_v24.8.3.zip",
+    "sha256":  "2fd78fb073ca7bae6e6f2b9d4896b5236b504f7fc357acb11d5cd76410a63900",
+    "notes":  "匹配不上时不再靠定格/倒放凑时长：改成从原片里随机抽一段「还没用过」的画面补上，并做消重（同一段不会被重复取用）\r\n实测同一条素材：18 段改用随机未用画面，定格从原来的 4 段降到 2 段（1.6 秒，占比 1.8%）\r\n静态画面报告改为打包时必写：成品目录一定有「\u003c成片名\u003e_静态画面报告.txt」，列出每一段静止的起止时间",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
