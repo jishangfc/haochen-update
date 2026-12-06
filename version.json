@@ -1,8 +1,8 @@
 {
-    "version":  "24.8.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.8.5/haochen_v24.8.5.zip",
-    "sha256":  "cd8a4715e136b234f6fc60de434a601a03fab22f33e33d494e06446821353633",
-    "notes":  "强制对齐（整片变速）只在「素材没有 SRT 字幕」时生效；素材带 SRT 时一律按标准流程剪，不做整片变速\r\n实测带 SRT 的素材：日志写「素材带 SRT 字幕 → 按标准流程剪辑，不做整片变速」，走字幕语义匹配，QC PASS",
+    "version":  "24.8.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.8.6/haochen_v24.8.6.zip",
+    "sha256":  "27f966bb003eaabdfb83d1f9a0691f66b057690535cce3a6bb2d06a945aeed6a",
+    "notes":  "用你的素材把项目制无 SRT 模式跑通了：自动配音 → 剪辑 → 混音 → 渲染 → 质检 → 封面 → 剪映工程，全流程 1/1 成功、QC PASS\r\n实测数据：素材 61.4 秒 / 配音 87.1 秒 → 成片 87.1 秒，41 条字幕覆盖到片尾，静态画面 0.7%\r\n修一个问题：剪映工程包以前在成片还没生成时就跑，报「成品目录不存在」；现在等成片真的出来才生成，实测已正常产出 zip",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
