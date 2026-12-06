@@ -1,8 +1,8 @@
 {
-    "version":  "24.7.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.7.6/haochen_v24.7.6.zip",
-    "sha256":  "634bdee71cc171c66ecbfdcf2f15190f9dfb2e9842c501d103092e4d5a29ec85",
-    "notes":  "剪辑前先自己判断：有没有水印、有没有烧录字幕，不用你勾也会先看一遍（抽 6 帧做像素时间梯度，静态文字区就是水印/台标）\r\n实测：带水印的片子判出「位置 1776,16 大小 110x21」；干净的素材判出「没有发现水印（字幕区域将放宽检测）」\r\n没水印 → 字幕区域检测放宽（阈值 0.72→0.62），不容易漏掉底部字幕\r\n有字幕但你没勾去水印 → 自动裁掉底部字幕区，再放大回原画幅\r\n勾了去水印 → 用检测到的框做 delogo 抹除；日志提示「去水印需要高配电脑」\r\n顺带修了引擎水印接口返回字段不一致导致去水印静默失效的问题，实测水印已被抹掉",
+    "version":  "24.7.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.7.7/haochen_v24.7.7.zip",
+    "sha256":  "6026618e418abc56acceb6ea5ac2306f8d9a0bc4f1892ae1fde222225e2c51b0",
+    "notes":  "静态画面处理按你说的改：静态镜头可以慢放到 0.5 倍，剧烈运动镜头不低于 0.7 倍；实在不够就把同一镜头倒着放一遍补上（日志写「倒放补尾」）\r\n项目制加入队列前会先算一笔账：素材多少秒、配音大概多少秒，差得多就弹窗「建议再补 X 秒素材，或缩短文案」，按钮是「仍然加入（后面用变速/倒放补齐）」和「取消」\r\n实测素材 61.4 秒 / 配音 87.1 秒：倒放补尾 2 段，成片定格只剩 1.2 秒，QC PASS、1/1 成功",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
