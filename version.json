@@ -1,8 +1,8 @@
 {
-    "version":  "24.8.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.8.8/haochen_v24.8.8.zip",
-    "sha256":  "f6ed5d5773d7eec78fe9d3bde2e0373fc0269dbd3b5436dc6c34bf96ab6864c5",
-    "notes":  "撤销上一版的「快速模式跳步骤」：无 SRT 也照常跑镜头巡检、曲线变速、原声节奏，不砍质量环节\r\n现在两种情况的区别只有一条：没 SRT 用本地三件套匹配（ASR+OCR，画面要求按默认）；有 SRT 走标准流程 + AI 语义匹配做高准度音画同步\r\n实测无 SRT：曲线变速 26 段启用、镜头文字巡检照常、QC PASS",
+    "version":  "24.8.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.8.9/haochen_v24.8.9.zip",
+    "sha256":  "a3023c01bd23acaba8e785546bc060a29f610fed8451345882187651bc6ba29f",
+    "notes":  "消重规则统一：新增「消重强度」五档（关 / 轻 / 中 / 强 / 极强），在功能模块里一处设置，全软件生效\r\n一档同时控制：镜像、不复用、相邻间隔、碎剪（长镜头前中后打乱）、变速区间、曲线变速、抽首尾、静止镜头随机倒放、轻微抖动\r\n日志会打印本次用的档位和具体参数，方便对照；另外整理了一份《消重规则总表》说明文档",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
