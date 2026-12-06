@@ -1,8 +1,8 @@
 {
-    "version":  "24.7.0",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.7.0/haochen_v24.7.0.zip",
-    "sha256":  "5c653b03c26537cb7327d577854622e175881ad59799336d24a4a05c827c3b17",
-    "notes":  "修「试听按钮看不见」：上一版按钮被拖放区盖住了（拖放区先画、按钮后被面板挡住）。现在把按钮移到不重叠的位置并置顶\r\n项目制页现在三个地方都有「试听」：② 配音、③ 视频、④ BGM；点一下播放，再点一下暂停",
+    "version":  "24.7.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.7.1/haochen_v24.7.1.zip",
+    "sha256":  "ceb43e408b41deb4c41b9f1a2bdd98ccf1126f83f986344437d344f3405b74c9",
+    "notes":  "修项目制页文字被挡：「影视解说二创模式」勾选框原来压住了「性能模式」标签和下拉框，现在整行重新排开\r\n现在这一行显示完整：融帧… | 封面设置… | ☐影视解说二创模式 | 性能模式 | 性能（推荐）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
