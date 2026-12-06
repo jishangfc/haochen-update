@@ -1,8 +1,8 @@
 {
-    "version":  "24.9.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.9.1/haochen_v24.9.1.zip",
-    "sha256":  "c9bdfe0e87599eb6430c84d8c9f5036e6d9d50799550aac0499f2383bcb6ea55",
-    "notes":  "修「整个视频只用了素材几秒、后面全是图片」：整片放慢模式以前按配音时长算倍数，算出来和计划总长对不上，片尾会把同一帧反复用；现在按计划总长精确铺满，实测 61.4 秒素材 → 87.1 秒成片，51 段全部是不同画面\r\n新增画面检查：出片前抽 12 帧看亮度与细节，若一半以上接近纯白/纯黑或几乎没有细节，直接判不通过并说明原因，不再把废片交给你",
+    "version":  "24.9.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.9.2/haochen_v24.9.2.zip",
+    "sha256":  "7265d0a535d6fe0d8554c53431c956dbe4919bf1a7294fc81ebef716434a6dfe",
+    "notes":  "修「平台转场把成片做坏」：转场产物现在会先校验（体积、时长、有没有大面积黑边），不合格自动改用本地拼接，不会再把坏片交出来\r\n失败记录归类修正：以前只因为参数里出现 REF_WAV 就判成「配音问题」，现在只看最后几十行输出，按真实原因归类",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
