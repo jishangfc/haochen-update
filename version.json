@@ -1,8 +1,8 @@
 {
-    "version":  "24.8.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.8.9/haochen_v24.8.9.zip",
-    "sha256":  "a3023c01bd23acaba8e785546bc060a29f610fed8451345882187651bc6ba29f",
-    "notes":  "消重规则统一：新增「消重强度」五档（关 / 轻 / 中 / 强 / 极强），在功能模块里一处设置，全软件生效\r\n一档同时控制：镜像、不复用、相邻间隔、碎剪（长镜头前中后打乱）、变速区间、曲线变速、抽首尾、静止镜头随机倒放、轻微抖动\r\n日志会打印本次用的档位和具体参数，方便对照；另外整理了一份《消重规则总表》说明文档",
+    "version":  "24.9.0",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.9.0/haochen_v24.9.0.zip",
+    "sha256":  "9b51b237ebdd72aec5639955f6756e4272408b0afb6ea1106a3e3f378c83dbd7",
+    "notes":  "修「渲染失败：h264_nvenc Could not open encoder / Invalid argument」：现在硬件编码失败会自动改用 CPU 编码重试，不再整条任务挂掉（实测加上这个保护后能正常出片）\r\n宽高百分比输入异常（0 或乱填）以前会让画布变成 0 导致渲染必崩，现在自动回退到默认 103/101\r\n失败记录归类修正：以前渲染失败会被误判成「克隆/配音」，现在优先识别渲染/编码类错误，建议也更对",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
