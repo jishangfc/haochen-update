@@ -1,8 +1,8 @@
 {
-    "version":  "24.4.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.4.6/haochen_v24.4.6.zip",
-    "sha256":  "782aabd4263ed8dca52d0ad79c2ffea5f98713b98c303c2f947da87802c78d29",
-    "notes":  "批量页新增「剪辑模式」：自动（推荐）/ 有字幕：语义匹配+ASR校准 / 无字幕：配音+素材匹配\r\n自动判定：素材目录里有 srt/ass/vtt 就走字幕语义匹配并用配音做 ASR 校准；没有字幕就直接用配音（或原声）与画面内容匹配，不再强依赖字幕\r\n「先生成配音再做分析剪辑」的顺序修复同样作用于批量模式（之前批量也是先按原声剪、后补配音）",
+    "version":  "24.4.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.4.7/haochen_v24.4.7.zip",
+    "sha256":  "fb2e4d9be1c6d7235ae98b2810dd99c0cbd3d383f1f4a7e922819cc8a7c8b296",
+    "notes":  "按你的要求回退：批量文件夹页不再有「剪辑模式」下拉，不加多余选项\r\n批量模式改成内部自动判断：素材目录有 SRT → 走字幕语义匹配；没有 SRT → 用 ASR + OCR 识别素材内容后匹配画面\r\n批量模式不生成配音：需要你自带的原创文案 + 原创配音（自动配音只在你把性能模式选成「一键成片（字幕驱动）」时才用）\r\n日志会写明这次走的是哪条路：批量匹配：素材带 SRT → 字幕语义匹配 / 批量匹配：素材无 SRT → 用 ASR + OCR 识别内容后匹配画面",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
