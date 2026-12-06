@@ -1,8 +1,8 @@
 {
-    "version":  "24.7.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.7.7/haochen_v24.7.7.zip",
-    "sha256":  "6026618e418abc56acceb6ea5ac2306f8d9a0bc4f1892ae1fde222225e2c51b0",
-    "notes":  "静态画面处理按你说的改：静态镜头可以慢放到 0.5 倍，剧烈运动镜头不低于 0.7 倍；实在不够就把同一镜头倒着放一遍补上（日志写「倒放补尾」）\r\n项目制加入队列前会先算一笔账：素材多少秒、配音大概多少秒，差得多就弹窗「建议再补 X 秒素材，或缩短文案」，按钮是「仍然加入（后面用变速/倒放补齐）」和「取消」\r\n实测素材 61.4 秒 / 配音 87.1 秒：倒放补尾 2 段，成片定格只剩 1.2 秒，QC PASS、1/1 成功",
+    "version":  "24.7.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.7.8/haochen_v24.7.8.zip",
+    "sha256":  "18a3d7b5800786de4a613d063c59b5c23debe095869bc47ffe960b04dcb81490",
+    "notes":  "重复任务不再入队：同一个任务（同素材/同输出目录+同输出名）再加一次，会提示「任务重复，不再加入」，队列不变\r\n项目制点「加入项目队列」遇到重复会弹窗说明；批量文件夹和一键成片会在日志里写黄色提醒\r\n判重同时看两样：任务路径相同，或输出目录+输出名相同",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
