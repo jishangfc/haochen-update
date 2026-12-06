@@ -1,8 +1,8 @@
 {
-    "version":  "24.6.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.6.8/haochen_v24.6.8.zip",
-    "sha256":  "5acdffc320ca13ed79753a8565e69316b6bc3cea47040efb8004bbba8b56ea41",
-    "notes":  "整个软件的输入框现在都会自动保存：所有可输入的文本框、数字框（项目名/标题/内容/路径/阈值/百分比/时长等），关掉软件再打开原样恢复\r\n每 30 秒自动存一次，点关闭也存一次；就算程序被强杀也不丢\r\n实测：把 AI语义阈值改为 123，重启后界面直接显示 123",
+    "version":  "24.6.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.6.9/haochen_v24.6.9.zip",
+    "sha256":  "37cfeace1d04e30a5b95831d1eb28debb2140f89e1bb2aa454aae0c541d45acc",
+    "notes":  "给所有按钮补了鼠标悬停提示：原来 191 个按钮只有 1 个有提示，现在主界面一次性覆盖 92 个，弹窗（音色库/封面设置/模板等）打开后 2 秒内自动补齐\r\n提示按按钮文字统一编写（140 条），都是说人话的：比如「清空队列」= 把队列里所有任务删掉，并立刻存盘（下次打开不会恢复）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
