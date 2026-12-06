@@ -1,8 +1,8 @@
 {
-    "version":  "24.7.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.7.5/haochen_v24.7.5.zip",
-    "sha256":  "14c177664cb09e2adced48f752d0dfe7f2c34fa25a0d375c2aca9f21335df7f1",
-    "notes":  "批量文件夹和项目制改成：只有你自己提供 SRT 字幕，才启用 AI 语义匹配；没有 SRT 就一直走本地推理（ASR + OCR）\r\n实测同一条素材：没 SRT 时日志写「分镜语义：未提供 SRT 字幕 → 走本地推理（不做 AI 语义匹配）」，11 步直接出片；补一个 SRT 后日志写「已提供 SRT 字幕 → 启用 AI 语义匹配」，40 个分镜全部跑语义（耗时 130 秒）\r\n两条路线都是 QC PASS、1/1 成功",
+    "version":  "24.7.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.7.6/haochen_v24.7.6.zip",
+    "sha256":  "634bdee71cc171c66ecbfdcf2f15190f9dfb2e9842c501d103092e4d5a29ec85",
+    "notes":  "剪辑前先自己判断：有没有水印、有没有烧录字幕，不用你勾也会先看一遍（抽 6 帧做像素时间梯度，静态文字区就是水印/台标）\r\n实测：带水印的片子判出「位置 1776,16 大小 110x21」；干净的素材判出「没有发现水印（字幕区域将放宽检测）」\r\n没水印 → 字幕区域检测放宽（阈值 0.72→0.62），不容易漏掉底部字幕\r\n有字幕但你没勾去水印 → 自动裁掉底部字幕区，再放大回原画幅\r\n勾了去水印 → 用检测到的框做 delogo 抹除；日志提示「去水印需要高配电脑」\r\n顺带修了引擎水印接口返回字段不一致导致去水印静默失效的问题，实测水印已被抹掉",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
