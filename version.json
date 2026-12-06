@@ -1,8 +1,8 @@
 {
-    "version":  "24.7.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.7.2/haochen_v24.7.2.zip",
-    "sha256":  "78a068b5c9bb6f0cccbc719c993954ad04e96a7f61309cb7a79ee914db1ad169",
-    "notes":  "修「封面预览失败：Object[] 不包含 op_Subtraction」：这是 PowerShell 逗号优先级坑——长方形参数里写了 0, $h - $band，被解析成 (0, $h) 减 $band\r\n同类问题还有一处（画笔粗细），一起修了；用独立脚本复现验证，现在画预览不再报错",
+    "version":  "24.7.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.7.3/haochen_v24.7.3.zip",
+    "sha256":  "303dbcdc95c1c19de5dab73686b46ab94b99e2130be1075ccbfdabc49f1b9650",
+    "notes":  "静态画面三重修：① 镜头超出片尾的先裁掉再重算 ② 需要定格的优先换未用素材 ③ 换不到就用慢放代替定格 ④ 还不行就从片里抽任意一段填上（一律不定格）\r\n实测同一条素材：改之前成片定格 7 段 7.5 秒，改之后 6 段 4.1 秒，比源片本身的静态内容（6.2 秒）还少\r\n日志会写「静态画面替换 / 定格改慢放 / 硬保底断定格」三项，数字可以直接对照",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
