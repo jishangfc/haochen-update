@@ -1,8 +1,8 @@
 {
-    "version":  "24.6.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.6.6/haochen_v24.6.6.zip",
-    "sha256":  "2b852539f031920594cd83cf6a810b61572be124415fe35ac5084d7a53db6c4e",
-    "notes":  "修「清空队列后重新打开还有任务」：清空、移除选中这两个操作以前不写盘，异常退出或被杀掉后旧队列又恢复回来；现在一操作就立刻落盘\r\n退出保存加强：关闭时把界面设置、队列、封面设置一起存；另外每 30 秒自动存一次队列，就算程序被强杀也不丢",
+    "version":  "24.6.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.6.7/haochen_v24.6.7.zip",
+    "sha256":  "40711821e88098b6f467c15b4687783db39745563372a69fd7a1139ae522caf9",
+    "notes":  "项目制输入框现在会自动保存：项目名、标题、内容、配音路径、视频路径、BGM 路径，关掉软件再打开直接还在（30 秒自动存一次，被强杀也不丢）\r\n项目制页 ③视频 和 ④BGM 各加了「试听」按钮：点一下试听，再点一下暂停；视频只播声音",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
