@@ -1,8 +1,8 @@
 {
-    "version":  "24.5.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.5.9/haochen_v24.5.9.zip",
-    "sha256":  "7dd0c0def790f5fcbba3549cd1f95f96c6895f41ce2a053c050b526ab290c2e9",
-    "notes":  "剪映工程现在会额外留一份在「素材根目录\\剪映工程\\\u003c工程名\u003e」（如果文案/配音在单独目录，就放在那个目录下），打开就能拿到完整工程文件\r\n无 SRT、画面无文字、ASR 也没结果时，自动跳过语义匹配，改用未剪素材随机填充（仍遵守不重复规则）\r\n实测纯画面素材：日志写「无字幕/画面无文字/ASR 无结果：跳过语义匹配，改用未剪素材随机填充（含消重）」，QC PASS、1/1 成功",
+    "version":  "24.6.0",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.6.0/haochen_v24.6.0.zip",
+    "sha256":  "0c76edc7a4ef0e26d98b68f35727b705b82db399ba2856edb9a464be4c071428",
+    "notes":  "批量页和项目制页各加了「封面设置…」按钮：24 款预设样式（6 配色 × 4 版式）、实时预览、横版竖版切换、每行字数与行数可调\r\n封面标题默认取原创文案名（与导出同名），自动去掉 #话题 标签；标题按标点换行，不会把词拦腿断\r\n可「保存为预设」（下次自动带上）或「应用（本次队列生效）」",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
