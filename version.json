@@ -1,8 +1,8 @@
 {
-    "version":  "24.7.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.7.9/haochen_v24.7.9.zip",
-    "sha256":  "399be199bd1c714b1dd02d8b3ef9e6a0fc0d1a6c05ad113f0448f45fdf431276",
-    "notes":  "批量模式点「开始队列」时，先把队列里所有「素材比配音短」的任务汇总弹一次表格（任务/素材秒数/配音秒数/建议补多少），按钮「仍然开始」和「取消」\r\n重复任务弹窗加了「仍然加入一份」：想用不同参数再跑一版可以直接加；不想加就点取消\r\n一键成片和批量批次里遇到重复，仍然只在日志里写黄字提醒（避免一次加几十条时弹一堆窗）",
+    "version":  "24.8.0",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.8.0/haochen_v24.8.0.zip",
+    "sha256":  "9e098566e027aabedef1d9b87647fd7db7a6c2f979d4ea4baa9fd9d51691a597",
+    "notes":  "任务列表加了右键菜单：开始选中（单独跑）/ 停止选中 / 重新排队 / 查看这条状态详情 / 打开输出目录 / 打开日志目录 / 移除选中\r\n静态镜头变速下限从 0.5 降到 0.3（你要求的），剧烈运动仍不低于 0.7\r\n质检新增静态画面统计：日志写「静态画面：N 段 / X 秒（占比 Y%）」，并在成品目录写一份「\u003c成片名\u003e_静态画面报告.txt」列出每一段的起止时间；占比超 12% 会提醒你补素材",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
