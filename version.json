@@ -1,8 +1,8 @@
 {
-    "version":  "24.6.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.6.5/haochen_v24.6.5.zip",
-    "sha256":  "2a36b1b43d475bdeb348647da39b3bcb373cf49ff7bb10ada9df79ccf2e83d15",
-    "notes":  "封面设置里删掉没用的「每行字数」输入框：现在标题按可用宽度自动换行，不再需要手填；行数（最多 3）、字号、左右边距保留\r\n界面重新排了一下，控件不再挤在一起",
+    "version":  "24.6.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.6.6/haochen_v24.6.6.zip",
+    "sha256":  "2b852539f031920594cd83cf6a810b61572be124415fe35ac5084d7a53db6c4e",
+    "notes":  "修「清空队列后重新打开还有任务」：清空、移除选中这两个操作以前不写盘，异常退出或被杀掉后旧队列又恢复回来；现在一操作就立刻落盘\r\n退出保存加强：关闭时把界面设置、队列、封面设置一起存；另外每 30 秒自动存一次队列，就算程序被强杀也不丢",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
