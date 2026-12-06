@@ -1,8 +1,8 @@
 {
-    "version":  "24.5.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.5.7/haochen_v24.5.7.zip",
-    "sha256":  "3f7e877175dfbac29e43a4b0c43c5a5ad3fdf1ca96f27ea2810cc2b33a4c485a",
-    "notes":  "新增独立开关「动作节奏匹配」：打开后会先检测每个动作镜头的画面运动峰值（场景变化），只在这几处塞一小段原声（默认 0.35 秒、-3dB），其余时间用低底噪，出拳/爆炸的声音能对上画面\r\n开关独立，不勾选就沿用原来的「整段铺」方式，不影响其他功能\r\n实测：8 个动作镜头 → 峰值爆点 7 处，垫音轨 125.4 秒，混音后 QC PASS、1/1 成功",
+    "version":  "24.5.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.5.8/haochen_v24.5.8.zip",
+    "sha256":  "0aba4051fdd2499d4b37465d12b7ac55f326a01240328ca6103f92cf91c9371d",
+    "notes":  "修「后面全是静态画面」：源镜头太短会触发末帧定格补足，连续多段就变成一整片静图。现在凡是需要定格补帧的片段，会先从还没用过的镜头里找一段够长的替换（仍受消重约束：不重复、不用已用过的），替换后重算变速\r\n实测：32 段原本要定格，替换后只剩 2 段定格（素材确实不够时无法避免）\r\n修「保存原创文案失败：No such file or directory」：写文案前先确保目录存在，目录不可用就退回工作目录；改写、配音、字幕改写三处都修了",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
