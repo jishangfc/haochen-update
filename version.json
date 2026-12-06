@@ -1,8 +1,8 @@
 {
-    "version":  "24.6.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.6.7/haochen_v24.6.7.zip",
-    "sha256":  "40711821e88098b6f467c15b4687783db39745563372a69fd7a1139ae522caf9",
-    "notes":  "项目制输入框现在会自动保存：项目名、标题、内容、配音路径、视频路径、BGM 路径，关掉软件再打开直接还在（30 秒自动存一次，被强杀也不丢）\r\n项目制页 ③视频 和 ④BGM 各加了「试听」按钮：点一下试听，再点一下暂停；视频只播声音",
+    "version":  "24.6.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.6.8/haochen_v24.6.8.zip",
+    "sha256":  "5acdffc320ca13ed79753a8565e69316b6bc3cea47040efb8004bbba8b56ea41",
+    "notes":  "整个软件的输入框现在都会自动保存：所有可输入的文本框、数字框（项目名/标题/内容/路径/阈值/百分比/时长等），关掉软件再打开原样恢复\r\n每 30 秒自动存一次，点关闭也存一次；就算程序被强杀也不丢\r\n实测：把 AI语义阈值改为 123，重启后界面直接显示 123",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
