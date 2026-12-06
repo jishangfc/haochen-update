@@ -1,8 +1,8 @@
 {
-    "version":  "24.5.0",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.5.0/haochen_v24.5.0.zip",
-    "sha256":  "e73a5c4b5e1e0c0f60221067170897c90e60f2aaa70fa0584899645db78885ba",
-    "notes":  "提高批量/项目制的画面匹配率：素材半数以上镜头带文字（SRT / ASR / OCR）时，改成全片检索——不再把候选限制在「按时间比例开的小窗」里，而是所有镜头一起按文本重合打分排序，时间邻近只作小幅加权\r\n这条对长电影尤其重要：原来第 30 句只允许在片子 1/3 位置附近找画面，现在可以全片找\r\n实测：40/40 镜头带文字 → 启用全片检索，45 句全部有画面覆盖，QC PASS、1/1 成功",
+    "version":  "24.5.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.5.1/haochen_v24.5.1.zip",
+    "sha256":  "b1041041d8ce71035ff947c709303e6eada3113330496a8d4d0915745dacf66b",
+    "notes":  "批量页新增「AI语义阈值」输入框：默认 80，可改 0~2000；填 0 表示不限（长片会很慢），长片想更准可调到 200~300；鼠标悬停有完整说明\r\n开始队列时同时检查「API Key」和「联网」两件事：缺任何一样都会弹窗说明，并给「离线模式跑」选项\r\n弹窗里写清哪些能离线跑（分镜/ASR/OCR/剪辑/字幕/混音/质检），哪些必须联网+Key（AI 改写、AI 语义匹配画面）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
