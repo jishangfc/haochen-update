@@ -1,8 +1,8 @@
 {
-    "version":  "24.8.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.8.1/haochen_v24.8.1.zip",
-    "sha256":  "34c5857ecdb84d6add869bb0d6f3969ed3ec6524025fcca6ab8364759e92832f",
-    "notes":  "强制加入时改成「整条视频按顺序放慢」：不再重复用镜头、不再定格，直接把素材从头到尾拉长到和配音一样长\r\n实测 61.4 秒素材 / 87.1 秒配音：全片放慢 0.705 倍 → 成片 88.4 秒，53 段按顺序拉长，静态画面只剩 2.7%\r\n批量模式点「仍然开始」时，那些素材偏短的任务会自动带上这个模式；项目制点「仍然加入」同理",
+    "version":  "24.8.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.8.2/haochen_v24.8.2.zip",
+    "sha256":  "3bb3948f07c4a9200bab6f461d5bd30579111aa61bc72467da35e085dac87826",
+    "notes":  "新增「静帧推近」（Ken Burns）：静止的镜头会缓慢放大 6%，看起来一直在动，专门治「素材本身不动」的情况\r\n功能模块里加了开关（默认勾选），不喜欢推近效果的可以取消勾选\r\n实测同一条素材：开推近前静态画面 2.4 秒（2.7%），开推近后降到 0.5 秒（0.6%）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
