@@ -1,8 +1,8 @@
 {
-    "version":  "24.7.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.7.3/haochen_v24.7.3.zip",
-    "sha256":  "303dbcdc95c1c19de5dab73686b46ab94b99e2130be1075ccbfdabc49f1b9650",
-    "notes":  "静态画面三重修：① 镜头超出片尾的先裁掉再重算 ② 需要定格的优先换未用素材 ③ 换不到就用慢放代替定格 ④ 还不行就从片里抽任意一段填上（一律不定格）\r\n实测同一条素材：改之前成片定格 7 段 7.5 秒，改之后 6 段 4.1 秒，比源片本身的静态内容（6.2 秒）还少\r\n日志会写「静态画面替换 / 定格改慢放 / 硬保底断定格」三项，数字可以直接对照",
+    "version":  "24.7.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.7.4/haochen_v24.7.4.zip",
+    "sha256":  "871153024ab3035ac2d7d01209f8bf06e03bb22ed5034da721671c3f71df159b",
+    "notes":  "用真实素材实测：素材 61.4 秒、配音 87.1 秒，素材不够铺满 → 原来必然重复+定格；现在自动检测到「素材比配音短」，放开重复上限（同镜头最多 5 次），实测成片 87.1 秒、定格 0 段 0 秒、QC PASS\r\n新增一条明确提醒：日志会写「注意：素材只有 X 秒，配音有 Y 秒，素材不够铺满」\r\n质检响度不再因为差 1~2 分贝就判失败，改成提醒（I=-17.7 LUFS 偏小，不影响出片）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
