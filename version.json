@@ -1,8 +1,8 @@
 {
-    "version":  "25.0.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.2/haochen_v25.0.2.zip",
-    "sha256":  "6db1038bcebaa904882bb798806431679ccbfa04838841fc4fd8f80f6dc7e2b2",
-    "notes":  "项目制新增「拖文件夹」：把整个素材文件夹拖到项目制页面上，自动填好项目名、视频（可多个）、文案、配音；BGM 不自动填，留给你自己选\r\n自动识别规则：视频取文件夹里的 mp4/mov/mkv；文案取那一个 txt（排除任务记录类）；配音优先同名 wav，其次名字带「配音」的，只有一个就直接用\r\n任务状态栏新增「重试」按钮（在「开始队列」右边）：一键把失败/已停止的任务重新排队，已完成的不会重跑，点完再点开始队列即可",
+    "version":  "25.0.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.3/haochen_v25.0.3.zip",
+    "sha256":  "a951b781eb6c3220c964d984455ad73fc8e8d548c16beba6a55b737f61d205d8",
+    "notes":  "「用途一键设置」改成「弹窗设置」：里面两个开关——开机提示「继续上次的任务？」、开机自动检查更新，默认都开启，可以关掉；关掉后队列照样恢复、更新照样能手动查，只是不弹窗\r\n「发布提示」改成「更新提示」：功能和软件更新弹窗完全一致，内容由后台打包写入，有新版本时按钮会变成橙色「有新版」\r\n两个开机弹窗现在都受开关控制，不再每次蹦出来打断操作",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
