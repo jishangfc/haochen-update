@@ -1,8 +1,8 @@
 {
-    "version":  "25.1.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.8/haochen_v25.1.8.zip",
-    "sha256":  "7e937d58de8de538d5d0b3c0cc6bc80680255f1da28eb304a677fccf01c66d58",
-    "notes":  "一键成片页再收拾一轮：三个分区里不再挤五行字，「解说节奏」挪到下方；分区高度定死 124，文字不再被下边框切\r\n底部「性能模式」「投稿包」和一排零散按钮（卡点/剪映包/调色/色彩统一等）统一下移到分区下面，需要时向下滚动\r\n表格上方那三个旧下拉已彻底隐藏",
+    "version":  "25.1.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.9/haochen_v25.1.9.zip",
+    "sha256":  "601276f21994fa057269bc88695f041e8dc3d2ea25eb267fa8833412bfcd2276",
+    "notes":  "切到「一键成片」页时，下面的「功能模块与参数」自动收起，把高度让给这一页——表格、按钮、三个分区、性能模式/投稿包、卡点/剪映包/调色等选项都能一屏看到，不用再向下滚动\r\n切回其它页（批量文件夹/项目制/带货混剪）时，「功能模块」自动恢复显示",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
