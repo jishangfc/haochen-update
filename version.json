@@ -1,8 +1,8 @@
 {
-    "version":  "24.9.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.9.8/haochen_v24.9.8.zip",
-    "sha256":  "ac6584f908b9c5e9c0d84fad3e27ae7fcd981056243b8f78bf916aea3e78cddc",
-    "notes":  "系统音色（微软朗读）功能整体下线：带货页、一键成片、项目制的「系统音色 / 平台配音」入口都去掉了，配音方式只剩「你自己的配音文件」和「克隆音色」两种\r\n配音生成弹窗里也只剩克隆音色，不再有系统音色选项\r\n克隆失败时的兜底改了：不再用系统音色，改成用原片音轨顶上；如果原片也没声音，会明确提示「请准备配音文件后重跑」，不会偷偷出个难听的声音\r\n实测：克隆配音 + 素材适配 + 原声原速 + 质检全部通过（1/1 成功）",
+    "version":  "24.9.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.9.9/haochen_v24.9.9.zip",
+    "sha256":  "a2dc577af4d5b22ab8e17d866243bced383ce18a8b26cb7cfa4291db7ef0fff1",
+    "notes":  "清理系统音色下线后留下的空位：带货页那一行按钮整体左移填满，一键成片页的 BGM 按钮和片头片尾按钮也挪过来，不再有空档\r\n界面按钮不再重叠、也不留大缝（按坐标逐一核算过）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
