@@ -1,8 +1,8 @@
 {
-    "version":  "25.1.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.9/haochen_v25.1.9.zip",
-    "sha256":  "601276f21994fa057269bc88695f041e8dc3d2ea25eb267fa8833412bfcd2276",
-    "notes":  "切到「一键成片」页时，下面的「功能模块与参数」自动收起，把高度让给这一页——表格、按钮、三个分区、性能模式/投稿包、卡点/剪映包/调色等选项都能一屏看到，不用再向下滚动\r\n切回其它页（批量文件夹/项目制/带货混剪）时，「功能模块」自动恢复显示",
+    "version":  "25.2.0",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.0/haochen_v25.2.0.zip",
+    "sha256":  "c6a85c6dd127a2f240825376579e094c470c1379c01801748822ce55b0e7c750",
+    "notes":  "减少任务栏/托盘里冒出来的一堆图标：给 28 个后台脚本统一加上「隐藏控制台窗口」，配音生成那个子进程也改成后台运行，不再往任务栏弹窗口\r\n这些脚本包括素材适配、原声剪辑、打包、剪映工程、语义匹配、字幕修正、归档、技能链等，之前它们被调用时可能闪出黑窗口",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
