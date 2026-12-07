@@ -1,8 +1,8 @@
 {
-    "version":  "25.2.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.1/haochen_v25.2.1.zip",
-    "sha256":  "ae0941ede5cf6cc5638dcf2d8f88f854dec70b15d09593cea066d86876c75689",
-    "notes":  "文案改写加了「写作前置铁律」：把《去AI规则》那套约 1 万字的写作规范放在每次改写的最前面、优先级最高，再叠加原来的字数与风格要求\r\n这套规范是打包进软件、经过处理存放的，用户看不到原文、改不动；万一文件异常，会自动退回内置的精简铁律（去套路句、去官腔、去三段式、长短句交替），不会写成 AI 味很重的次品\r\n提示词管理修好了：原来发布的目录写错（指向一个不存在的文件夹）、docx 转文本工具也不见了，现在会自动找软件目录、用内置转换，点「发布到软件」就能直接把新规范推给客户端\r\n三个槽位已发布：①写作前置（约 1 万字）②爆款写作模板（7873 字）③原创度不够（222 字）",
+    "version":  "25.2.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.2/haochen_v25.2.2.zip",
+    "sha256":  "dcadef9e494aa3f3d6f41803278cd140d6ac621a55b12be2b18d59300aaa7dba",
+    "notes":  "写作 SKILL 上限提到 2 万字：1 万字的规范全文都会发给 AI，不再截断\r\n改成当天连续对话：第一次调用发送完整写作铁律，之后同一天内的改写接着同一段对话走（历史存到 ai_session.json），不再每次重置\r\n历史只保留最近 8 轮，避免上下文越来越长导致变慢变贵；每天第一次调用自动重置一次\r\n日志会写「今日首次调用：已发送写作铁律（XXXXX 字）」和「连续对话：今日第 N 轮」，方便你对照",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
