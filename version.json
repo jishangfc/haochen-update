@@ -1,9 +1,9 @@
 {
-    "version":  "25.2.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.7/haochen_v25.2.7.zip",
-    "sha256":  "332e61d052441ac23b211ad5c958d8460d2c0443986f2b255de91c0f9d9449b8",
-    "notes":  "修「视频与配音拖反了」：开跑前会检查两个框的类型，视频框里是音频、配音框里是视频，会自动换回来再剪，不再把一整条音频当视频去做素材适配\r\n如果视频框里确实是音频、同目录又找不到视频，会给明确提示，而不是崩在分析步骤\r\n素材里没有画面流（纯音频）时，分析步骤会提示「请把视频拖到 ③ 视频框、配音拖到 ② 配音框」，不再报看不懂的错误\r\n实测：故意把 wav 填进视频、mp4 填进配音 → 自动换回 → 正常出片，质检通过",
-    "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
+    "version":  "25.2.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.8/haochen_v25.2.8.zip",
+    "sha256":  "820fc95fcd468da6b938976ec46f4282e43d9e292743daa6998421dd46e75e10",
+    "notes":  "修「拖整个文件夹导入后视频/配音搞反、标题取错」：\r\n· 视频框只收视频扩展名（mp4/mov/mkv/avi/ts/flv/wmv/m4v/webm），并排除自动生成的 素材_适配.mp4\r\n· 配音框只收音频扩展名（wav/mp3/flac/m4a/aac/ogg/wma/ape），不会再和视频混在一起\r\n· 标题规则改成：TXT 文件名优先，没有 TXT 就用原创配音文件名，都没有才用文件夹名；同时自动去掉 #标签\r\n· 文案正文、项目名、标题框三处保持一致，日志会打印「标题、视频数、文案名、配音名、BGM 留空」",
+    "pan":  "https://pan.baidu.com/s/11NdLH24RWLV43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
 }
