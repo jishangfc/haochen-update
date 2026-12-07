@@ -1,8 +1,8 @@
 {
-    "version":  "25.0.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.8/haochen_v25.0.8.zip",
-    "sha256":  "12432873a58558ed9d9a98026bca813fbe255aec44daa2b7a1240dd18b357d29",
-    "notes":  "把「重试」按钮放回「开始队列」和「暂停」之间的空位：之前不显示，是因为有一段固定坐标的布局把这一行重排了、没给重试留位置；现在那段删掉，按钮正常显示\r\n点「重试」＝把失败/已停止的任务全部改回「待处理」（已完成的不动），再点「开始队列」就重跑；F9 和右键菜单也同样可用",
+    "version":  "25.0.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.9/haochen_v25.0.9.zip",
+    "sha256":  "efc843a22d5e2230dcd703010f819bdefbd6b27343468384bd04e306fc2adaca",
+    "notes":  "界面遮挡一次清理：用坐标扫描把全套 402 个控件的重叠全部检查了一遍，修掉这些\r\n· 批量页：「封面设置…」和「窗口置顶」原来叠在一起，置顶挪到左边\r\n· 带货页：空提示标签盖住「性能模式」，已缩短\r\n· 一键成片：音色库、选BGM、不用BGM、片头片尾、加入并开始、原片分声、保留原片原声、多音色分段、投稿包 整排重排；三个跑到屏幕外的旧标签（运镜转场/文案风格/画幅比例）彻底隐藏\r\n· 功能模块：运镜下框和声音输入框（音量/BGM/限幅）不再互相压住，曲线变速和字幕样式跟着右移\r\n· 状态栏「重试」按钮回到「开始队列」右边空位\r\n弹窗：弹窗与提示设置这个窗口已逐个看过，两个开关和保存/取消排布正常",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
