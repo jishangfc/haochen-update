@@ -1,9 +1,9 @@
 {
-    "version":  "25.2.8",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.8/haochen_v25.2.8.zip",
-    "sha256":  "820fc95fcd468da6b938976ec46f4282e43d9e292743daa6998421dd46e75e10",
-    "notes":  "修「拖整个文件夹导入后视频/配音搞反、标题取错」：\r\n· 视频框只收视频扩展名（mp4/mov/mkv/avi/ts/flv/wmv/m4v/webm），并排除自动生成的 素材_适配.mp4\r\n· 配音框只收音频扩展名（wav/mp3/flac/m4a/aac/ogg/wma/ape），不会再和视频混在一起\r\n· 标题规则改成：TXT 文件名优先，没有 TXT 就用原创配音文件名，都没有才用文件夹名；同时自动去掉 #标签\r\n· 文案正文、项目名、标题框三处保持一致，日志会打印「标题、视频数、文案名、配音名、BGM 留空」",
-    "pan":  "https://pan.baidu.com/s/11NdLH24RWLV43BkhMMEFew?pwd=tfv3",
+    "version":  "25.2.9",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.9/haochen_v25.2.9.zip",
+    "sha256":  "66bf8c3becb0a04d7ada3fed160950ae09d31bc6354374071b96de0bc89e2111",
+    "notes":  "封面不再带字幕：封面帧改成从原始素材取（成片里已经烧了字幕，取出来会带字），取不到才退回成片\r\n封面设置里新增「导出封面」开关：不勾就不生成封面，省时间也不占地方\r\n字幕样式升级：新增底条（半透明背景块）、底条颜色与浓度、阴影、加粗、字间距五项，可以做电影感、综艺黄、赛博青、小红书、极简这类效果\r\n字幕样式里新加一排一键预设：电影感 / 综艺黄 / 赛博青 / 小红书 / 极简（配合原来的竖屏、横屏、要醒目、要干净）",
+    "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
 }
