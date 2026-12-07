@@ -1,8 +1,8 @@
 {
-    "version":  "24.9.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.9.7/haochen_v24.9.7.zip",
-    "sha256":  "910fbd413dcca3b592b04085f7805527ae91343d9e60c12967de50a933ce4c80",
-    "notes":  "通用模块新增「分镜来源」：自动（先用引擎，不行再用本地，默认）/ 强制引擎 / 只用本地。强制引擎时如果引擎没返回，任务直接停下并提示，不再偷偷用本地糊过去\r\n素材适配（抽帧+统一变速）改成只有你在弹窗里点「仍然加入 / 仍然开始」才执行；不点就按正常流程剪，不会自动把素材做慢\r\n实测强制引擎：引擎没返回时会明确写「强制引擎分镜失败」并停止；自动模式正常出片（QC PASS）",
+    "version":  "24.9.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.9.8/haochen_v24.9.8.zip",
+    "sha256":  "ac6584f908b9c5e9c0d84fad3e27ae7fcd981056243b8f78bf916aea3e78cddc",
+    "notes":  "系统音色（微软朗读）功能整体下线：带货页、一键成片、项目制的「系统音色 / 平台配音」入口都去掉了，配音方式只剩「你自己的配音文件」和「克隆音色」两种\r\n配音生成弹窗里也只剩克隆音色，不再有系统音色选项\r\n克隆失败时的兜底改了：不再用系统音色，改成用原片音轨顶上；如果原片也没声音，会明确提示「请准备配音文件后重跑」，不会偷偷出个难听的声音\r\n实测：克隆配音 + 素材适配 + 原声原速 + 质检全部通过（1/1 成功）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
