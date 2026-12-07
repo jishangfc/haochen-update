@@ -1,8 +1,8 @@
 {
-    "version":  "25.0.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.6/haochen_v25.0.6.zip",
-    "sha256":  "2767e3edee6dc59f1d6387d707ca24606c9b129e0b4ed82152f01d8c7bd853af",
-    "notes":  "项目制的两个拖拽区（文案框、配音框）现在也支持拖整个文件夹：拖进去自动读取里面的视频、文案、配音，BGM 保持空着让你自己选\r\n一键重试：按 F9 或在任务列表右键「重试所有失败/已停止的任务」，把失败/已停止的全部改回待处理，再点开始队列即可重跑\r\n说明：状态栏那行按钮太挤，重试按钮放进去会和暂停重叠，所以改成快捷键 + 右键菜单两种方式",
+    "version":  "25.0.7",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.7/haochen_v25.0.7.zip",
+    "sha256":  "0bbcd0ae6c9b26a6f7697e0ef21b5a03b091775d1e6c06600609bb4fb5df3123",
+    "notes":  "任务状态列表新增「序号」列（最前面）：1、2、3… 一眼能看出队列里有多少条\r\n列宽重新分配，「名称」和「输出目录」自动压缩，整行不用左右拖也能看全",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
