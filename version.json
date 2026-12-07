@@ -1,8 +1,8 @@
 {
-    "version":  "25.1.0",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.0/haochen_v25.1.0.zip",
-    "sha256":  "b241eedbbcd45e3f17d6cf0f05745777033442c5b4bb7bf39d6a4c2e58434847",
-    "notes":  "一键成片页重排：原来按钮挤成一堆、字被切掉；现在六个分区放大，每个分区里的控件自动换行排列，不再互相压住\r\n分区尺寸：文案区/配音区/BGM区 加高到 172，视频分析区/封面与输出区/批量与效率区 下移并加高，页面可上下滚动\r\n批量页、带货页也逐项核过坐标：封面设置/窗口置顶不再叠、性能模式不再被提示标签盖住\r\n界面里新增一个隐藏的启动参数（HC_START_TAB），只用于内部逐个标签页检查，不影响正常使用",
+    "version":  "25.1.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.1/haochen_v25.1.1.zip",
+    "sha256":  "b2cdb03cbc2ef07b4fe4df7d488565bd734256802930a96eb902641483281931",
+    "notes":  "一键成片页改成两列宽版式：原来三个分区并排太窄，「默认克隆音色」「默认配音方式」这些长下拉被右边框切掉；现在每行两个分区、宽度翻倍，下拉和按钮都能完整显示\r\n分区高度也调高了，文案区里的「解说节奏」那一行不再被下边框切掉\r\n其他分区（BGM / 视频分析 / 封面与输出 / 批量与效率）依次往下排，页面可上下滚动",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
