@@ -1,8 +1,8 @@
 {
-    "version":  "25.1.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.4/haochen_v25.1.4.zip",
-    "sha256":  "5f7df51a13224591827bd8cb132b3a29636a056c842c35a611b4d1b5eb3c722a",
-    "notes":  "一键成片页：「性能模式」和「投稿包」从顶部按钮行移到页面最下面一行，顶部按钮行不再拥挤\r\n顶部那行现在剩：新建行 / 删除选中 / 清空 / 全部加入队列 / 加入选中队列 / 剪辑模式 / 烧录字幕 / 加入BGM / 分镜去首尾\r\n说明：投稿包的位置我调了几次，如果更新后还是看不到它，告我一声，我再单独处理",
+    "version":  "25.1.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.5/haochen_v25.1.5.zip",
+    "sha256":  "cc86bea91de054712ca895c0501d2f6b0245f4f079d927f61589cca5b750f74a",
+    "notes":  "修「一键成片页表格上面悬着一排下拉框」：原因是表格高度被压到 86，表头和第一行错位，行里的下拉/按钮浮到表格外面；现在表格恢复 132 高，行内容正常显示在表格里\r\n按钮行和三块分区跟着往下挪，页面仍然一屏能看全",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
