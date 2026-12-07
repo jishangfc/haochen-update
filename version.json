@@ -1,8 +1,8 @@
 {
-    "version":  "25.0.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.3/haochen_v25.0.3.zip",
-    "sha256":  "a951b781eb6c3220c964d984455ad73fc8e8d548c16beba6a55b737f61d205d8",
-    "notes":  "「用途一键设置」改成「弹窗设置」：里面两个开关——开机提示「继续上次的任务？」、开机自动检查更新，默认都开启，可以关掉；关掉后队列照样恢复、更新照样能手动查，只是不弹窗\r\n「发布提示」改成「更新提示」：功能和软件更新弹窗完全一致，内容由后台打包写入，有新版本时按钮会变成橙色「有新版」\r\n两个开机弹窗现在都受开关控制，不再每次蹦出来打断操作",
+    "version":  "25.0.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.4/haochen_v25.0.4.zip",
+    "sha256":  "b6715d04cb6c19c7830fe68c2a1d0addfb9355d8faa0f7b89f330cfeca0905c1",
+    "notes":  "修「重试」按钮和「暂停」重叠：这个按钮从状态栏里撤掉，改成任务列表右键菜单里的「重试所有失败/已停止的任务」，点了同样一键把失败任务重新排队（已完成的不动）\r\n状态栏恢复成干净一行：开始队列 · 暂停 · 停止 · 移除 · 清空队列 · 打开输出 · 字幕开关 · BGM开关 · 克隆开关 · 清显存 · 清除已完成",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
