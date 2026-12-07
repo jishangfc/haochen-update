@@ -1,8 +1,8 @@
 {
-    "version":  "25.1.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.5/haochen_v25.1.5.zip",
-    "sha256":  "cc86bea91de054712ca895c0501d2f6b0245f4f079d927f61589cca5b750f74a",
-    "notes":  "修「一键成片页表格上面悬着一排下拉框」：原因是表格高度被压到 86，表头和第一行错位，行里的下拉/按钮浮到表格外面；现在表格恢复 132 高，行内容正常显示在表格里\r\n按钮行和三块分区跟着往下挪，页面仍然一屏能看全",
+    "version":  "25.1.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.6/haochen_v25.1.6.zip",
+    "sha256":  "5e1087ef41f457e8693fc6155cf290a4285a09fd0ba3183cb4948d83f68ba809",
+    "notes":  "一键成片页彻底整理：贴在表格上的三个旧下拉（自动/默认/原比例）已隐藏，表格上方干净了\r\n页面里原来散落各处的 42 个控件（卡点/智能断句/剪映包/色彩统一/调色/人声降噪/BGM避让/胶片颗粒/技能链/模板/整季导入/归档设置/片头片尾/双版对比等）统一排到三个分区下方，按行排列，不再压住分区文字\r\n页面支持上下滚动：需要这些选项时向下滚动即可",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
