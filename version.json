@@ -1,8 +1,8 @@
 {
-    "version":  "24.9.9",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.9.9/haochen_v24.9.9.zip",
-    "sha256":  "a2dc577af4d5b22ab8e17d866243bced383ce18a8b26cb7cfa4291db7ef0fff1",
-    "notes":  "清理系统音色下线后留下的空位：带货页那一行按钮整体左移填满，一键成片页的 BGM 按钮和片头片尾按钮也挪过来，不再有空档\r\n界面按钮不再重叠、也不留大缝（按坐标逐一核算过）",
+    "version":  "25.0.0",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.0/haochen_v25.0.0.zip",
+    "sha256":  "cf8df2f7e7c01066f1743f39eb26448e165f05c1c7175521603ff483882445dd",
+    "notes":  "修「素材适配导出失败：No such file or directory」：批量模式下任务路径是一个 txt 文件，程序把它当文件夹用了，导致新素材写不进去；现在改成写到素材所在文件夹（写不了就退到成品目录）\r\n新素材「素材_适配.mp4」固定生成在素材同目录，日志会先打印保存位置\r\n实测：同样的批量场景（任务路径是 txt）跑通，素材 53.4 秒 → 放慢 0.613 倍 → 87.2 秒新素材，质检通过",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
