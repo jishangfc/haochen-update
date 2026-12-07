@@ -1,8 +1,8 @@
 {
-    "version":  "25.2.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.5/haochen_v25.2.5.zip",
-    "sha256":  "c05c1700cc7bf19bca2a32ece530bf0cc7a15057c9d35162d29c1c97ae7eb6cc",
-    "notes":  "拖拽加类型校验，拖错会当场提示，不会再塞进不该放的框：\r\n· 文案框只收 txt / md\r\n· 配音框、BGM 框只收音频（wav/mp3/flac/m4a/aac/ogg/wma/ape）\r\n· 视频框只收视频（mp4/mov/mkv/avi/ts/flv/wmv/m4v/webm）\r\n· 拖错时弹窗写明「这是什么框、该拖什么、你拖的是什么格式」，日志也留一条记录\r\n整个文件夹还是拖到页面空白处即可（会自动识别里面的视频/文案/配音）",
+    "version":  "25.2.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.6/haochen_v25.2.6.zip",
+    "sha256":  "38409b2469b515a0dc757ed58316c995d48783cfe02901ea149769e1566fd7a5",
+    "notes":  "修「缺少配音文件」导致任务失败：配音文件名和软件记录的对不上（名字里带 #标签 被截断）时，程序现在会自己在成品目录/素材目录里找最接近的配音文件，找到就继续；实在找不到就自动改用原片音轨兜底，不再直接判失败\r\n失败归类修正：这种「配音文件没找到」以前会被误判成渲染/编码问题，现在单独归到「配音/素材文件缺失」，建议也更准\r\n实测：配音名对不上 → 自动匹配到目录里那个 _配音.wav → 正常出片，质检通过",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
