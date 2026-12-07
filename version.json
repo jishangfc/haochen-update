@@ -1,8 +1,8 @@
 {
-    "version":  "25.0.0",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.0/haochen_v25.0.0.zip",
-    "sha256":  "cf8df2f7e7c01066f1743f39eb26448e165f05c1c7175521603ff483882445dd",
-    "notes":  "修「素材适配导出失败：No such file or directory」：批量模式下任务路径是一个 txt 文件，程序把它当文件夹用了，导致新素材写不进去；现在改成写到素材所在文件夹（写不了就退到成品目录）\r\n新素材「素材_适配.mp4」固定生成在素材同目录，日志会先打印保存位置\r\n实测：同样的批量场景（任务路径是 txt）跑通，素材 53.4 秒 → 放慢 0.613 倍 → 87.2 秒新素材，质检通过",
+    "version":  "25.0.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.1/haochen_v25.0.1.zip",
+    "sha256":  "2f1b6ea1c6210788f133a953d0659c36f32ecee7dd55864aa2ae587b901f5968",
+    "notes":  "修「平台转场又把成片做坏」：这次校验加严——体积要够（63 秒的片子至少 9MB）、抽 5 个时间点查黑边，任一处有大黑边或体积不对，立刻改用本地拼接\r\n实测：平台转场产出 2.65MB 的坏片，被自动拦下并改用本地拼接，质检通过、正常出片\r\n失败归类也补上了：黑边/平台转场/素材适配 都归到「渲染/编码」，不再误报成字幕问题",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
