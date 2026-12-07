@@ -1,8 +1,8 @@
 {
-    "version":  "25.1.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.1/haochen_v25.1.1.zip",
-    "sha256":  "b2cdb03cbc2ef07b4fe4df7d488565bd734256802930a96eb902641483281931",
-    "notes":  "一键成片页改成两列宽版式：原来三个分区并排太窄，「默认克隆音色」「默认配音方式」这些长下拉被右边框切掉；现在每行两个分区、宽度翻倍，下拉和按钮都能完整显示\r\n分区高度也调高了，文案区里的「解说节奏」那一行不再被下边框切掉\r\n其他分区（BGM / 视频分析 / 封面与输出 / 批量与效率）依次往下排，页面可上下滚动",
+    "version":  "25.1.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.2/haochen_v25.1.2.zip",
+    "sha256":  "c3532d3617b9e76c5226b5044d54d9c836ada55b5562455acd282249d04096fa",
+    "notes":  "一键成片页顶栏：「添加视频…」「添加文件夹…」换成「烧录字幕」「加入BGM」「分镜去首尾」三个选项（与批量/带货页同一套设置，改了会同步）\r\n「烧录字幕」「加入BGM」默认勾选，和下面那一行联动；「分镜去首尾」默认标准 0.20 秒，改了也会同步到全局\r\n视频还能从表格右键/拖拽/粘贴添加，功能和之前一样",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
