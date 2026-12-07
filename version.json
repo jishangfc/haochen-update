@@ -1,8 +1,8 @@
 {
-    "version":  "25.2.0",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.0/haochen_v25.2.0.zip",
-    "sha256":  "c6a85c6dd127a2f240825376579e094c470c1379c01801748822ce55b0e7c750",
-    "notes":  "减少任务栏/托盘里冒出来的一堆图标：给 28 个后台脚本统一加上「隐藏控制台窗口」，配音生成那个子进程也改成后台运行，不再往任务栏弹窗口\r\n这些脚本包括素材适配、原声剪辑、打包、剪映工程、语义匹配、字幕修正、归档、技能链等，之前它们被调用时可能闪出黑窗口",
+    "version":  "25.2.1",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.1/haochen_v25.2.1.zip",
+    "sha256":  "ae0941ede5cf6cc5638dcf2d8f88f854dec70b15d09593cea066d86876c75689",
+    "notes":  "文案改写加了「写作前置铁律」：把《去AI规则》那套约 1 万字的写作规范放在每次改写的最前面、优先级最高，再叠加原来的字数与风格要求\r\n这套规范是打包进软件、经过处理存放的，用户看不到原文、改不动；万一文件异常，会自动退回内置的精简铁律（去套路句、去官腔、去三段式、长短句交替），不会写成 AI 味很重的次品\r\n提示词管理修好了：原来发布的目录写错（指向一个不存在的文件夹）、docx 转文本工具也不见了，现在会自动找软件目录、用内置转换，点「发布到软件」就能直接把新规范推给客户端\r\n三个槽位已发布：①写作前置（约 1 万字）②爆款写作模板（7873 字）③原创度不够（222 字）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
