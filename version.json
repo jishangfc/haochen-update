@@ -1,8 +1,8 @@
 {
-    "version":  "25.0.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.4/haochen_v25.0.4.zip",
-    "sha256":  "b6715d04cb6c19c7830fe68c2a1d0addfb9355d8faa0f7b89f330cfeca0905c1",
-    "notes":  "修「重试」按钮和「暂停」重叠：这个按钮从状态栏里撤掉，改成任务列表右键菜单里的「重试所有失败/已停止的任务」，点了同样一键把失败任务重新排队（已完成的不动）\r\n状态栏恢复成干净一行：开始队列 · 暂停 · 停止 · 移除 · 清空队列 · 打开输出 · 字幕开关 · BGM开关 · 克隆开关 · 清显存 · 清除已完成",
+    "version":  "25.0.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.5/haochen_v25.0.5.zip",
+    "sha256":  "7b2e96457d3d112f412305ef49d9471fde87cc2a4875e7dbd71af78e42e59ccc",
+    "notes":  "修封面标题乱码：以前会把临时文件名（proj_一串十六进制）当标题印在封面上；现在优先用文案正文第一行，并自动排除 proj_/哈希/纯数字这类临时名\r\n标题自动去掉 #标签：文案名、配音名、项目名后面的 #话题 都会被去掉，剩下的就是视频标题\r\n彻底停用平台转场（它会做出闪黑/黑边）：一律用本地拼接；分镜之间的转场也改成不闪黑的擦除，不再出现黑场\r\n新增「配音去气口」开关（功能模块里）：勾上后混音前会压掉句与句之间的呼吸声、口水声，保留字句本身，实测质检通过",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
