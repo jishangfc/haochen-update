@@ -1,8 +1,8 @@
 {
-    "version":  "25.2.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.3/haochen_v25.2.3.zip",
-    "sha256":  "9b4dd2a5d9b4a4738e653aad7342fa803a68d08d656572cf7c7ae6e1da255e88",
-    "notes":  "连续对话改成 24 小时有效期：第一次改写建立会话，之后 24 小时内的改写都接着同一段对话走，不再重置\r\n超过 24 小时才重新发送一次写作铁律（等于重新开一段对话）\r\n日志会写「新会话（有效期 24 小时）：已发送写作铁律（XXXXX 字）」和「连续对话：本会话第 N 轮（剩余有效期 X.X 小时）」",
+    "version":  "25.2.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.4/haochen_v25.2.4.zip",
+    "sha256":  "6525cc5b2f6c34312ab86863fbcedf0010dd5d2a41ff047eda4d85995cb6b5ca",
+    "notes":  "按最省 TOKEN 的方式收尾：连续对话只带最近一轮问答（一问一答，每段最多 800 字），不再堆 8 轮历史\r\n写作铁律 24 小时内只发一次（超出才重发），平时靠缓存前缀计费，成本约为正常价格的十分之一\r\n会话存盘只留最后一条问答，文件很小，跑一年也不会变大",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
