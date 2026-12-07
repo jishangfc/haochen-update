@@ -1,8 +1,8 @@
 {
-    "version":  "25.0.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.5/haochen_v25.0.5.zip",
-    "sha256":  "7b2e96457d3d112f412305ef49d9471fde87cc2a4875e7dbd71af78e42e59ccc",
-    "notes":  "修封面标题乱码：以前会把临时文件名（proj_一串十六进制）当标题印在封面上；现在优先用文案正文第一行，并自动排除 proj_/哈希/纯数字这类临时名\r\n标题自动去掉 #标签：文案名、配音名、项目名后面的 #话题 都会被去掉，剩下的就是视频标题\r\n彻底停用平台转场（它会做出闪黑/黑边）：一律用本地拼接；分镜之间的转场也改成不闪黑的擦除，不再出现黑场\r\n新增「配音去气口」开关（功能模块里）：勾上后混音前会压掉句与句之间的呼吸声、口水声，保留字句本身，实测质检通过",
+    "version":  "25.0.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.6/haochen_v25.0.6.zip",
+    "sha256":  "2767e3edee6dc59f1d6387d707ca24606c9b129e0b4ed82152f01d8c7bd853af",
+    "notes":  "项目制的两个拖拽区（文案框、配音框）现在也支持拖整个文件夹：拖进去自动读取里面的视频、文案、配音，BGM 保持空着让你自己选\r\n一键重试：按 F9 或在任务列表右键「重试所有失败/已停止的任务」，把失败/已停止的全部改回待处理，再点开始队列即可重跑\r\n说明：状态栏那行按钮太挤，重试按钮放进去会和暂停重叠，所以改成快捷键 + 右键菜单两种方式",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
