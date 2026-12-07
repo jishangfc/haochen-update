@@ -1,8 +1,8 @@
 {
-    "version":  "25.1.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.7/haochen_v25.1.7.zip",
-    "sha256":  "9259d8dee16ab7c1758df33b30465e8b632ee70fe41110b87f565a8a48fb7f35",
-    "notes":  "一键成片页：贴在表格上方的三个旧下拉（自动/默认/原比例）已隐藏，表格上方干净\r\n页面里散落的 42 个零散控件（卡点/智能断句/剪映包/色彩统一/调色/人声降噪/BGM避让/胶片颗粒/技能链/模板/整季导入/归档设置/片头片尾/双版对比等）统一排到三个分区下方，按行排列，不再压住分区文字\r\n页面可以上下滚动，需要这些选项时向下滚\r\n（本版同时修正了上一版打包时的脚本错误，启动已实测正常）",
+    "version":  "25.1.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.8/haochen_v25.1.8.zip",
+    "sha256":  "7e937d58de8de538d5d0b3c0cc6bc80680255f1da28eb304a677fccf01c66d58",
+    "notes":  "一键成片页再收拾一轮：三个分区里不再挤五行字，「解说节奏」挪到下方；分区高度定死 124，文字不再被下边框切\r\n底部「性能模式」「投稿包」和一排零散按钮（卡点/剪映包/调色/色彩统一等）统一下移到分区下面，需要时向下滚动\r\n表格上方那三个旧下拉已彻底隐藏",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
