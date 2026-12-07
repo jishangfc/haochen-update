@@ -1,8 +1,8 @@
 {
-    "version":  "25.1.3",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.3/haochen_v25.1.3.zip",
-    "sha256":  "7fde5f16bfd7f997480319f88e5c08527e1b15418efebbde637b2505c014a3ba",
-    "notes":  "一键成片页空间不够导致下面分区被遮住：把表格高度从 150 压到 86、按钮行上提，三个分区（文案/配音/BGM）改成一行并排，全部落在可见区内，不用滚动也能看全\r\n配音区的「默认克隆音色」「默认配音方式」长下拉现在完整显示，不再被右边框切\r\n「添加视频…」「添加文件夹…」已换成「烧录字幕 / 加入BGM / 分镜去首尾」，和批量页、带货页同步\r\n说明：这一页原来的「视频分析区（空）/封面与输出区/批量与效率区」暂时隐藏——页面高度只够放一行三个分区；「封面设置…」在批量页和项目制页仍然可以点",
+    "version":  "25.1.4",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.4/haochen_v25.1.4.zip",
+    "sha256":  "5f7df51a13224591827bd8cb132b3a29636a056c842c35a611b4d1b5eb3c722a",
+    "notes":  "一键成片页：「性能模式」和「投稿包」从顶部按钮行移到页面最下面一行，顶部按钮行不再拥挤\r\n顶部那行现在剩：新建行 / 删除选中 / 清空 / 全部加入队列 / 加入选中队列 / 剪辑模式 / 烧录字幕 / 加入BGM / 分镜去首尾\r\n说明：投稿包的位置我调了几次，如果更新后还是看不到它，告我一声，我再单独处理",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
