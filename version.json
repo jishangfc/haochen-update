@@ -1,8 +1,8 @@
 {
-    "version":  "25.0.1",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.1/haochen_v25.0.1.zip",
-    "sha256":  "2f1b6ea1c6210788f133a953d0659c36f32ecee7dd55864aa2ae587b901f5968",
-    "notes":  "修「平台转场又把成片做坏」：这次校验加严——体积要够（63 秒的片子至少 9MB）、抽 5 个时间点查黑边，任一处有大黑边或体积不对，立刻改用本地拼接\r\n实测：平台转场产出 2.65MB 的坏片，被自动拦下并改用本地拼接，质检通过、正常出片\r\n失败归类也补上了：黑边/平台转场/素材适配 都归到「渲染/编码」，不再误报成字幕问题",
+    "version":  "25.0.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.2/haochen_v25.0.2.zip",
+    "sha256":  "6db1038bcebaa904882bb798806431679ccbfa04838841fc4fd8f80f6dc7e2b2",
+    "notes":  "项目制新增「拖文件夹」：把整个素材文件夹拖到项目制页面上，自动填好项目名、视频（可多个）、文案、配音；BGM 不自动填，留给你自己选\r\n自动识别规则：视频取文件夹里的 mp4/mov/mkv；文案取那一个 txt（排除任务记录类）；配音优先同名 wav，其次名字带「配音」的，只有一个就直接用\r\n任务状态栏新增「重试」按钮（在「开始队列」右边）：一键把失败/已停止的任务重新排队，已完成的不会重跑，点完再点开始队列即可",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
