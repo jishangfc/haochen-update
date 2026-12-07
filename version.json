@@ -1,8 +1,8 @@
 {
-    "version":  "25.1.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.2/haochen_v25.1.2.zip",
-    "sha256":  "c3532d3617b9e76c5226b5044d54d9c836ada55b5562455acd282249d04096fa",
-    "notes":  "一键成片页顶栏：「添加视频…」「添加文件夹…」换成「烧录字幕」「加入BGM」「分镜去首尾」三个选项（与批量/带货页同一套设置，改了会同步）\r\n「烧录字幕」「加入BGM」默认勾选，和下面那一行联动；「分镜去首尾」默认标准 0.20 秒，改了也会同步到全局\r\n视频还能从表格右键/拖拽/粘贴添加，功能和之前一样",
+    "version":  "25.1.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.1.3/haochen_v25.1.3.zip",
+    "sha256":  "7fde5f16bfd7f997480319f88e5c08527e1b15418efebbde637b2505c014a3ba",
+    "notes":  "一键成片页空间不够导致下面分区被遮住：把表格高度从 150 压到 86、按钮行上提，三个分区（文案/配音/BGM）改成一行并排，全部落在可见区内，不用滚动也能看全\r\n配音区的「默认克隆音色」「默认配音方式」长下拉现在完整显示，不再被右边框切\r\n「添加视频…」「添加文件夹…」已换成「烧录字幕 / 加入BGM / 分镜去首尾」，和批量页、带货页同步\r\n说明：这一页原来的「视频分析区（空）/封面与输出区/批量与效率区」暂时隐藏——页面高度只够放一行三个分区；「封面设置…」在批量页和项目制页仍然可以点",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
