@@ -1,8 +1,8 @@
 {
-    "version":  "25.2.4",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.4/haochen_v25.2.4.zip",
-    "sha256":  "6525cc5b2f6c34312ab86863fbcedf0010dd5d2a41ff047eda4d85995cb6b5ca",
-    "notes":  "按最省 TOKEN 的方式收尾：连续对话只带最近一轮问答（一问一答，每段最多 800 字），不再堆 8 轮历史\r\n写作铁律 24 小时内只发一次（超出才重发），平时靠缓存前缀计费，成本约为正常价格的十分之一\r\n会话存盘只留最后一条问答，文件很小，跑一年也不会变大",
+    "version":  "25.2.5",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.5/haochen_v25.2.5.zip",
+    "sha256":  "c05c1700cc7bf19bca2a32ece530bf0cc7a15057c9d35162d29c1c97ae7eb6cc",
+    "notes":  "拖拽加类型校验，拖错会当场提示，不会再塞进不该放的框：\r\n· 文案框只收 txt / md\r\n· 配音框、BGM 框只收音频（wav/mp3/flac/m4a/aac/ogg/wma/ape）\r\n· 视频框只收视频（mp4/mov/mkv/avi/ts/flv/wmv/m4v/webm）\r\n· 拖错时弹窗写明「这是什么框、该拖什么、你拖的是什么格式」，日志也留一条记录\r\n整个文件夹还是拖到页面空白处即可（会自动识别里面的视频/文案/配音）",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
