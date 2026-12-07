@@ -1,8 +1,8 @@
 {
-    "version":  "25.2.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.2/haochen_v25.2.2.zip",
-    "sha256":  "dcadef9e494aa3f3d6f41803278cd140d6ac621a55b12be2b18d59300aaa7dba",
-    "notes":  "写作 SKILL 上限提到 2 万字：1 万字的规范全文都会发给 AI，不再截断\r\n改成当天连续对话：第一次调用发送完整写作铁律，之后同一天内的改写接着同一段对话走（历史存到 ai_session.json），不再每次重置\r\n历史只保留最近 8 轮，避免上下文越来越长导致变慢变贵；每天第一次调用自动重置一次\r\n日志会写「今日首次调用：已发送写作铁律（XXXXX 字）」和「连续对话：今日第 N 轮」，方便你对照",
+    "version":  "25.2.3",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.2.3/haochen_v25.2.3.zip",
+    "sha256":  "9b4dd2a5d9b4a4738e653aad7342fa803a68d08d656572cf7c7ae6e1da255e88",
+    "notes":  "连续对话改成 24 小时有效期：第一次改写建立会话，之后 24 小时内的改写都接着同一段对话走，不再重置\r\n超过 24 小时才重新发送一次写作铁律（等于重新开一段对话）\r\n日志会写「新会话（有效期 24 小时）：已发送写作铁律（XXXXX 字）」和「连续对话：本会话第 N 轮（剩余有效期 X.X 小时）」",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
