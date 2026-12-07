@@ -1,8 +1,8 @@
 {
-    "version":  "24.9.5",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.9.5/haochen_v24.9.5.zip",
-    "sha256":  "07aa1d53e54e5a15eeaea67f7853b5aeb6024dd61e813dfc3ca677a7b144edcd",
-    "notes":  "按铁律重做无 SRT 的素材处理：先把素材智能分镜，每个镜头首尾各抽 0.1 秒，抽完不足 0.1 秒的直接删除，再把整批镜头统一变速到配音时长，导出成一个新素材「素材_适配.mp4」，后续所有剪辑步骤都用这个新素材\r\n素材比配音长时：同样抽首尾、删太短镜头；总长在配音 1~2 倍之间就直接导出新素材；超过 2 倍由后面的匹配阶段再变速或缩首尾\r\n适配完的素材按顺序直铺，不再二次变速、不再定格\r\n实测：34 个分镜 → 抽帧后 28 个、可用 54.5 秒 → 统一放慢 0.626 倍导出 87.2 秒新素材 → 28 段直铺，静态画面 2.3%",
+    "version":  "24.9.6",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v24.9.6/haochen_v24.9.6.zip",
+    "sha256":  "373c8b70a482b557a4ef2c829ee5c0b56385f4911b77a45925f9331cbf311813",
+    "notes":  "原声不再跟着画面变慢：画面放慢时，原片台词/动作声改成从原始素材取，按换算后的时间点放进来，播放速度保持原速\r\n修时长不一致：素材适配后计划总长会算到 94 秒，比配音 87 秒长，质检判失败；现在强制按配音时长缩放，实测通过\r\n每轮开跑前会清掉上一轮的剪辑方案/混音/字幕等中间文件，避免旧文件干扰这一轮质检",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
