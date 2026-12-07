@@ -1,8 +1,8 @@
 {
-    "version":  "25.0.7",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.7/haochen_v25.0.7.zip",
-    "sha256":  "0bbcd0ae6c9b26a6f7697e0ef21b5a03b091775d1e6c06600609bb4fb5df3123",
-    "notes":  "任务状态列表新增「序号」列（最前面）：1、2、3… 一眼能看出队列里有多少条\r\n列宽重新分配，「名称」和「输出目录」自动压缩，整行不用左右拖也能看全",
+    "version":  "25.0.8",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v25.0.8/haochen_v25.0.8.zip",
+    "sha256":  "12432873a58558ed9d9a98026bca813fbe255aec44daa2b7a1240dd18b357d29",
+    "notes":  "把「重试」按钮放回「开始队列」和「暂停」之间的空位：之前不显示，是因为有一段固定坐标的布局把这一行重排了、没给重试留位置；现在那段删掉，按钮正常显示\r\n点「重试」＝把失败/已停止的任务全部改回「待处理」（已完成的不动），再点「开始队列」就重跑；F9 和右键菜单也同样可用",
     "pan":  "https://pan.baidu.com/s/11NdLH24RWlv43BkhMMEFew?pwd=tfv3",
     "quark":  "https://pan.quark.cn/s/f64e2d28ddf3",
     "force":  false
