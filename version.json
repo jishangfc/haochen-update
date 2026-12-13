@@ -1,8 +1,8 @@
 {
-    "version":  "26.1.6",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v26.1.6/haochen_v26.1.6.zip",
-    "sha256":  "f7e069fc45c88b0821b4c16f02303aff3512bd8bfd2ea90c988a99cc0d3a05eb",
-    "notes":  "本次更新（v26.1.6）\n· 新增「HC热点雷达」：全网热点聚合 + 选题工作台，13 个来源（含淘宝/京东热销），可单独开窗口、可建桌面快捷方式\n· 任务队列支持中途换配音/换音色：右键任务即可改，这条会自动重做，不用整批重来\n· 配音音色会记住了：选过一次，下次打开还是它\n· 含字镜头不再做左右镜像（以前偶尔会出现反字），画面裁不掉文字时会自动换干净镜头\n· 修好了「删掉成品后仍显示已完成、不肯重跑」\n· 修好了项目制偶发「点开始就结束、什么都没做」，现在会正常出片\n· 修好了项目制误用上一集配音导致质检不通过的问题",
+    "version":  "26.2.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v26.2.2/haochen_v26.2.2.zip",
+    "sha256":  "06d6a569bd9eca469e1869444cc21a036e967cfe6e73449bb94932f740689295",
+    "notes":  "本次更新（v26.2.2）\r\n· 智写「成稿预览」换图后不再跳回文章开头：现在会停在原来的位置，接着看下一张",
     "pan":  "",
     "quark":  "",
     "force":  false
