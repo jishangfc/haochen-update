@@ -1,9 +1,9 @@
 {
-    "version":  "26.2.2",
-    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v26.2.2/haochen_v26.2.2.zip",
-    "sha256":  "06d6a569bd9eca469e1869444cc21a036e967cfe6e73449bb94932f740689295",
-    "notes":  "本次更新（v26.2.2）\n【音画同步全面优化】\n· 统一速度分组：相邻 2~3 个镜头合成一段，整段用同一个速度，不再一快一慢像卡顿\n· 废镜头自动剔除：镜头短于 0.8 秒不用；首尾是黑场、白闪、划像（转场）的多抽一截，抽完不够 0.6 秒的直接不用，避免一句解说里突然黑一下、闪一下\n· 变速按画面类型限速：静态画面 0.5~1.5 倍，有运动的画面 0.7~1.2 倍，不会把打斗镜头加速到发闪\n· 画面最短显示 1.2 秒，避免解说跳得太快\n【智写】\n· 成稿预览换图后不再跳回文章开头，停在你刚才的位置，接着往下换\n【稳定性】\n· 项目制不会再误用上一集的配音（会导致质检不通过）\n· 修好了任务偶发“点开始就结束、什么都没做”\n· 修好了删掉成品后仍显示已完成、不肯重跑",
-    "pan":  "",
-    "quark":  "",
+    "version":  "26.5.2",
+    "url":  "https://github.com/jishangfc/haochen-update/releases/download/v26.5.2/haochen_v26.5.2.zip",
+    "sha256":  "5765b96f45aebea284bf5e2c8e190d41dff1da645ef93ba6a6d7ddb5cdf71a0b",
+    "notes":  "本次更新（v26.5.2）\r\n· 更新窗口恢复「百度网盘下载」「夸克网盘下载」两个入口，网络不好时也能从网盘下载",
+    "pan":  "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark":  "https://pan.quark.cn/s/9bbfc09691cb",
     "force":  false
 }
