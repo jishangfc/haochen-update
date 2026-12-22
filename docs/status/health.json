@@ -1,39 +1,43 @@
 {
   "expected": "27.5.1\r",
-  "checked_at": "2026-12-22 08:57:25",
+  "checked_at": "2026-12-22 09:22:19",
   "channels": [
     {
       "channel": "jsdelivr",
       "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@main/version.json",
-      "checked_at": "2026-12-22 08:57:11",
+      "checked_at": "2026-12-22 09:22:13",
       "ok": true,
       "http": 200,
       "version": "27.5.1",
       "sha256": "2669f4d867f8322483d3133e5c2f1d98b6497c66fe97b1a8b5d25fa80cb95080",
       "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.5.1/haochen_v27.5.1.zip",
       "fresh": true,
-      "elapsed_ms": 66
+      "elapsed_ms": 375
     },
     {
       "channel": "github",
       "url": "https://raw.githubusercontent.com/jishangfc/haochen-update/main/version.json",
-      "checked_at": "2026-12-22 08:57:12",
+      "checked_at": "2026-12-22 09:22:14",
       "ok": true,
       "http": 200,
       "version": "27.5.1",
       "sha256": "2669f4d867f8322483d3133e5c2f1d98b6497c66fe97b1a8b5d25fa80cb95080",
       "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.5.1/haochen_v27.5.1.zip",
       "fresh": true,
-      "elapsed_ms": 41
+      "elapsed_ms": 84
     },
     {
       "channel": "gitee",
       "url": "https://gitee.com/jiashangfc/haochen-update/raw/master/version.json",
-      "checked_at": "2026-12-22 08:57:12",
-      "ok": false,
-      "reason": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
-      "elapsed_ms": 13261
+      "checked_at": "2026-12-22 09:22:14",
+      "ok": true,
+      "http": 200,
+      "version": "27.5.1",
+      "sha256": "2669f4d867f8322483d3133e5c2f1d98b6497c66fe97b1a8b5d25fa80cb95080",
+      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.5.1/haochen_v27.5.1.zip",
+      "fresh": true,
+      "elapsed_ms": 4865
     }
   ],
-  "all_fresh": false
+  "all_fresh": true
 }
