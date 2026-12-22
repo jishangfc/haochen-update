@@ -1,0 +1,59 @@
+name: HC channel heartbeat and status page
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: hc-channel-health
+  cancel-in-progress: true
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Probe update channels and write public status data
+        run: |
+          python scripts/channel_health.py --expected "$(cat version.txt)" --out docs/status/health.json || true
+          python scripts/release_stats.py --out docs/status/stats.json || true
+      - name: Commit status snapshot
+        run: |
+          git config user.name "hc-release-bot"
+          git config user.email "hc-release-bot@users.noreply.github.com"
+          git add docs/status/health.json docs/status/stats.json
+          git diff --cached --quiet || git commit -m "chore(status): refresh channel heartbeat"
+          git push
+      - name: Notify Feishu if not all fresh or failed
+        if: always()
+        env:
+          HC_FEISHU_WEBHOOK: ${{ secrets.HC_FEISHU_WEBHOOK }}
+        run: |
+          python - <<'PY'
+          import json,os
+          try:
+              d=json.load(open('docs/status/health.json',encoding='utf-8'))
+              bad=[c['channel']+':'+('fresh' if c.get('fresh') else ('stale '+str(c.get('version') or 'unreachable'))) for c in d.get('channels',[]) if not c.get('fresh')]
+              txt=('检查时间 '+str(d.get('checked_at'))+'\n期望 '+str(d.get('expected'))+'\n'+('\n'.join(bad) if bad else '三路最新'))
+          except Exception as e: txt='状态文件读取失败 '+str(e)
+          import subprocess,sys
+          r=subprocess.run([sys.executable,'scripts/notify_feishu.py','--title','HC更新通道心跳', '--text',txt])
+          # a notification outage must not hide the health result; 0 always after report
+          raise SystemExit(0)
+          PY
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with: { path: docs/status }
+  deploy-pages:
+    needs: health
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

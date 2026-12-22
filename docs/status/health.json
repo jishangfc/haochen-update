@@ -1,0 +1,46 @@
+{
+  "expected": "27.5.1",
+  "checked_at": "2026-12-22 16:55:29",
+  "channels": [
+    {
+      "channel": "jsdelivr",
+      "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@main/version.json",
+      "checked_at": "2026-12-22 16:55:28",
+      "ok": true,
+      "http": 200,
+      "version": "26.5.2",
+      "sha256": "5765b96f45aebea284bf5e2c8e190d41dff1da645ef93ba6a6d7ddb5cdf71a0b",
+      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v26.5.2/haochen_v26.5.2.zip",
+      "fresh": false,
+      "reason": "通道在线但版本较旧，尚未发布 27.5.1",
+      "elapsed_ms": 347
+    },
+    {
+      "channel": "github",
+      "url": "https://raw.githubusercontent.com/jishangfc/haochen-update/main/version.json",
+      "checked_at": "2026-12-22 16:55:28",
+      "ok": true,
+      "http": 200,
+      "version": "26.5.2",
+      "sha256": "5765b96f45aebea284bf5e2c8e190d41dff1da645ef93ba6a6d7ddb5cdf71a0b",
+      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v26.5.2/haochen_v26.5.2.zip",
+      "fresh": false,
+      "reason": "通道在线但版本较旧，尚未发布 27.5.1",
+      "elapsed_ms": 679
+    },
+    {
+      "channel": "gitee",
+      "url": "https://gitee.com/jiashangfc/haochen-update/raw/master/version.json",
+      "checked_at": "2026-12-22 16:55:29",
+      "ok": true,
+      "http": 200,
+      "version": "26.5.2",
+      "sha256": "5765b96f45aebea284bf5e2c8e190d41dff1da645ef93ba6a6d7ddb5cdf71a0b",
+      "download_url": "https://gitee.com/jiashangfc/haochen-update/raw/master/haochen_v26.5.2.zip",
+      "fresh": false,
+      "reason": "通道在线但版本较旧，尚未发布 27.5.1",
+      "elapsed_ms": 622
+    }
+  ],
+  "all_fresh": false
+}
