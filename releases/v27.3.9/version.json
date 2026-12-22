@@ -1,0 +1,9 @@
+{
+    "version": "27.3.9",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.3.9/haochen_v27.3.9.zip",
+    "sha256": "1bb76a0af96b7abdf3f02c57de3c1d19791f6d6c62a0d38085ded299e7e59dd8",
+    "notes": "- 更新检查更稳：同时检查多条下载线路，自动选择可用的最高版本。\n- 某条线路临时不可用或仍显示旧版本时，不再挡住其他线路的新版本提醒。\n- AI原创改写启动更稳定，功能与打开方式不变。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}

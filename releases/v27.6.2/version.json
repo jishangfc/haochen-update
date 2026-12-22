@@ -2,7 +2,7 @@
     "version": "27.6.2",
     "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.6.2/haochen_v27.6.2.zip",
     "sha256": "65c80179ef7edabf307ca5e27fe8f7e2ba0c4a97799ba21b92ddfca17bc804bc",
-    "notes": "管理端四项修复与公测体验更新：\n- 管理端生成升级包改用完整80文件载荷并自动生成签名清单，修补hceditor/HCStudio/手册漏包。\n- 管理端在线发布接入四路统一发布：GitHub、Gitee、自有服务器HTTPS，并等心跳验收。\n- 公告和网盘链接同步改为四路同时更新，避免各线路内容不一致。\n- 管理端新增四路心跳状态显示，清理旧版示例与三款/四款工具过时文案。\n- 公测手册更新到v27.6.2。",
+    "notes": "- 改进升级与公告更新流程，发布更稳定及时。\n- 优化会员时长与自定义功能选择界面，操作更直观。\n- 《公测版使用与更新手册》内容更新。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false
