@@ -16,8 +16,8 @@
 ## 必须先完成的登录/上传
 
 1. 在一个有写权限的 GitHub 账号登录，创建/使用公开仓库 `jishangfc/haochen-update`，把本目录文件放进仓库（含 `version.txt`、`update_url.txt`、`scripts/`、`docs/`、`.github/`）。仓库 Settings → Pages → Source 选 **GitHub Actions**。
-2. 把已签名交付物复制到仓库：`releases/v27.6.0/haochen_v27.6.0.zip` 和 `releases/v27.6.0/version.json`（并提交 `update_manifest.json`）。向仓库推 `v27.6.0` tag 触发 `release-publish.yml`。
-3. 把仓库根 `version.json` 更新为27.6.0并保持 zip 同名；否则线上心跳仍会报旧26.5.2。
+2. 把已签名交付物复制到仓库：`releases/v27.6.1/haochen_v27.6.1.zip` 和 `releases/v27.6.1/version.json`（并提交 `update_manifest.json`）。向仓库推 `v27.6.1` tag 触发 `release-publish.yml`。
+3. 把仓库根 `version.json` 更新为27.6.1并保持 zip 同名；否则线上心跳仍会报旧26.5.2。
 4. 在 GitHub repo Secrets 加 `HC_FEISHU_WEBHOOK`（飞书群自定义机器人地址）才会实际发通知；没设置脚本只打印 skipped。
 5. Gitee 同步上传同名 zip/version.json；Gitee 不一定自动运行 GitHub Actions，可由本机计划任务定时运行 `channel_health.py` 作为独立监测，或配置 Gitee Go 等价任务。
 6. 自有服务器需要 HTTPS 的版本文件/zip（路径由服务器部署确认）；目前 `update_url.txt` 仍只有 jsdelivr / GitHub raw / Gitee 三路，未凭空改地址。
@@ -25,9 +25,9 @@
 ## 本地怎么验证
 
 ```
-python scripts/channel_health.py --expected 27.6.0 --out docs/status/health.json
+python scripts/channel_health.py --expected 27.6.1 --out docs/status/health.json
 python scripts/release_stats.py --out docs/status/stats.json
-python scripts/verify_release.py --zip releases/v27.6.0/haochen_v27.6.0.zip --version-json releases/v27.6.0/version.json --expected-tag v27.6.0
+python scripts/verify_release.py --zip releases/v27.6.1/haochen_v27.6.1.zip --version-json releases/v27.6.1/version.json --expected-tag v27.6.1
 python -m http.server 8765 -d docs/status   # 浏览器看 http://127.0.0.1:8765/
 ```
 

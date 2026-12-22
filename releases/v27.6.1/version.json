@@ -1,0 +1,9 @@
+{
+    "version": "27.6.1",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.6.1/haochen_v27.6.1.zip",
+    "sha256": "260b53b004bea2f82652549f3882bd050b4fe89aa6f5c991dc66097aeb362939",
+    "notes": "会员同步兼容修复：\n- 发现部分宽带会重置Python/curl的HTTPS连接但浏览器正常；主软件会员同步、工具注册/领租约在普通请求失败时自动改用系统Edge/Chrome无界面网络栈重试同一官方HTTPS接口，不降级明文、不改签名验签。\n- 用测试机器码端到端验证：主会员注册领租约valid=True，四款工具试用租约valid=True；测试云端记录已清理。\n- 保留原有超时/回拨保护；修复了部分用户遇WinError10054无法同步会员的问题。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
