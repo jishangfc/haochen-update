@@ -1,8 +1,8 @@
 {
-    "version": "27.7.0",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.0/haochen_v27.7.0.zip",
-    "sha256": "4c3dffa4295f0c2c99adfb725e8860ffa4fcc8a8ace23068b3bcd1b2dfaf1528",
-    "notes": "HC爆文改写纳入主软件会员通用权益：基础、创作、专业、工作室任一付费会员均可使用全部+批量功能，不再只在工作室档。\n原有普通用户首次60天体验、旧正式授权和旧入口继续保留。\n会员中心与使用手册同步更新。",
+    "version": "27.7.1",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.1/haochen_v27.7.1.zip",
+    "sha256": "ac123c033d916ecf01a1754c73e6a43a8886cb4056f9e10264d5bcb61616d32c",
+    "notes": "修复重复点击「重新配图并打开成稿预览」会同时启动多份配图、让任务长时间停在预览中的问题。\n配图预览运行期间会自动锁定，完成后自动恢复；原有成稿导出与配图功能不变。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false
