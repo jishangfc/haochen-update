@@ -1,8 +1,8 @@
 {
-    "version": "27.5.1",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.5.1/haochen_v27.5.1.zip",
-    "sha256": "2669f4d867f8322483d3133e5c2f1d98b6497c66fe97b1a8b5d25fa80cb95080",
-    "notes": "离线授权/租约防回拨加固：\n- 主软件云端租约与四款工具云端租约增加本地时间水位；当系统时间相对上次验证回拨超过15分钟，租约判为clock_rollback，需校准时间并联网续租。\n- <=15分钟的正常校时仍允许；合法到期/续租/离线使用不受影响；时间基准与真实时钟相差超过1天的隔离测试夹具不写水位，便于测试。\n- 水位文件仅本地防篡改提高门槛，不宣称防专业逆向；无有效租约时仍回落离线功能授权/基础功能。",
+    "version": "27.5.2",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.5.2/haochen_v27.5.2.zip",
+    "sha256": "5f4ad7e4697a550094099639c0cd8264ec26cec55639fc50e70f069c0b43d9c6",
+    "notes": "四路更新源正式启用：\n- update_url.txt 新增自有服务器 HTTPS 线路 https://hczhijian.cn/updates/version.json（第4路备用，原jsDelivr/GitHub/Gitee三路保留）。\n- 自有服务器已配好Let's Encrypt证书并监听443，客户端更新器选各线路最高版本，自动跳过旧版/非法线路。\n- 客户端若下载服务器线路，version.json中的下载地址指向服务器同目录zip；zip的SHA256由版本清单校验。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false

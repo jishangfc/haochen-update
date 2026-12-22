@@ -1,43 +1,47 @@
 {
-  "expected": "27.5.1\r",
-  "checked_at": "2026-12-22 09:22:19",
+  "expected": "27.5.1",
+  "checked_at": "2026-12-22 17:39:54",
   "channels": [
     {
       "channel": "jsdelivr",
       "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@main/version.json",
-      "checked_at": "2026-12-22 09:22:13",
-      "ok": true,
-      "http": 200,
-      "version": "27.5.1",
-      "sha256": "2669f4d867f8322483d3133e5c2f1d98b6497c66fe97b1a8b5d25fa80cb95080",
-      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.5.1/haochen_v27.5.1.zip",
-      "fresh": true,
-      "elapsed_ms": 375
+      "checked_at": "2026-12-22 17:39:53",
+      "ok": false,
+      "reason": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+      "elapsed_ms": 194
     },
     {
       "channel": "github",
       "url": "https://raw.githubusercontent.com/jishangfc/haochen-update/main/version.json",
-      "checked_at": "2026-12-22 09:22:14",
-      "ok": true,
-      "http": 200,
-      "version": "27.5.1",
-      "sha256": "2669f4d867f8322483d3133e5c2f1d98b6497c66fe97b1a8b5d25fa80cb95080",
-      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.5.1/haochen_v27.5.1.zip",
-      "fresh": true,
-      "elapsed_ms": 84
+      "checked_at": "2026-12-22 17:39:53",
+      "ok": false,
+      "reason": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+      "elapsed_ms": 163
     },
     {
       "channel": "gitee",
       "url": "https://gitee.com/jiashangfc/haochen-update/raw/master/version.json",
-      "checked_at": "2026-12-22 09:22:14",
+      "checked_at": "2026-12-22 17:39:53",
       "ok": true,
       "http": 200,
       "version": "27.5.1",
       "sha256": "2669f4d867f8322483d3133e5c2f1d98b6497c66fe97b1a8b5d25fa80cb95080",
       "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.5.1/haochen_v27.5.1.zip",
       "fresh": true,
-      "elapsed_ms": 4865
+      "elapsed_ms": 491
+    },
+    {
+      "channel": "server",
+      "url": "https://hczhijian.cn/updates/version.json",
+      "checked_at": "2026-12-22 17:39:53",
+      "ok": true,
+      "http": 200,
+      "version": "27.5.1",
+      "sha256": "2669f4d867f8322483d3133e5c2f1d98b6497c66fe97b1a8b5d25fa80cb95080",
+      "download_url": "https://hczhijian.cn/updates/haochen_v27.5.1.zip",
+      "fresh": true,
+      "elapsed_ms": 160
     }
   ],
-  "all_fresh": true
+  "all_fresh": false
 }

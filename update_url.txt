@@ -1,3 +1,4 @@
-﻿https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@main/version.json
+https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@main/version.json
 https://raw.githubusercontent.com/jishangfc/haochen-update/main/version.json
 https://gitee.com/jiashangfc/haochen-update/raw/master/version.json
+https://hczhijian.cn/updates/version.json

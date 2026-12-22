@@ -1,0 +1,9 @@
+{
+    "version": "27.5.2",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.5.2/haochen_v27.5.2.zip",
+    "sha256": "5f4ad7e4697a550094099639c0cd8264ec26cec55639fc50e70f069c0b43d9c6",
+    "notes": "四路更新源正式启用：\n- update_url.txt 新增自有服务器 HTTPS 线路 https://hczhijian.cn/updates/version.json（第4路备用，原jsDelivr/GitHub/Gitee三路保留）。\n- 自有服务器已配好Let's Encrypt证书并监听443，客户端更新器选各线路最高版本，自动跳过旧版/非法线路。\n- 客户端若下载服务器线路，version.json中的下载地址指向服务器同目录zip；zip的SHA256由版本清单校验。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
