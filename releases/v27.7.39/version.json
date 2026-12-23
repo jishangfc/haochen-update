@@ -1,0 +1,9 @@
+{
+    "version": "27.7.39",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.39/haochen_v27.7.39.zip",
+    "sha256": "8ded32ad35cc3af0923facab08a4b4a25f22560355a1946826ed9f7bff366de4",
+    "notes": "升级检测线路优化：缓存线路改用当前版本对应的不可变地址，避开分支缓存长期不更新问题，提升版本检测准确度。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}

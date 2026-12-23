@@ -1,8 +1,8 @@
 {
-    "version": "27.7.38",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.38/haochen_v27.7.38.zip",
-    "sha256": "eaec90c41f4171514ed367f28397751a119e6373eaceee005a72d82bb0c23ecc",
-    "notes": "HC图片压缩支持拖拽批量图片和文件夹到窗口；支持把压缩输出再次拖入继续压缩；输入格式扩充到28种（新增AVIF、ICO、TGA、QOI、JPEG2000等），输出新增AVIF、TIFF、GIF。",
+    "version": "27.7.39",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.39/haochen_v27.7.39.zip",
+    "sha256": "8ded32ad35cc3af0923facab08a4b4a25f22560355a1946826ed9f7bff366de4",
+    "notes": "升级检测线路优化：缓存线路改用当前版本对应的不可变地址，避开分支缓存长期不更新问题，提升版本检测准确度。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false

@@ -1,55 +1,50 @@
 {
   "expected": "27.7.38",
-  "checked_at": "2026-12-23 13:58:53",
+  "checked_at": "2026-12-23 22:00:17",
   "channels": [
     {
       "channel": "jsdelivr",
-      "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@main/version.json",
-      "checked_at": "2026-12-23 13:58:45",
+      "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@2e99949a200e2b4ed31cc5a1c87fe3c6be5c2869/version.json",
+      "checked_at": "2026-12-23 22:00:16",
       "ok": true,
       "http": 200,
-      "version": "27.7.23",
-      "sha256": "05e4ff582f56ff6060fef13f13310e9429b5e1951a01bae5f4b4013aecfcfb78",
-      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.23/haochen_v27.7.23.zip",
-      "fresh": false,
-      "reason": "通道在线但版本较旧，尚未发布 27.7.38",
-      "elapsed_ms": 215
+      "version": "27.7.38",
+      "sha256": "eaec90c41f4171514ed367f28397751a119e6373eaceee005a72d82bb0c23ecc",
+      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.38/haochen_v27.7.38.zip",
+      "fresh": true,
+      "elapsed_ms": 309
     },
     {
       "channel": "github",
       "url": "https://raw.githubusercontent.com/jishangfc/haochen-update/main/version.json",
-      "checked_at": "2026-12-23 13:58:45",
+      "checked_at": "2026-12-23 22:00:16",
       "ok": true,
       "http": 200,
       "version": "27.7.38",
       "sha256": "eaec90c41f4171514ed367f28397751a119e6373eaceee005a72d82bb0c23ecc",
       "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.38/haochen_v27.7.38.zip",
       "fresh": true,
-      "elapsed_ms": 326
+      "elapsed_ms": 670
     },
     {
       "channel": "gitee",
       "url": "https://gitee.com/jiashangfc/haochen-update/raw/master/version.json",
-      "checked_at": "2026-12-23 13:58:46",
+      "checked_at": "2026-12-23 22:00:17",
       "ok": true,
       "http": 200,
       "version": "27.7.38",
       "sha256": "eaec90c41f4171514ed367f28397751a119e6373eaceee005a72d82bb0c23ecc",
       "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.38/haochen_v27.7.38.zip",
       "fresh": true,
-      "elapsed_ms": 6100
+      "elapsed_ms": 524
     },
     {
       "channel": "server",
       "url": "https://hczhijian.cn/updates/version.json",
-      "checked_at": "2026-12-23 13:58:52",
-      "ok": true,
-      "http": 200,
-      "version": "27.7.38",
-      "sha256": "eaec90c41f4171514ed367f28397751a119e6373eaceee005a72d82bb0c23ecc",
-      "download_url": "https://hczhijian.cn/updates/haochen_v27.7.38.zip",
-      "fresh": true,
-      "elapsed_ms": 1116
+      "checked_at": "2026-12-23 22:00:17",
+      "ok": false,
+      "reason": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
+      "elapsed_ms": 116
     }
   ],
   "all_fresh": false
