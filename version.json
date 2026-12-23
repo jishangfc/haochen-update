@@ -1,8 +1,8 @@
 {
-    "version": "27.7.12",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.12/haochen_v27.7.12.zip",
-    "sha256": "76be55ef926f3704edc2bbf31d3a60b531044b5e7d56b66d641023014184fa62",
-    "notes": "修正拖拽只读文件名：保留完整文件名去扩展名后的全部文字、#话题和标点，不再清理或截断；不改当前正文和源文件名，只有主动点改写才改正文。",
+    "version": "27.7.13",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.13/haochen_v27.7.13.zip",
+    "sha256": "bd28e7d789e668ecbad5f70a9252865064d87785bdac697235656b332e052fe9",
+    "notes": "修复开始队列按钮文字看不清：运行时保持启用并高对比浅色字，已有防重复运行保护。项目制改写改勾选模式：默认不勾选，主动勾选才一次性去AI味，完成或失败自动取消，上传原创文案不会被自动改写。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false
