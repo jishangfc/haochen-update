@@ -1,0 +1,9 @@
+{
+    "version": "27.7.52",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.52/haochen_v27.7.52.zip",
+    "sha256": "57d09ee208ce5e6531559a7e8e0140309caf93146e075921640254e4bbf86dda",
+    "notes": "更新安装更稳：安装前校验升级包完整性并先保留旧文件，安装后逐项确认文件与版本正确；若中途失败会自动恢复到更新前的旧版本，不再留下新旧界面混用。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
