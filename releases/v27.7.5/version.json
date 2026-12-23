@@ -1,0 +1,9 @@
+{
+    "version": "27.7.5",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.5/haochen_v27.7.5.zip",
+    "sha256": "7c8cbf6e9159d7bafd3795ff80aad7c06c13faaf068e0943bacfafa1ba5a9918",
+    "notes": "HC音工坊新增「自动批量改编歌曲」：上传一首或多首歌曲，自动听写歌词并分析歌词风格、旋律轮廓/调性/参考速度，按你指定的新曲风与声库音色重新生成原创歌曲。\n支持批量入队，每首一个独立工程；任务队列右键即可修改歌名、曲风、歌词、音色、时长或随机种子后重新生成。生成中可取消，历史成品分别保留；指定音色会在新歌生成后做转换、回混与响度处理。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
