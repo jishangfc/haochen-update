@@ -1,0 +1,9 @@
+{
+    "version": "27.7.6",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.6/haochen_v27.7.6.zip",
+    "sha256": "a79f4096354d1ce25c3613213741b8d9ded2a8fc13e57b94c70f74bbca5bec30",
+    "notes": "HC爆文改写升级：选项卡1新增创作平台、创作风格（默认智能）和文章字数智能模式（按平台推荐字数，也可用户直接指定）；新增「根据标题写作」，输入标题命题即可原创成文。批量模式也增加创作平台、创作风格和智能字数，只作用于第一写作阶段。提示词管理器新增3个槽位并补充原写作/字数提示词不精简。人工剪辑恢复原深色背景风格并提高文字可读性。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
