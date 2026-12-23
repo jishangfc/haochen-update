@@ -1,54 +1,54 @@
 {
-  "expected": "27.7.46",
-  "checked_at": "2026-12-23 16:23:14",
+  "expected": "27.7.47",
+  "checked_at": "2026-12-23 16:29:10",
   "channels": [
     {
       "channel": "jsdelivr",
-      "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@8fbf239fd9d2a9508be58fa5966d4570a4142206/version.json",
-      "checked_at": "2026-12-23 16:23:04",
+      "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@99f67c668de3a73d48bd096c38a7dc46d6f89d90/version.json",
+      "checked_at": "2026-12-23 16:29:00",
       "ok": true,
       "http": 200,
-      "version": "27.7.46",
-      "sha256": "24dff0dce14468cdfcac87d8e7dc1a43c116719c50451075f06873ccd4ef411f",
-      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.46/haochen_v27.7.46.zip",
+      "version": "27.7.47",
+      "sha256": "1484f44fb482b902a9db58e5fbc60a60c7cbaa3bf26d50719186bc290b69e46a",
+      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.47/haochen_v27.7.47.zip",
       "fresh": true,
-      "elapsed_ms": 316
+      "elapsed_ms": 585
     },
     {
       "channel": "github",
       "url": "https://raw.githubusercontent.com/jishangfc/haochen-update/main/version.json",
-      "checked_at": "2026-12-23 16:23:05",
+      "checked_at": "2026-12-23 16:29:01",
       "ok": true,
       "http": 200,
-      "version": "27.7.46",
-      "sha256": "24dff0dce14468cdfcac87d8e7dc1a43c116719c50451075f06873ccd4ef411f",
-      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.46/haochen_v27.7.46.zip",
+      "version": "27.7.47",
+      "sha256": "1484f44fb482b902a9db58e5fbc60a60c7cbaa3bf26d50719186bc290b69e46a",
+      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.47/haochen_v27.7.47.zip",
       "fresh": true,
-      "elapsed_ms": 107
+      "elapsed_ms": 304
     },
     {
       "channel": "gitee",
       "url": "https://gitee.com/jiashangfc/haochen-update/raw/master/version.json",
-      "checked_at": "2026-12-23 16:23:05",
+      "checked_at": "2026-12-23 16:29:01",
       "ok": true,
       "http": 200,
-      "version": "27.7.46",
-      "sha256": "24dff0dce14468cdfcac87d8e7dc1a43c116719c50451075f06873ccd4ef411f",
-      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.46/haochen_v27.7.46.zip",
+      "version": "27.7.47",
+      "sha256": "1484f44fb482b902a9db58e5fbc60a60c7cbaa3bf26d50719186bc290b69e46a",
+      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.47/haochen_v27.7.47.zip",
       "fresh": true,
-      "elapsed_ms": 8338
+      "elapsed_ms": 7727
     },
     {
       "channel": "server",
       "url": "https://hczhijian.cn/updates/version.json",
-      "checked_at": "2026-12-23 16:23:13",
+      "checked_at": "2026-12-23 16:29:09",
       "ok": true,
       "http": 200,
-      "version": "27.7.46",
-      "sha256": "24dff0dce14468cdfcac87d8e7dc1a43c116719c50451075f06873ccd4ef411f",
-      "download_url": "https://hczhijian.cn/updates/haochen_v27.7.46.zip",
+      "version": "27.7.47",
+      "sha256": "1484f44fb482b902a9db58e5fbc60a60c7cbaa3bf26d50719186bc290b69e46a",
+      "download_url": "https://hczhijian.cn/updates/haochen_v27.7.47.zip",
       "fresh": true,
-      "elapsed_ms": 1164
+      "elapsed_ms": 1339
     }
   ],
   "all_fresh": true
