@@ -1,0 +1,9 @@
+{
+    "version": "27.7.14",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.14/haochen_v27.7.14.zip",
+    "sha256": "59feae3f9b901012b493b0438511d74fc7c617cf0f73a0e11541e562aaa868d9",
+    "notes": "封面工坊新增自动改写标题：优先原音频文件名，其次文本标题，自动去掉#话题和标点，按原标点拆成2段或3段（2段2行、3段3行），支持AI判断优先，失败自动本地智能拆分；预览强制按段换行不显示分隔符。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
