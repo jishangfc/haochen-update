@@ -40,6 +40,12 @@ def main():
     ap.add_argument('--out',default='')
     a=ap.parse_args()
     urls=[x.strip() for x in Path(a.urls).read_text(encoding='utf-8-sig').splitlines() if x.strip() and not x.strip().startswith('#')]
+    # jsDelivr @main 会被长缓存/节流；自动解析 GitHub main 最新提交号，用不可变地址检测。
+    try:
+        _gh=json.loads(urllib.request.urlopen(urllib.request.Request('https://api.github.com/repos/jishangfc/haochen-update/commits/main',headers={'User-Agent':'HC-Update-Heartbeat/1'}),timeout=12).read()); _sha=str(_gh.get('sha') or '')
+        if _sha:
+            urls=[(u.replace('@main/version.json','@'+_sha+'/version.json') if 'cdn.jsdelivr.net/gh/jishangfc/haochen-update@main/version.json' in u else u) for u in urls]
+    except Exception: pass
     rows=[check(u,a.expected) for u in urls]
     rep={'expected':a.expected,'checked_at':time.strftime('%Y-%m-%d %H:%M:%S'),'channels':rows,'all_fresh':bool(rows) and all(x.get('fresh') for x in rows)}
     s=json.dumps(rep,ensure_ascii=False,indent=2); print(s)

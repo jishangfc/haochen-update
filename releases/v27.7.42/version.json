@@ -1,0 +1,9 @@
+{
+    "version": "27.7.42",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.42/haochen_v27.7.42.zip",
+    "sha256": "bbcf02d01722b0763eb45030584c925256efc409501e20d40fe2a287e3bc7b02",
+    "notes": "升级检测自动绕过缓存：每次检测自动找到最新发布版本对应地址，不再需要人工修改固定版本地址，提升三路及以上线路版本信息一致性与更新准确度。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
