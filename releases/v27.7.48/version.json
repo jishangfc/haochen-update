@@ -1,0 +1,9 @@
+{
+    "version": "27.7.48",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.48/haochen_v27.7.48.zip",
+    "sha256": "6c38dfb625649fd30d664d11bfe566f418b2cdb4aee6e17e786dffbb9eb4b320",
+    "notes": "项目制去AI味改为入队后处理：勾选只记录任务意图不立刻改当前正文，加入项目时保存所选引擎方案强度，开始队列处理该任务前才执行并写回任务文案；失败不进入剪辑可重试。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
