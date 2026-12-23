@@ -1,8 +1,8 @@
 {
-    "version": "27.7.46",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.46/haochen_v27.7.46.zip",
-    "sha256": "24dff0dce14468cdfcac87d8e7dc1a43c116719c50451075f06873ccd4ef411f",
-    "notes": "改写流程回执新增任意已执行步骤的改写前后对照与复制：可复制改写前、改写后或前后全文，并可手动采用该步骤改写前/改写后版本，随时反悔回退；回退会清除旧导出指针，需重新导出。",
+    "version": "27.7.47",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.47/haochen_v27.7.47.zip",
+    "sha256": "1484f44fb482b902a9db58e5fbc60a60c7cbaa3bf26d50719186bc290b69e46a",
+    "notes": "改写流程结果回执改为窗口内直接显示步骤前后对照：可展开选择任意已执行步骤，并排查看/复制改写前改写后全文，可一键采用改写前反悔或恢复此步成品；不再另开对照窗口，不打开目录。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false

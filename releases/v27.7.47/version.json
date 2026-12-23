@@ -1,0 +1,9 @@
+{
+    "version": "27.7.47",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.47/haochen_v27.7.47.zip",
+    "sha256": "1484f44fb482b902a9db58e5fbc60a60c7cbaa3bf26d50719186bc290b69e46a",
+    "notes": "改写流程结果回执改为窗口内直接显示步骤前后对照：可展开选择任意已执行步骤，并排查看/复制改写前改写后全文，可一键采用改写前反悔或恢复此步成品；不再另开对照窗口，不打开目录。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
