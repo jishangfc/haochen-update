@@ -1,0 +1,9 @@
+{
+    "version": "27.7.29",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.29/haochen_v27.7.29.zip",
+    "sha256": "608cc0a1689242712ee0074a0c3eaf8f33bbc3e507c0ec59938d7117231fb00e",
+    "notes": "修复云端会员首次启动卡旧激活界面：启动时可自动同步后台会员；即使自动同步暂时不可达，也先进入主软件，点右上角登录会员中心同步，成功后立即解锁全部功能，不再弹旧激活框。图标保持正常。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
