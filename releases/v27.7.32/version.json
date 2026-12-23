@@ -1,0 +1,9 @@
+{
+    "version": "27.7.32",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.32/haochen_v27.7.32.zip",
+    "sha256": "4c8d69c460f0b284118130df3b21e35b8bf6948775586592706cfa6bbea4a11c",
+    "notes": "修复影音工具箱多个独立工具在新电脑打不开的问题：补齐内置运行环境的多个标准库文件，主程序首次启动自动放回缺失位置，不用手动重装。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
