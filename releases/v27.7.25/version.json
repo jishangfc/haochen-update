@@ -1,0 +1,9 @@
+{
+    "version": "27.7.25",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.25/haochen_v27.7.25.zip",
+    "sha256": "490c00a68f4384027085195e9daad7b58f9c0879c838fe51f0535b091d31408f",
+    "notes": "修复主程序打开就弹旧软件激活窗：启动器会先读取主程序会员状态，正式授权、云端会员、离线授权或试用有效时直接进入，不再要求旧激活文件；无效或过期仍按原规则。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
