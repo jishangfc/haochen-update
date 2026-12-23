@@ -1,8 +1,8 @@
 {
-    "version": "27.7.23",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.23/haochen_v27.7.23.zip",
-    "sha256": "05e4ff582f56ff6060fef13f13310e9429b5e1951a01bae5f4b4013aecfcfb78",
-    "notes": "影音工具箱改为全部软件平面列表，直接显示各软件真实名称并简化标题，不再用花哨分类名。授权统一：主程序有效正式授权/云端会员/离线授权/试用即解锁工具箱全部软件，不再每款工具单独激活；到期或无效维持原有限制。",
+    "version": "27.7.24",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.24/haochen_v27.7.24.zip",
+    "sha256": "2a3616c17395ed56000896e30f60af3c67142952538b87cc61ef6758214cf7e9",
+    "notes": "修复HC智媒独立版在工作室会员客户端仍弹旧激活：该程序新版CheckLicense接受主程序验证后传递的会话授权，不再要求旧activation.dat；并将HC智媒独立版.exe加入升级载荷确保覆盖安装能更新它。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false
