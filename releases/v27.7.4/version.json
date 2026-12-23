@@ -1,0 +1,9 @@
+{
+    "version": "27.7.4",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.4/haochen_v27.7.4.zip",
+    "sha256": "40f1759a40581c0600bba1ade63af6f3a8a94ed1188f0e3beeab152894f87719",
+    "notes": "人工剪辑台新增锁定时间槽内的分镜首尾精修：全部缩短首尾可按设定秒数统一收紧每个镜头；按分镜去首尾可自由勾选去首、去尾或两边都去。\n锁定后镜头位置与时长保持不变，超出余量按35%下限安全缩小，每批可一键撤销。人工剪辑台同时改为浅色界面，阅读更清楚。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}

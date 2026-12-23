@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HC超级智剪 · 公测版使用与更新手册</title><style>body{margin:0;background:#07111f;color:#edf4fb;font-family:"Microsoft YaHei",system-ui,sans-serif;line-height:1.8}.wrap{max-width:980px;margin:auto;padding:32px 22px 70px}h1{color:#f4ba72;font-size:28px}h2{color:#72efc5;margin-top:32px;border-top:1px solid #29475e;padding-top:18px}pre{white-space:pre-wrap;word-break:break-word;font-family:"Microsoft YaHei",system-ui,sans-serif;font-size:15px;line-height:1.9}.back{color:#72efc5}a{color:#72efc5}</style></head><body><div class="wrap"><div class="back"><a href="index.html">← 返回更新通道状态</a></div><h1>HC超级智剪 · 公测版使用与更新手册</h1><pre># HC超级智剪 公测版使用、激活、更新手册
 
-适用版本：**v27.7.3 公测版**
+适用版本：**v27.7.4 公测版**
 
 ---
 
@@ -55,6 +55,16 @@
 | **自定义功能组** | 管理员勾选哪几项，就只开哪几项；**不等于整档会员**，不会多送其他功能。 | 单项补权限、特殊组合 |
 
 如果只需要某一项功能，可让客服/管理员单独开通，不需要买整档会员。
+
+### 人工剪辑 · 锁定时间槽后精修首尾（v27.7.4）
+
+已生成过成片的任务，在任务列表选中后点「人工剪辑」。进入后先切到时间线剪辑，在上方工具栏勾选「🔒 锁定时间槽」，下面会出现「锁槽内首尾精修」区域。
+
+- 设置去首/去尾秒数（默认各0.10秒，可改成0.01～2秒；一侧填0即不去该侧）。
+- 「全部缩短首尾」：所有分镜统一缩短；短余量镜头按至多保留35%源画面的下限等比减小，不会裁没。
+- 「按分镜去首尾…」：弹窗逐镜自由选择去首、去尾或两边都去；倒放镜头按成片播放方向计算首尾。
+- 锁定时间槽时每镜时长、位置和后面分镜不动，剩余画面自动变速补回；保存并重新合成生效。
+- 两项新功能只有勾选「锁定时间槽」后才可用；批次操作可一键撤销。
 
 ---
 
