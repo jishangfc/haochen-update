@@ -1,0 +1,9 @@
+{
+    "version": "27.7.36",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.36/haochen_v27.7.36.zip",
+    "sha256": "d9153aa6114b5f170d85a4675c6d1fd084ce62323e84b6611b9d499af5ef48c5",
+    "notes": "首次安装或升级到新版本后自动进行软件环境检测，列出全部内置运行环境和影音工具箱各软件入口状态；异常会标红并保存报告，可复制给客服。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
