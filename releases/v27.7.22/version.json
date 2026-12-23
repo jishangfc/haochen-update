@@ -1,0 +1,9 @@
+{
+    "version": "27.7.22",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.22/haochen_v27.7.22.zip",
+    "sha256": "a5eaa17c1a84621bd3867dae4b70fcd6e2226f8d26408bd858fa207495eb9ba5",
+    "notes": "统一影音工具箱工作室会员授权：主程序读取云端会员状态，工作室会员或正式授权可直接打开HC智媒新版工作区并给HC降AI味传递会话授权，不再重复激活；保留旧授权兼容与到期/非工作室限制。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
