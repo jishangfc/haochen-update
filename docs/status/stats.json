@@ -1,9 +1,31 @@
 {
   "source": "GitHub Releases API（公开下载次数，含重复/机器人，不等于独立用户数）",
   "repo": "jishangfc/haochen-update",
-  "fetched_at": "2026-12-23 10:03:45",
-  "total_downloads": 124,
+  "fetched_at": "2026-12-23 10:14:34",
+  "total_downloads": 123,
   "releases": [
+    {
+      "tag": "v27.7.22",
+      "name": "HC超级智剪 v27.7.22 公测版",
+      "published_at": "2026-12-23T10:12:22Z",
+      "draft": false,
+      "prerelease": true,
+      "asset_downloads": [
+        {
+          "name": "haochen_v27.7.22.zip",
+          "size": 11820627,
+          "downloads": 0,
+          "updated_at": "2026-12-23T10:12:42Z"
+        },
+        {
+          "name": "version.json",
+          "size": 645,
+          "downloads": 0,
+          "updated_at": "2026-12-23T10:12:41Z"
+        }
+      ],
+      "downloads": 0
+    },
     {
       "tag": "v27.7.21",
       "name": "HC超级智剪 v27.7.21 公测版",
@@ -1722,22 +1744,6 @@
           "size": 4671093,
           "downloads": 1,
           "updated_at": "2026-12-06T06:17:40Z"
-        }
-      ],
-      "downloads": 1
-    },
-    {
-      "tag": "v24.5.7",
-      "name": "v24.5.7",
-      "published_at": "2026-12-06T05:09:22Z",
-      "draft": false,
-      "prerelease": false,
-      "asset_downloads": [
-        {
-          "name": "haochen_v24.5.7.zip",
-          "size": 4670054,
-          "downloads": 1,
-          "updated_at": "2026-12-06T05:09:24Z"
         }
       ],
       "downloads": 1
