@@ -1,8 +1,8 @@
 {
-    "version": "27.7.26",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.26/haochen_v27.7.26.zip",
-    "sha256": "ddbf2803a17f370636b56f28240e9d7de2f75a08fabc7f59ebe4889b541fc625",
-    "notes": "主程序启动修复随更新包下发：新启动器会先确认有效会员/授权，云端工作室会员无需旧激活文件即可打开主软件；同时保留工具箱全软件列表和统一授权。",
+    "version": "27.7.27",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.27/haochen_v27.7.27.zip",
+    "sha256": "b1455a09d69a25c3525267cb8f289e6a491d1e0ed0e4e3f80614704f0a4b1bec",
+    "notes": "修复工作室会员打开主软件仍看到旧激活界面：启动时若本机尚无会员租约，会自动向后端同步会员状态，确认有效后直接进入主软件；主程序启动页也接受云端有效会员，不再要求旧激活文件。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false
