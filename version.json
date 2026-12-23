@@ -1,8 +1,8 @@
 {
-    "version": "27.7.36",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.36/haochen_v27.7.36.zip",
-    "sha256": "d9153aa6114b5f170d85a4675c6d1fd084ce62323e84b6611b9d499af5ef48c5",
-    "notes": "首次安装或升级到新版本后自动进行软件环境检测，列出全部内置运行环境和影音工具箱各软件入口状态；异常会标红并保存报告，可复制给客服。",
+    "version": "27.7.37",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.37/haochen_v27.7.37.zip",
+    "sha256": "451edb74671048175ba908894ae283277a5023af5f85bb49cf395126f9f04803",
+    "notes": "修复自动环境检测报告只保存汇总、缺少明细的问题；现在报告包含全部内置运行环境与影音工具箱各软件逐项结果。首次安装或升级后自动弹出检测。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false
