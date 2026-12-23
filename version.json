@@ -1,8 +1,8 @@
 {
-    "version": "27.7.37",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.37/haochen_v27.7.37.zip",
-    "sha256": "451edb74671048175ba908894ae283277a5023af5f85bb49cf395126f9f04803",
-    "notes": "修复自动环境检测报告只保存汇总、缺少明细的问题；现在报告包含全部内置运行环境与影音工具箱各软件逐项结果。首次安装或升级后自动弹出检测。",
+    "version": "27.7.38",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.38/haochen_v27.7.38.zip",
+    "sha256": "eaec90c41f4171514ed367f28397751a119e6373eaceee005a72d82bb0c23ecc",
+    "notes": "HC图片压缩支持拖拽批量图片和文件夹到窗口；支持把压缩输出再次拖入继续压缩；输入格式扩充到28种（新增AVIF、ICO、TGA、QOI、JPEG2000等），输出新增AVIF、TIFF、GIF。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false
