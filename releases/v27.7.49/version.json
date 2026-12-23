@@ -1,0 +1,9 @@
+{
+    "version": "27.7.49",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.49/haochen_v27.7.49.zip",
+    "sha256": "f18b17be32338f1f8ba241c914f63cc8d86608775fe9d55835e6870edd538289",
+    "notes": "项目制文案区排版收紧：取消中间强弱下拉和下方额外框，保留原高度；在选择TXT与去AI味勾选之间新增去AI设置按钮，引擎、方案、强中弱全部在弹窗配置。去AI仍为加入队列后处理。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}

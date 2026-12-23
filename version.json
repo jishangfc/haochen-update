@@ -1,8 +1,8 @@
 {
-    "version": "27.7.48",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.48/haochen_v27.7.48.zip",
-    "sha256": "6c38dfb625649fd30d664d11bfe566f418b2cdb4aee6e17e786dffbb9eb4b320",
-    "notes": "项目制去AI味改为入队后处理：勾选只记录任务意图不立刻改当前正文，加入项目时保存所选引擎方案强度，开始队列处理该任务前才执行并写回任务文案；失败不进入剪辑可重试。",
+    "version": "27.7.49",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.49/haochen_v27.7.49.zip",
+    "sha256": "f18b17be32338f1f8ba241c914f63cc8d86608775fe9d55835e6870edd538289",
+    "notes": "项目制文案区排版收紧：取消中间强弱下拉和下方额外框，保留原高度；在选择TXT与去AI味勾选之间新增去AI设置按钮，引擎、方案、强中弱全部在弹窗配置。去AI仍为加入队列后处理。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false
