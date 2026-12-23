@@ -1,9 +1,31 @@
 {
   "source": "GitHub Releases API（公开下载次数，含重复/机器人，不等于独立用户数）",
   "repo": "jishangfc/haochen-update",
-  "fetched_at": "2026-12-23 14:31:11",
-  "total_downloads": 138,
+  "fetched_at": "2026-12-23 14:39:43",
+  "total_downloads": 141,
   "releases": [
+    {
+      "tag": "v27.7.43",
+      "name": "HC超级智剪 v27.7.43 公测版",
+      "published_at": "2026-12-23T14:35:40Z",
+      "draft": false,
+      "prerelease": true,
+      "asset_downloads": [
+        {
+          "name": "haochen_v27.7.43.zip",
+          "size": 37000028,
+          "downloads": 0,
+          "updated_at": "2026-12-23T14:36:26Z"
+        },
+        {
+          "name": "version.json",
+          "size": 575,
+          "downloads": 0,
+          "updated_at": "2026-12-23T14:36:25Z"
+        }
+      ],
+      "downloads": 0
+    },
     {
       "tag": "v27.7.42",
       "name": "HC超级智剪 v27.7.42 公测版",
@@ -36,17 +58,17 @@
         {
           "name": "haochen_v27.7.41.zip",
           "size": 36998959,
-          "downloads": 0,
+          "downloads": 1,
           "updated_at": "2026-12-23T14:16:29Z"
         },
         {
           "name": "version.json",
           "size": 562,
-          "downloads": 0,
+          "downloads": 1,
           "updated_at": "2026-12-23T14:16:26Z"
         }
       ],
-      "downloads": 0
+      "downloads": 2
     },
     {
       "tag": "v27.7.40",
@@ -58,17 +80,17 @@
         {
           "name": "haochen_v27.7.40.zip",
           "size": 36998865,
-          "downloads": 0,
+          "downloads": 1,
           "updated_at": "2026-12-23T14:12:49Z"
         },
         {
           "name": "version.json",
           "size": 563,
-          "downloads": 0,
+          "downloads": 1,
           "updated_at": "2026-12-23T14:12:48Z"
         }
       ],
-      "downloads": 0
+      "downloads": 2
     },
     {
       "tag": "v27.7.39",
@@ -80,17 +102,17 @@
         {
           "name": "haochen_v27.7.39.zip",
           "size": 36997354,
-          "downloads": 0,
+          "downloads": 1,
           "updated_at": "2026-12-23T14:02:33Z"
         },
         {
           "name": "version.json",
           "size": 542,
-          "downloads": 0,
+          "downloads": 1,
           "updated_at": "2026-12-23T14:02:30Z"
         }
       ],
-      "downloads": 0
+      "downloads": 2
     },
     {
       "tag": "v27.7.38",
@@ -1851,22 +1873,6 @@
         }
       ],
       "downloads": 1
-    },
-    {
-      "tag": "v24.7.8",
-      "name": "v24.7.8",
-      "published_at": "2026-12-06T10:39:03Z",
-      "draft": false,
-      "prerelease": false,
-      "asset_downloads": [
-        {
-          "name": "haochen_v24.7.8.zip",
-          "size": 4692139,
-          "downloads": 3,
-          "updated_at": "2026-12-06T10:39:05Z"
-        }
-      ],
-      "downloads": 3
     }
   ]
 }
