@@ -1,8 +1,8 @@
 {
-    "version": "27.7.20",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.20/haochen_v27.7.20.zip",
-    "sha256": "fb49ff4afd497be05bcf8970be423aa5418bfad5b0cd34d3b8ca0c2fcb8b291e",
-    "notes": "修复克隆配音生成成功后analyze偶发找不到配音：立即复制内部voice_ready.wav稳定副本，主路径暂不可读时从已归档原创配音恢复；保留已有配音自动复用跳过克隆的续跑逻辑。包含今日神印VSR新版vsr_core.pyd核心更新。",
+    "version": "27.7.21",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.21/haochen_v27.7.21.zip",
+    "sha256": "69c0a2151804c399ae3bceaa65969d7402e204c9b18d95b86fc0546a79b968e9",
+    "notes": "HC视频转换新增独立批量图片压缩页面：顶部菜单批量图片压缩进入；支持JPG/PNG/WebP/BMP/TIFF/GIF，质量三档、输出格式可选，原文件同目录或指定目录、保留元数据、同名覆盖默认关、结果子文件夹、多线程逐文件状态和节省统计，完全本地离线。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false
