@@ -1,0 +1,9 @@
+{
+    "version": "27.7.28",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.28/haochen_v27.7.28.zip",
+    "sha256": "9374f0cc50811b69449b42b161ccc86650f76edb66cba68bed3b6f95120646e0",
+    "notes": "修复HC超级智剪启动器图标显示异常：重新使用原HC主程序图标。会员云端同步启动修复保持不变。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
