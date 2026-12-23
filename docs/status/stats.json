@@ -1,8 +1,8 @@
 {
   "source": "GitHub Releases API（公开下载次数，含重复/机器人，不等于独立用户数）",
   "repo": "jishangfc/haochen-update",
-  "fetched_at": "2026-12-23 14:39:43",
-  "total_downloads": 141,
+  "fetched_at": "2026-12-23 15:21:43",
+  "total_downloads": 145,
   "releases": [
     {
       "tag": "v27.7.43",
@@ -14,17 +14,17 @@
         {
           "name": "haochen_v27.7.43.zip",
           "size": 37000028,
-          "downloads": 0,
+          "downloads": 1,
           "updated_at": "2026-12-23T14:36:26Z"
         },
         {
           "name": "version.json",
           "size": 575,
-          "downloads": 0,
+          "downloads": 1,
           "updated_at": "2026-12-23T14:36:25Z"
         }
       ],
-      "downloads": 0
+      "downloads": 2
     },
     {
       "tag": "v27.7.42",
@@ -36,17 +36,17 @@
         {
           "name": "haochen_v27.7.42.zip",
           "size": 36999515,
-          "downloads": 0,
+          "downloads": 1,
           "updated_at": "2026-12-23T14:27:48Z"
         },
         {
           "name": "version.json",
           "size": 590,
-          "downloads": 0,
+          "downloads": 1,
           "updated_at": "2026-12-23T14:27:46Z"
         }
       ],
-      "downloads": 0
+      "downloads": 2
     },
     {
       "tag": "v27.7.41",
