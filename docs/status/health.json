@@ -1,43 +1,55 @@
 {
-  "expected": "27.7.41",
-  "checked_at": "2026-12-23 22:24:51",
+  "expected": "27.7.42",
+  "checked_at": "2026-12-23 14:31:10",
   "channels": [
     {
       "channel": "jsdelivr",
-      "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@593c051b21a2334ee27e2d5514797cc5cc0c882a/version.json",
-      "checked_at": "2026-12-23 22:24:50",
-      "ok": false,
-      "reason": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
-      "elapsed_ms": 303
+      "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@88edf830cb4f519339cfb59b37b80a548f3aab38/version.json",
+      "checked_at": "2026-12-23 14:30:57",
+      "ok": true,
+      "http": 200,
+      "version": "27.7.42",
+      "sha256": "bbcf02d01722b0763eb45030584c925256efc409501e20d40fe2a287e3bc7b02",
+      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.42/haochen_v27.7.42.zip",
+      "fresh": true,
+      "elapsed_ms": 116
     },
     {
       "channel": "github",
       "url": "https://raw.githubusercontent.com/jishangfc/haochen-update/main/version.json",
-      "checked_at": "2026-12-23 22:24:50",
-      "ok": false,
-      "reason": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
-      "elapsed_ms": 171
+      "checked_at": "2026-12-23 14:30:57",
+      "ok": true,
+      "http": 200,
+      "version": "27.7.42",
+      "sha256": "bbcf02d01722b0763eb45030584c925256efc409501e20d40fe2a287e3bc7b02",
+      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.42/haochen_v27.7.42.zip",
+      "fresh": true,
+      "elapsed_ms": 61
     },
     {
       "channel": "gitee",
       "url": "https://gitee.com/jiashangfc/haochen-update/raw/master/version.json",
-      "checked_at": "2026-12-23 22:24:50",
+      "checked_at": "2026-12-23 14:30:57",
       "ok": true,
       "http": 200,
-      "version": "27.7.41",
-      "sha256": "d2867910a6cf280379e8a16cf9c3332618b819129bbe3d17a8c903323d88428c",
-      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.41/haochen_v27.7.41.zip",
+      "version": "27.7.42",
+      "sha256": "bbcf02d01722b0763eb45030584c925256efc409501e20d40fe2a287e3bc7b02",
+      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.42/haochen_v27.7.42.zip",
       "fresh": true,
-      "elapsed_ms": 518
+      "elapsed_ms": 11066
     },
     {
       "channel": "server",
       "url": "https://hczhijian.cn/updates/version.json",
-      "checked_at": "2026-12-23 22:24:51",
-      "ok": false,
-      "reason": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>",
-      "elapsed_ms": 112
+      "checked_at": "2026-12-23 14:31:09",
+      "ok": true,
+      "http": 200,
+      "version": "27.7.42",
+      "sha256": "bbcf02d01722b0763eb45030584c925256efc409501e20d40fe2a287e3bc7b02",
+      "download_url": "https://hczhijian.cn/updates/haochen_v27.7.42.zip",
+      "fresh": true,
+      "elapsed_ms": 1854
     }
   ],
-  "all_fresh": false
+  "all_fresh": true
 }
