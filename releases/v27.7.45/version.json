@@ -1,0 +1,9 @@
+{
+    "version": "27.7.45",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.45/haochen_v27.7.45.zip",
+    "sha256": "198d75aafd3524844a7581af70b334526819ad966dc309d38b128d8663b4d910",
+    "notes": "HC爆文改写自定义流程改为勾选中文步骤名称，取消数字输入；生成结果自动清理标题；项目制去AI味可选HC降AI味或HC智媒并配置方案强度；修复弹窗设置显示并新增环境检测开关。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
