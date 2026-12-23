@@ -1,8 +1,8 @@
 {
-    "version": "27.7.7",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.7/haochen_v27.7.7.zip",
-    "sha256": "2869e01603b82b08d500dc851bd49643f685f550642eb7070136803a932b68f0",
-    "notes": "显示修复+会员中心焕新：修复HC爆文改写『精选标题·10个』被压住、『鉴定结果』与状态大字重叠裁切；重置后等待检测文字恢复深色。会员中心重做为清晰卡片式界面：深青渐变头图、权益状态卡、机器码独立卡与复制按钮、三步指引；登录同步成功明确显示绿色『✓ 登录并同步成功！』及顶部『✓ 刚刚登录成功』。并入神隐水印净界VSR新版GUI。",
+    "version": "27.7.8",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.8/haochen_v27.7.8.zip",
+    "sha256": "3671711b852cd46a70540abc5a155cb2f79a1aa57327144efbc8a1569cf02115",
+    "notes": "封面工坊重做：修复预览黑屏，原视频离线时显示带标记的示例预览并提示检查视频路径；四分区卡片布局、状态提示、等比大图预览、防抖重绘、换一张画面轮换多时间点；修复长标题被缩成极小字或截断（均衡分行）；新增8款离线风格，共18款。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false

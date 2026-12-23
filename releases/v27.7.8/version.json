@@ -1,0 +1,9 @@
+{
+    "version": "27.7.8",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.8/haochen_v27.7.8.zip",
+    "sha256": "3671711b852cd46a70540abc5a155cb2f79a1aa57327144efbc8a1569cf02115",
+    "notes": "封面工坊重做：修复预览黑屏，原视频离线时显示带标记的示例预览并提示检查视频路径；四分区卡片布局、状态提示、等比大图预览、防抖重绘、换一张画面轮换多时间点；修复长标题被缩成极小字或截断（均衡分行）；新增8款离线风格，共18款。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
