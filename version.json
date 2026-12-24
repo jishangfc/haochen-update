@@ -1,8 +1,8 @@
 {
-    "version": "27.7.53",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.53/haochen_v27.7.53.zip",
-    "sha256": "0117bc10726fcb6d221959939354466dd73a8a8b9eea8f4f9e76101e0102ee62",
-    "notes": "更新安装更稳：加入事务式完整性校验和失败自动回滚，保留旧版本并逐项确认，避免新旧界面混用；升级线路改用轻量稳定元数据线路，故障后自动切换，已是最新不再重复下载。",
+    "version": "27.7.54",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.54/haochen_v27.7.54.zip",
+    "sha256": "d4261595c59eae0bbef3bfe73c084af1ea76ff0270d5a057df0de0667e398306",
+    "notes": "HC STUDIO焕新原创：修复YuE2刚启动调度器未就绪导致失败，自动等待重试并给明确预热提示；新增自动选择曲风模式，按原曲分析智能切换现代流行/国风/摇滚/电子/民谣/R&B/钢琴抒情，也支持用户输入自定义提示词。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false
