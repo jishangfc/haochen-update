@@ -1,50 +1,50 @@
 {
   "expected": "27.7.53",
-  "checked_at": "2026-12-24 02:16:29",
+  "checked_at": "2026-12-24 02:19:30",
   "channels": [
     {
       "channel": "jsdelivr",
-      "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@fa43604f6fc6895c99a61aad1f6fb5bb94986242/version.json",
-      "checked_at": "2026-12-24 02:16:25",
+      "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@8626b6888611231f51e8693eb2807e16dab49b38/version.json",
+      "checked_at": "2026-12-24 02:19:27",
       "ok": true,
       "http": 200,
       "version": "27.7.53",
       "sha256": "0117bc10726fcb6d221959939354466dd73a8a8b9eea8f4f9e76101e0102ee62",
       "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.53/haochen_v27.7.53.zip",
       "fresh": true,
-      "elapsed_ms": 447
+      "elapsed_ms": 487
     },
     {
       "channel": "github",
       "url": "https://raw.githubusercontent.com/jishangfc/haochen-update/main/version.json",
-      "checked_at": "2026-12-24 02:16:26",
+      "checked_at": "2026-12-24 02:19:27",
       "ok": true,
       "http": 200,
       "version": "27.7.53",
       "sha256": "0117bc10726fcb6d221959939354466dd73a8a8b9eea8f4f9e76101e0102ee62",
       "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.53/haochen_v27.7.53.zip",
       "fresh": true,
-      "elapsed_ms": 124
+      "elapsed_ms": 130
     },
     {
       "channel": "gitee",
       "url": "https://gitee.com/jiashangfc/haochen-update-metadata/raw/master/version.json",
-      "checked_at": "2026-12-24 02:16:26",
+      "checked_at": "2026-12-24 02:19:27",
       "ok": false,
       "reason": "HTTP Error 403: Forbidden",
-      "elapsed_ms": 2276
+      "elapsed_ms": 1338
     },
     {
       "channel": "server",
       "url": "https://hczhijian.cn/updates/version.json",
-      "checked_at": "2026-12-24 02:16:28",
+      "checked_at": "2026-12-24 02:19:29",
       "ok": true,
       "http": 200,
       "version": "27.7.53",
       "sha256": "0117bc10726fcb6d221959939354466dd73a8a8b9eea8f4f9e76101e0102ee62",
       "download_url": "https://hczhijian.cn/updates/haochen_v27.7.53.zip",
       "fresh": true,
-      "elapsed_ms": 1117
+      "elapsed_ms": 779
     }
   ],
   "all_fresh": false
