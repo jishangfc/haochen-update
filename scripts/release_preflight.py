@@ -111,7 +111,7 @@ def main():
     # v27.7.63 真实窗口截图基线人工确认门禁
     try:
         uid=ROOT/'ui_regression'
-        for nm in ['main','project','cover','deai','rewrite','batch','workflow','receipt']:
+        for nm in ['main','project','cover','deai','rewrite','batch','workflow','receipt','audio','export','popups','update','changelog']:
             base=uid/('baseline_main.png' if nm=='main' else (nm+'_baseline.png')); apv=uid/(nm+'_approval_v'+ver+'.json')
             if not base.exists() or not apv.exists(): issues.append('UI回归 '+nm+' 当前版本未完成真实窗口截图人工确认（缺baseline/approval）'); continue
             _a=json.loads(apv.read_text(encoding='utf-8')); _bhash=hashlib.sha256(base.read_bytes()).hexdigest()

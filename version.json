@@ -1,8 +1,8 @@
 {
-    "version": "27.7.66",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.66/haochen_v27.7.66.zip",
-    "sha256": "c5776bd1e1a65b4b91c4994a6cacbbfacf023d0f5ccc43c46d303e0d845f9d60",
-    "notes": "修复快捷工作流子窗口未自动选中自定义流程：独立队列启动时读取主队列中的自定义模式定义并预选，任务数据仍独立保存；右侧面板与头部控件位置修正。",
+    "version": "27.7.67",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.67/haochen_v27.7.67.zip",
+    "sha256": "55902180547fb2ddda9dbd49f0ee1e626ae2d79227c95eb963097e9024e263bc",
+    "notes": "隐藏被任务状态区盖住、只在底部露出残影的旧日志框；真实控件回归扩展到输入框/下拉框/列表等非按钮控件，并只对启用控件判断遮挡。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false
