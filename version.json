@@ -1,8 +1,8 @@
 {
-    "version": "27.7.80",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.80/haochen_v27.7.80.zip",
-    "sha256": "d1672c6a303d387c570d32cf99e7826d1d55eeaad7f9b962bb0ba3fa268c6a10",
-    "notes": "云端会员服务升级：优化新旧版本授权凭证的智能衔接，让新版客户端自动使用新一代安全凭证，旧版客户端继续正常使用。",
+    "version": "27.7.81",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.81/haochen_v27.7.81.zip",
+    "sha256": "f3a4800a3a2df7d585fb5b31c923d5d9e179acf0a50126bb6c5d9730e55b5241",
+    "notes": "客户公告显示修复：富文本公告窗口和页面按钮正常显示，改进公告浏览与链接打开体验。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false
