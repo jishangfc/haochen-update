@@ -18,7 +18,7 @@ def main():
   gp=gray_record_path(); rec=json.loads(gp.read_text(encoding='utf-8-sig'))
   zipsha=hashlib.sha256(z.read_bytes()).hexdigest()
   if str(rec.get('version'))!=ver or rec.get('sha256')!=zipsha: raise RuntimeError('灰度记录不是当前版本或ZIP哈希不符，拒绝verified')
-  if rec.get('status') not in ('staged','verified'): raise RuntimeError('灰度记录状态不是staged：'+str(rec.get('status')))
+  if rec.get('status') not in ('staged','verified','promoted'): raise RuntimeError('灰度记录状态不是staged/verified/promoted：'+str(rec.get('status')))
   inst=(P.APP/'version.txt').read_text(encoding='utf-8-sig').strip()
   if inst!=ver: raise RuntimeError('测试机当前安装版本不是%s（实际%s），不能标记灰度通过'%(ver,inst))
   pend=Path(os.environ['APPDATA'])/'HCEditing'/'pending_update.json'
@@ -28,7 +28,12 @@ def main():
   import zipfile
   with zipfile.ZipFile(z) as zz:
    if hashlib.sha256(zz.read('workbench.vault')).hexdigest()!=hashlib.sha256((P.APP/'workbench.vault').read_bytes()).hexdigest(): raise RuntimeError('测试机workbench.vault与灰度ZIP不一致，拒绝verified')
-  rec['status']='verified'; rec['verifiedAt']=time.strftime('%Y-%m-%d %H:%M:%S'); gp.write_text(json.dumps(rec,ensure_ascii=False,indent=2),encoding='utf-8'); print('GRAY_VERIFIED version='+ver); return
+  # P0 hard gate: every installed release file must byte-match the ZIP, plus version/UI-selfcheck/pending state.
+  gate=subprocess.run([sys.executable,'-X','utf8',str(HERE/'verify_installed_release.py'),'--zip',str(z),'--root',str(P.APP),'--version',ver,'--bootlog',str(blog),'--pending',str(pend)],capture_output=True,text=True,encoding='utf-8',errors='replace',timeout=300)
+  print(gate.stdout.strip())
+  if gate.returncode!=0: raise RuntimeError('安装后逐文件硬门禁失败，拒绝verified；详见上方errors')
+  if rec.get('status')!='promoted': rec['status']='verified'
+  rec['verifiedAt']=time.strftime('%Y-%m-%d %H:%M:%S'); rec['lastHardGateAt']=rec['verifiedAt']; gp.write_text(json.dumps(rec,ensure_ascii=False,indent=2),encoding='utf-8'); print('GRAY_VERIFIED version='+ver+' status='+str(rec.get('status'))); return
  pf=subprocess.run([sys.executable,'-X','utf8',str(HERE/'release_preflight.py'),ver],capture_output=True,text=True,encoding='utf-8',errors='replace',timeout=600)
  print(pf.stdout.strip()); 
  if pf.returncode!=0: raise RuntimeError('灰度包未通过preflight，已拒绝上传')

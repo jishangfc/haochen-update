@@ -1,0 +1,9 @@
+{
+    "version": "27.7.72",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.72/haochen_v27.7.72.zip",
+    "sha256": "bcfe57a1e9c16a43c3e4dec0e6d1f2dab926aeacf2e403bc5839cf1c9335c899",
+    "notes": "修复项目制克隆配音点击开始队列时的路径错误，克隆配音改为按当前选择的引擎自动启动；继续保留授权状态提示、离线授权与公告提醒等改进。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
