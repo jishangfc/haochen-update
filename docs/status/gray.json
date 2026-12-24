@@ -1,11 +1,11 @@
 {
-  "version": "27.7.76",
-  "sha256": "467abb00b5aa7129a3d2b7474276611fedbe8e4886a1761bcb383f0431580d98",
+  "version": "27.7.77",
+  "sha256": "efb8bcb58e217c8eb0899ff2303c23db8e2368f1c59be54089263ebc858f6c85",
   "url": "https://hczhijian.cn/updates/gray/version.json",
-  "zip_url": "https://hczhijian.cn/updates/gray/haochen_v27.7.76.zip",
-  "stagedAt": "2026-12-25 00:02:25",
+  "zip_url": "https://hczhijian.cn/updates/gray/haochen_v27.7.77.zip",
+  "stagedAt": "2026-12-25 00:25:57",
   "status": "verified",
   "publicUntouched": true,
-  "verifiedAt": "2026-12-25 00:02:25",
-  "lastHardGateAt": "2026-12-25 00:02:25"
+  "verifiedAt": "2026-12-25 00:25:57",
+  "lastHardGateAt": "2026-12-25 00:25:57"
 }

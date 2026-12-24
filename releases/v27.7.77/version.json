@@ -1,0 +1,9 @@
+{
+    "version": "27.7.77",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.77/haochen_v27.7.77.zip",
+    "sha256": "efb8bcb58e217c8eb0899ff2303c23db8e2368f1c59be54089263ebc858f6c85",
+    "notes": "云端会员租约自动迁移：专业/工作室旧会员打开新版自动刷新租约；基础/创作旧会员当前租约到期前保持原权益不突然收权，到期后自动续租并按新分级；离线时不影响已有离线授权。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
