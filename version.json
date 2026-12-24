@@ -1,8 +1,8 @@
 {
-    "version": "27.7.73",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.73/haochen_v27.7.73.zip",
-    "sha256": "7cd570e8037ab18b4d8913090629c81c31c1e33431e78983c870a0e2aa9c40cd",
-    "notes": "封面工坊支持把文本文案拖进窗口或标题框，自动读取首行标题/文件名并立即预览；支持 txt/md/docx 等常见文本格式，也可继续手动编辑标题。",
+    "version": "27.7.74",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.74/haochen_v27.7.74.zip",
+    "sha256": "9255c07fc8e6ef053d1f34fab47b05056ba13a494565ae29f521d236136b5854",
+    "notes": "自定义改写流程可以不选第1阶段原创改写：开始前提醒请使用自己的原创文章，确认后直接把您已有的原稿交给后续去AI味、通顺度、校阅等步骤；标题写作任务仍保留原创成文要求。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false
