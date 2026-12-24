@@ -1,8 +1,8 @@
 {
-    "version": "27.7.67",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.67/haochen_v27.7.67.zip",
-    "sha256": "55902180547fb2ddda9dbd49f0ee1e626ae2d79227c95eb963097e9024e263bc",
-    "notes": "隐藏被任务状态区盖住、只在底部露出残影的旧日志框；真实控件回归扩展到输入框/下拉框/列表等非按钮控件，并只对启用控件判断遮挡。",
+    "version": "27.7.69",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.69/haochen_v27.7.69.zip",
+    "sha256": "855c2364177d6c3675524ad5307d8ff074be0d55a9c64830e3dd45ef9bf2b96c",
+    "notes": "修复完整安装后影音工具箱无法启动：内置运行环境自动修复，虚拟环境指向随包运行环境；修复多处旧电脑路径，项目制等不再报找不到G盘。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false

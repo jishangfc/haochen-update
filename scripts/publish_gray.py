@@ -9,10 +9,26 @@ def run(a):
  r=subprocess.run(a,capture_output=True,text=True,encoding='utf-8',errors='replace',timeout=120)
  if r.returncode!=0: raise RuntimeError((r.stderr or r.stdout)[-500:])
  return r
+def gray_record_path(): return OPS/'docs'/'status'/'gray.json'
 def main():
  ver=sys.argv[1].strip() if len(sys.argv)>1 and not sys.argv[1].startswith('--') else (OPS/'version.txt').read_text(encoding='utf-8-sig').strip()
  z=P.OUT/('haochen_v%s.zip'%ver); m=P.OUT/'update_manifest.json'
  if not z.is_file(): raise RuntimeError('找不到灰度ZIP '+str(z))
+ if '--mark-verified' in sys.argv:
+  gp=gray_record_path(); rec=json.loads(gp.read_text(encoding='utf-8-sig'))
+  zipsha=hashlib.sha256(z.read_bytes()).hexdigest()
+  if str(rec.get('version'))!=ver or rec.get('sha256')!=zipsha: raise RuntimeError('灰度记录不是当前版本或ZIP哈希不符，拒绝verified')
+  if rec.get('status') not in ('staged','verified'): raise RuntimeError('灰度记录状态不是staged：'+str(rec.get('status')))
+  inst=(P.APP/'version.txt').read_text(encoding='utf-8-sig').strip()
+  if inst!=ver: raise RuntimeError('测试机当前安装版本不是%s（实际%s），不能标记灰度通过'%(ver,inst))
+  pend=Path(os.environ['APPDATA'])/'HCEditing'/'pending_update.json'
+  if pend.exists(): raise RuntimeError('测试机仍有pending_update.json（首次启动尚未确认），不能标记灰度通过')
+  blog=P.APP/'workbench_boot.log'; btxt=blog.read_text(encoding='utf-8',errors='ignore') if blog.exists() else ''
+  if ('新版首次启动UI自检通过 v'+ver) not in btxt: raise RuntimeError('workbench_boot.log没有%s的首次启动UI自检通过记录，拒绝verified'%ver)
+  import zipfile
+  with zipfile.ZipFile(z) as zz:
+   if hashlib.sha256(zz.read('workbench.vault')).hexdigest()!=hashlib.sha256((P.APP/'workbench.vault').read_bytes()).hexdigest(): raise RuntimeError('测试机workbench.vault与灰度ZIP不一致，拒绝verified')
+  rec['status']='verified'; rec['verifiedAt']=time.strftime('%Y-%m-%d %H:%M:%S'); gp.write_text(json.dumps(rec,ensure_ascii=False,indent=2),encoding='utf-8'); print('GRAY_VERIFIED version='+ver); return
  pf=subprocess.run([sys.executable,'-X','utf8',str(HERE/'release_preflight.py'),ver],capture_output=True,text=True,encoding='utf-8',errors='replace',timeout=600)
  print(pf.stdout.strip()); 
  if pf.returncode!=0: raise RuntimeError('灰度包未通过preflight，已拒绝上传')

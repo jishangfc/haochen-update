@@ -1,0 +1,9 @@
+{
+    "version": "27.7.69",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.69/haochen_v27.7.69.zip",
+    "sha256": "855c2364177d6c3675524ad5307d8ff074be0d55a9c64830e3dd45ef9bf2b96c",
+    "notes": "修复完整安装后影音工具箱无法启动：内置运行环境自动修复，虚拟环境指向随包运行环境；修复多处旧电脑路径，项目制等不再报找不到G盘。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}

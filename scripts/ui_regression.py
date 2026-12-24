@@ -20,7 +20,7 @@ def windows(prefix='HC超级智剪 v'):
   return True
  u.EnumWindows(EnumProc(cb),0);return out
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--approve',action='store_true');ap.add_argument('--name',default='main');ap.add_argument('--prefix',default='HC超级智剪 v');ap.add_argument('--wait',type=float,default=0);a=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument('--approve',action='store_true');ap.add_argument('--bootstrap',action='store_true');ap.add_argument('--name',default='main');ap.add_argument('--prefix',default='HC超级智剪 v');ap.add_argument('--wait',type=float,default=0);a=ap.parse_args()
  nm=a.name; hs=windows(a.prefix); _deadline=time.time()+a.wait
  while not hs and time.time()<_deadline:
   time.sleep(0.15); hs=windows(a.prefix)
@@ -91,12 +91,15 @@ def main():
  if missing: print('MISSING',missing[:10])
  if over or out or occl or missing: return 3
  base=UID/(('%s_baseline.png'%nm) if nm!='main' else 'baseline_main.png'); approval=UID/('%s_approval_v%s.json'%(nm,ver)); changed=False
- if a.approve or not base.exists():
+ if a.approve or (a.bootstrap and not base.exists()):
   img.save(base); approval.write_text(json.dumps({'version':ver,'approvedAt':time.strftime('%Y-%m-%d %H:%M:%S'),'approvedBy':'human-confirm-required','sha256':hashlib.sha256(base.read_bytes()).hexdigest(),'buttonCount':len(btns),'controlCount':len(rows)},ensure_ascii=False,indent=2),encoding='utf-8'); print('UI_BASELINE_APPROVED version='+ver); return 0
+ if not base.exists():
+  print('UI_BASELINE_MISSING require explicit --approve for new window'); return 4
  b=Image.open(base).convert('RGB')
  if b.size!=img.size: print('UI_SCREENSHOT_CHANGED size %s -> %s'%(b.size,img.size)); return 4
  g1=b.convert('L').resize((320,200));g2=img.convert('L').resize((320,200));d=ImageChops.difference(g1,g2);h=d.histogram();n=sum(h);mean=sum(i*v for i,v in enumerate(h))/max(1,n);ratio=sum(h[20:])/max(1,n)
  print('UI_SCREENSHOT_DIFF mean=%.2f changed_ratio=%.4f'%(mean,ratio))
  if mean>2.0 or ratio>0.035: print('UI_SCREENSHOT_CHANGED require manual --approve');return 4
+ approval.write_text(json.dumps({'version':ver,'verifiedAt':time.strftime('%Y-%m-%d %H:%M:%S'),'approvedBy':'auto-compare-pass','sha256':hashlib.sha256(base.read_bytes()).hexdigest(),'buttonCount':len(btns),'controlCount':len(rows),'screenshotDiffMean':round(mean,3),'changedRatio':round(ratio,5)},ensure_ascii=False,indent=2),encoding='utf-8')
  print('UI_REGRESSION_OK version='+ver);return 0
 if __name__=='__main__':sys.exit(main())
