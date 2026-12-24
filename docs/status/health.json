@@ -1,23 +1,23 @@
 {
   "expected": "27.7.78",
-  "checked_at": "2026-12-24 17:11:41",
+  "checked_at": "2026-12-24 17:14:05",
   "channels": [
     {
       "channel": "jsdelivr",
-      "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@e9b4bd6c37f2d7c0f907bd6d68001ab666a7b67d/version.json",
-      "checked_at": "2026-12-24 17:11:36",
+      "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@43e30add9913eeef4cadc7d2b8569dc09e47b1d8/version.json",
+      "checked_at": "2026-12-24 17:14:00",
       "ok": true,
       "http": 200,
       "version": "27.7.78",
       "sha256": "45653d76a1b132a146c6f968dc447d11546db7fb259a3277d9fef15b063b115d",
       "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.78/haochen_v27.7.78.zip",
       "fresh": true,
-      "elapsed_ms": 438
+      "elapsed_ms": 551
     },
     {
       "channel": "github",
       "url": "https://github.com/jishangfc/haochen-update/releases/latest/download/version.json",
-      "checked_at": "2026-12-24 17:11:36",
+      "checked_at": "2026-12-24 17:14:00",
       "ok": true,
       "http": 200,
       "version": "27.7.77",
@@ -25,31 +25,31 @@
       "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.77/haochen_v27.7.77.zip",
       "fresh": false,
       "reason": "通道在线但版本较旧，尚未发布 27.7.78",
-      "elapsed_ms": 344
+      "elapsed_ms": 308
     },
     {
       "channel": "gitee",
       "url": "https://gitee.com/jiashangfc/haochen-update-metadata/raw/master/version.json",
-      "checked_at": "2026-12-24 17:11:37",
+      "checked_at": "2026-12-24 17:14:01",
       "ok": true,
       "http": 200,
       "version": "27.7.78",
       "sha256": "45653d76a1b132a146c6f968dc447d11546db7fb259a3277d9fef15b063b115d",
       "download_url": "https://gitee.com/jiashangfc/haochen-update-metadata/releases/download/v27.7.78/haochen_v27.7.78.zip",
       "fresh": true,
-      "elapsed_ms": 3004
+      "elapsed_ms": 3829
     },
     {
       "channel": "server",
       "url": "https://hczhijian.cn/updates/version.json",
-      "checked_at": "2026-12-24 17:11:40",
+      "checked_at": "2026-12-24 17:14:04",
       "ok": true,
       "http": 200,
       "version": "27.7.78",
       "sha256": "45653d76a1b132a146c6f968dc447d11546db7fb259a3277d9fef15b063b115d",
       "download_url": "https://hczhijian.cn/updates/haochen_v27.7.78.zip",
       "fresh": true,
-      "elapsed_ms": 765
+      "elapsed_ms": 835
     }
   ],
   "all_fresh": false
