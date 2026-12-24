@@ -4,6 +4,7 @@
   "url": "https://hczhijian.cn/updates/gray/version.json",
   "zip_url": "https://hczhijian.cn/updates/gray/haochen_v27.7.62.zip",
   "stagedAt": "2026-12-24 11:58:05",
-  "status": "staged",
-  "publicUntouched": true
+  "status": "promoted",
+  "publicUntouched": true,
+  "promotedAt": "2026-12-24 12:08:32"
 }

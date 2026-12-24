@@ -108,6 +108,16 @@ def main():
             if cnum<13 or len(uniq)<49: issues.append('UI回归 影音工具箱分类/入口数量异常 cats=%s tools=%s'%(cnum,len(uniq)))
         for key,desc in [('自动批量工作流','工作流卡片区标题'),('$wfFlow=New-Object System.Windows.Forms.FlowLayoutPanel','工作流卡片容器'),('HC_REWRITE_WORKFLOW_ID','快捷方式独立实例ID'),('ai_workflows','快捷方式独立队列目录'),('标准批量改写','标准批量卡片')]: ui_need(ai,key,key,desc)
     except Exception as e: issues.append('UI回归检查异常：'+str(e)[:200])
+    # v27.7.63 真实窗口截图基线人工确认门禁
+    try:
+        uid=ROOT/'ui_regression'
+        for nm in ['main','project','cover','deai','rewrite']:
+            base=uid/('baseline_main.png' if nm=='main' else (nm+'_baseline.png')); apv=uid/(nm+'_approval_v'+ver+'.json')
+            if not base.exists() or not apv.exists(): issues.append('UI回归 '+nm+' 当前版本未完成真实窗口截图人工确认（缺baseline/approval）'); continue
+            _a=json.loads(apv.read_text(encoding='utf-8')); _bhash=hashlib.sha256(base.read_bytes()).hexdigest()
+            if str(_a.get('version'))!=str(ver): issues.append('UI回归 '+nm+' approval版本不符')
+            if str(_a.get('sha256'))!=_bhash: issues.append('UI回归 '+nm+' 基准截图与approval哈希不符（图被改未重新确认）')
+    except Exception as e: issues.append('UI回归 approval检查异常：'+str(e)[:160])
     if issues:
         print('PREFLIGHT_FAIL version=%s issues=%d'%(ver,len(issues)))
         for x in issues[:30]: print(' - '+x)
