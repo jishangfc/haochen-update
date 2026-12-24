@@ -1,9 +1,31 @@
 {
   "source": "GitHub Releases API（公开下载次数，含重复/机器人，不等于独立用户数）",
   "repo": "jishangfc/haochen-update",
-  "fetched_at": "2026-12-24 04:58:42",
+  "fetched_at": "2026-12-24 05:56:45",
   "total_downloads": 18,
   "releases": [
+    {
+      "tag": "v27.7.69",
+      "name": "HC超级智剪 v27.7.69 公测版",
+      "published_at": "2026-12-24T05:53:07Z",
+      "draft": false,
+      "prerelease": true,
+      "asset_downloads": [
+        {
+          "name": "haochen_v27.7.69.zip",
+          "size": 56029873,
+          "downloads": 0,
+          "updated_at": "2026-12-24T05:53:17Z"
+        },
+        {
+          "name": "version.json",
+          "size": 576,
+          "downloads": 0,
+          "updated_at": "2026-12-24T05:53:18Z"
+        }
+      ],
+      "downloads": 0
+    },
     {
       "tag": "v27.7.67",
       "name": "HC超级智剪 v27.7.67 公测版",
@@ -14,17 +36,17 @@
         {
           "name": "haochen_v27.7.67.zip",
           "size": 37061968,
-          "downloads": 0,
+          "downloads": 1,
           "updated_at": "2026-12-24T04:56:13Z"
         },
         {
           "name": "version.json",
           "size": 571,
-          "downloads": 0,
+          "downloads": 1,
           "updated_at": "2026-12-24T04:56:11Z"
         }
       ],
-      "downloads": 0
+      "downloads": 2
     },
     {
       "tag": "v27.7.66",
@@ -208,21 +230,8 @@
       "published_at": "2026-12-24T02:40:07Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.54.zip",
-          "size": 37029257,
-          "downloads": 1,
-          "updated_at": "2026-12-24T02:41:10Z"
-        },
-        {
-          "name": "version.json",
-          "size": 669,
-          "downloads": 1,
-          "updated_at": "2026-12-24T02:41:09Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.53",
@@ -1020,15 +1029,6 @@
       "tag": "v24.9.9",
       "name": "v24.9.9",
       "published_at": "2026-12-07T01:43:45Z",
-      "draft": false,
-      "prerelease": false,
-      "asset_downloads": [],
-      "downloads": 0
-    },
-    {
-      "tag": "v24.9.8",
-      "name": "v24.9.8",
-      "published_at": "2026-12-07T01:32:52Z",
       "draft": false,
       "prerelease": false,
       "asset_downloads": [],
