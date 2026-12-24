@@ -1,0 +1,9 @@
+{
+    "version": "27.7.84",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.84/haochen_v27.7.84.zip",
+    "sha256": "3a09b712f6637b3647251a1b9e8c00074bde504cc50b6d4e148c5c8caa70b524",
+    "notes": "环境体验优化：启动后自动清理引导阶段产生的旧字节码缓存，统一整理可重建缓存，环境检查准确显示残留数量。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
