@@ -1,0 +1,9 @@
+{
+    "version": "27.7.66",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.66/haochen_v27.7.66.zip",
+    "sha256": "c5776bd1e1a65b4b91c4994a6cacbbfacf023d0f5ccc43c46d303e0d845f9d60",
+    "notes": "修复快捷工作流子窗口未自动选中自定义流程：独立队列启动时读取主队列中的自定义模式定义并预选，任务数据仍独立保存；右侧面板与头部控件位置修正。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
