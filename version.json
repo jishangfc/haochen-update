@@ -1,8 +1,8 @@
 {
-    "version": "27.7.57",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.57/haochen_v27.7.57.zip",
-    "sha256": "3a4cf74eafd019ba86b8c1eadfa21516511ca6d37671b59bb0de2ec6a6f8fff1",
-    "notes": "HC爆文改写主窗口右侧新增自动批量工作流快捷卡片区：自定义模式自动变成彩色卡片，点开直接用；每个快捷方式独立进程和独立队列数据，可同时多开；保留标准批量入口。",
+    "version": "27.7.58",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.58/haochen_v27.7.58.zip",
+    "sha256": "6815c84933ed64b10a14e437d1b33386f6b3d11b74166b9b4a368df903c7b214",
+    "notes": "升级增加首次启动自检：安装后保留旧版回滚文件，新版打开关键界面正常才确认；若新版首次启动失败，下次启动自动恢复旧版并重启。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false

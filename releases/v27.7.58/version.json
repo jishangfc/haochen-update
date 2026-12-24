@@ -1,0 +1,9 @@
+{
+    "version": "27.7.58",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.58/haochen_v27.7.58.zip",
+    "sha256": "6815c84933ed64b10a14e437d1b33386f6b3d11b74166b9b4a368df903c7b214",
+    "notes": "升级增加首次启动自检：安装后保留旧版回滚文件，新版打开关键界面正常才确认；若新版首次启动失败，下次启动自动恢复旧版并重启。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
