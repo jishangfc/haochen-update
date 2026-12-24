@@ -1,0 +1,9 @@
+{
+    "version": "27.7.55",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.55/haochen_v27.7.55.zip",
+    "sha256": "4db8e6e5d8e121f680c06f49f1a74f8bb2a11afd7b23b1403f856c48471d26fd",
+    "notes": "改写流程回执重排：底部按钮错位遮挡修复；改写前与改写后用不同底色标签明显区分；右下角大号相似度分级提示；顶部步骤名称可点击跳转并自动滚动到对应记录。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/9bbfc09691cb",
+    "force": false
+}
