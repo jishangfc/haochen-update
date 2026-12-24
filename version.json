@@ -1,8 +1,8 @@
 {
-    "version": "27.7.61",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.61/haochen_v27.7.61.zip",
-    "sha256": "f46b69e0adf972388187c5a8ba02faeb78406515dfe5c8344dc244579c6f90db",
-    "notes": "更新包校验工具补齐进升级负载；首次启动自检真实回滚链路验证通过，界面自检判定修正。",
+    "version": "27.7.62",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.62/haochen_v27.7.62.zip",
+    "sha256": "a95651ab0a0da8e0429d6bf79b98334e1a508b198b7e08abf9419bcec431bf01",
+    "notes": "建立灰度验证版本：用于验证测试机先更新、首次启动自检通过后再全量发布。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false

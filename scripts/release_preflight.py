@@ -73,6 +73,41 @@ def main():
                         _p=json.loads(zz.read('assets/secure/hc_ai_suite.manifest.json').decode('utf-8-sig')); _act=sha(zz.read('assets/secure/hc_ai_suite.hcvault'))
                         if _p.get('vault_sha256')!=_act: issues.append('发布包AI密文库与包内manifest vault_sha256不符')
                         if (a.get('files') or {})!=((_p.get('files') or {})): issues.append('私有源码与发布包AI密文库模块哈希不一致')
+    # ===== v27.7.62 自动UI结构回归：关键界面/交互意图一旦被回归就禁止发布 =====
+    try:
+        ws=src
+        ai=(ADMIN/'发布工程'/'security'/'plain'/'AI原创改写.ps1').read_text(encoding='utf-8-sig')
+        def ui_need(scope,name,needle,desc):
+            if needle not in scope: issues.append('UI回归 '+desc+'（缺：'+name+'）')
+        ui_need(ws,'title-empty','$tbTitle = New-Object System.Windows.Forms.TextBox','封面标题输入框')
+        if "Text = ''; try { $tbTitle.PlaceholderText" not in ws: issues.append('UI回归 封面标题框不再默认清空/无测试提示')
+        ui_need(ws,'line-mode','$cbLineMode = New-Object System.Windows.Forms.ComboBox','封面标题段数自动/2/3下拉')
+        if "foreach($lm in @('自动','2段','3段'))" not in ws: issues.append('UI回归 封面段数选项缺自动/2段/3段')
+        ui_need(ws,'split-desired','-Desired $wantSeg','封面AI改写读取选中段数')
+        if "if ($sv.PSObject.Properties['title'] -and $sv.title)" in ws: issues.append('UI回归 封面仍从预设恢复旧标题')
+        ui_need(ws,'proj-deai-btn','$btnProjDeaiCfg = TButton $gTxt','项目制去AI设置入口')
+        ui_need(ws,'proj-deai-queue','PROJECT_DEAI_DONE','项目制去AI排队处理标记')
+        ui_need(ws,'proj-deai-bridge','Invoke-ProjDeaiBridge','项目制HC/智媒桥接调用')
+        i=ws.find('$btnDeai.Add_CheckedChanged({'); j=ws.find('function Clear-GpuNow {',i)
+        if i<0 or j<0 or 'Invoke-ProjDeaiBridge' in ws[i:j] or 'Invoke-RestMethod' in ws[i:j]: issues.append('UI回归 项目制去AI勾选立即改写仍然存在')
+        if '$script:stCatDefs.Count -ge 13' not in ws: issues.append('UI回归 首次启动UI自检不再检查13分类')
+        ui_need(ai,'rpt-size','System.Drawing.Size(1220,910)','改写回执窗口加宽版')
+        ui_need(ai,'sim-big','$simBig=New-Object System.Windows.Forms.Label','回执醒目相似度')
+        ui_need(ai,'before-color','FromArgb(255,248,228)','改写前暖色底')
+        ui_need(ai,'after-color','FromArgb(227,248,238)','改写后绿色底')
+        ui_need(ai,'chip-nav','foreach($chipNav in $chips)','回执步骤标签点击导航')
+        ui_need(ai,'btn-close-bounds',"$btnFlowClose.Text='关闭'; $btnFlowClose.SetBounds(1046,870,106,34)",'回执关闭按钮防重叠位置')
+        ui_need(ai,'btn-before-bounds',"$cb4.Text='采用「改写前」（反悔此步）'; $cb4.SetBounds(584,870,220,34)",'回执反悔按钮防重叠位置')
+        if 1046<812+220 or 812+220>1032: issues.append('UI回归 回执底部按钮区间发生重叠/越界')
+        ta=ws.find('$script:stCatDefs = @('); tb=ws.find('$script:stHeader = New-Object',ta)
+        if ta<0 or tb<0: issues.append('UI回归 未找到影音工具箱stCatDefs')
+        else:
+            blk=ws[ta:tb]; cnum=blk.count('@{ name ='); toolnames=[]
+            for mm in re.finditer(r'tools\s*=\s*@\(([^\n]*)\)',blk): toolnames += re.findall(r"'([^']+)'",mm.group(1))
+            uniq=set(toolnames)
+            if cnum<13 or len(uniq)<49: issues.append('UI回归 影音工具箱分类/入口数量异常 cats=%s tools=%s'%(cnum,len(uniq)))
+        for key,desc in [('自动批量工作流','工作流卡片区标题'),('$wfFlow=New-Object System.Windows.Forms.FlowLayoutPanel','工作流卡片容器'),('HC_REWRITE_WORKFLOW_ID','快捷方式独立实例ID'),('ai_workflows','快捷方式独立队列目录'),('标准批量改写','标准批量卡片')]: ui_need(ai,key,key,desc)
+    except Exception as e: issues.append('UI回归检查异常：'+str(e)[:200])
     if issues:
         print('PREFLIGHT_FAIL version=%s issues=%d'%(ver,len(issues)))
         for x in issues[:30]: print(' - '+x)
