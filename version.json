@@ -1,8 +1,8 @@
 {
-    "version": "27.7.69",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.69/haochen_v27.7.69.zip",
-    "sha256": "855c2364177d6c3675524ad5307d8ff074be0d55a9c64830e3dd45ef9bf2b96c",
-    "notes": "修复完整安装后影音工具箱无法启动：内置运行环境自动修复，虚拟环境指向随包运行环境；修复多处旧电脑路径，项目制等不再报找不到G盘。",
+    "version": "27.7.70",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.70/haochen_v27.7.70.zip",
+    "sha256": "1e5eef67db3a306235b7aefc3a7de792f5a550ae3036ec5faefda82822694f6c",
+    "notes": "修复影音工具箱多个入口：超能工具箱、音频转换、视频转换改用当前安装目录，不再指向旧体验包路径；修复热点雷达启动诊断与等待时间；补齐便携运行环境和路径自愈。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false
