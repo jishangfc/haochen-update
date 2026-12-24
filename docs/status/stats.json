@@ -1,8 +1,8 @@
 {
   "source": "GitHub Releases API（公开下载次数，含重复/机器人，不等于独立用户数）",
   "repo": "jishangfc/haochen-update",
-  "fetched_at": "2026-12-24 02:19:30",
-  "total_downloads": 151,
+  "fetched_at": "2026-12-24 02:22:20",
+  "total_downloads": 96,
   "releases": [
     {
       "tag": "v27.7.53",
@@ -230,21 +230,8 @@
       "published_at": "2026-12-23T14:26:59Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.42.zip",
-          "size": 36999515,
-          "downloads": 1,
-          "updated_at": "2026-12-23T14:27:48Z"
-        },
-        {
-          "name": "version.json",
-          "size": 590,
-          "downloads": 1,
-          "updated_at": "2026-12-23T14:27:46Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.41",
@@ -252,21 +239,8 @@
       "published_at": "2026-12-23T14:15:41Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.41.zip",
-          "size": 36998959,
-          "downloads": 1,
-          "updated_at": "2026-12-23T14:16:29Z"
-        },
-        {
-          "name": "version.json",
-          "size": 562,
-          "downloads": 1,
-          "updated_at": "2026-12-23T14:16:26Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.40",
@@ -274,21 +248,8 @@
       "published_at": "2026-12-23T14:12:11Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.40.zip",
-          "size": 36998865,
-          "downloads": 3,
-          "updated_at": "2026-12-23T14:12:49Z"
-        },
-        {
-          "name": "version.json",
-          "size": 563,
-          "downloads": 1,
-          "updated_at": "2026-12-23T14:12:48Z"
-        }
-      ],
-      "downloads": 4
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.39",
@@ -296,21 +257,8 @@
       "published_at": "2026-12-23T14:01:50Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.39.zip",
-          "size": 36997354,
-          "downloads": 1,
-          "updated_at": "2026-12-23T14:02:33Z"
-        },
-        {
-          "name": "version.json",
-          "size": 542,
-          "downloads": 1,
-          "updated_at": "2026-12-23T14:02:30Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.38",
@@ -318,21 +266,8 @@
       "published_at": "2026-12-23T13:54:35Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.38.zip",
-          "size": 36997273,
-          "downloads": 1,
-          "updated_at": "2026-12-23T13:55:11Z"
-        },
-        {
-          "name": "version.json",
-          "size": 605,
-          "downloads": 1,
-          "updated_at": "2026-12-23T13:55:08Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.37",
@@ -340,21 +275,8 @@
       "published_at": "2026-12-23T13:29:18Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.37.zip",
-          "size": 36996103,
-          "downloads": 1,
-          "updated_at": "2026-12-23T13:32:34Z"
-        },
-        {
-          "name": "version.json",
-          "size": 587,
-          "downloads": 1,
-          "updated_at": "2026-12-23T13:32:35Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.36",
@@ -362,21 +284,8 @@
       "published_at": "2026-12-23T13:21:41Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.36.zip",
-          "size": 36995919,
-          "downloads": 1,
-          "updated_at": "2026-12-23T13:22:20Z"
-        },
-        {
-          "name": "version.json",
-          "size": 581,
-          "downloads": 1,
-          "updated_at": "2026-12-23T13:22:18Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.35",
@@ -384,21 +293,8 @@
       "published_at": "2026-12-23T13:12:30Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.35.zip",
-          "size": 36994322,
-          "downloads": 1,
-          "updated_at": "2026-12-23T13:13:06Z"
-        },
-        {
-          "name": "version.json",
-          "size": 598,
-          "downloads": 1,
-          "updated_at": "2026-12-23T13:13:04Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.34",
@@ -406,21 +302,8 @@
       "published_at": "2026-12-23T12:11:39Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.34.zip",
-          "size": 36991676,
-          "downloads": 1,
-          "updated_at": "2026-12-23T12:12:10Z"
-        },
-        {
-          "name": "version.json",
-          "size": 701,
-          "downloads": 1,
-          "updated_at": "2026-12-23T12:12:09Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.33",
@@ -428,21 +311,8 @@
       "published_at": "2026-12-23T11:59:41Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.33.zip",
-          "size": 36979740,
-          "downloads": 1,
-          "updated_at": "2026-12-23T12:00:13Z"
-        },
-        {
-          "name": "version.json",
-          "size": 518,
-          "downloads": 0,
-          "updated_at": "2026-12-23T12:00:12Z"
-        }
-      ],
-      "downloads": 1
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.32",
@@ -450,21 +320,8 @@
       "published_at": "2026-12-23T11:52:56Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.32.zip",
-          "size": 36981202,
-          "downloads": 1,
-          "updated_at": "2026-12-23T11:53:25Z"
-        },
-        {
-          "name": "version.json",
-          "size": 578,
-          "downloads": 1,
-          "updated_at": "2026-12-23T11:53:23Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.31",
@@ -472,21 +329,8 @@
       "published_at": "2026-12-23T11:39:16Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.31.zip",
-          "size": 14578485,
-          "downloads": 2,
-          "updated_at": "2026-12-23T11:39:44Z"
-        },
-        {
-          "name": "version.json",
-          "size": 584,
-          "downloads": 1,
-          "updated_at": "2026-12-23T11:39:43Z"
-        }
-      ],
-      "downloads": 3
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.30",
@@ -494,21 +338,8 @@
       "published_at": "2026-12-23T11:29:42Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.30.zip",
-          "size": 11982023,
-          "downloads": 1,
-          "updated_at": "2026-12-23T11:30:10Z"
-        },
-        {
-          "name": "version.json",
-          "size": 482,
-          "downloads": 1,
-          "updated_at": "2026-12-23T11:30:09Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.29",
@@ -516,21 +347,8 @@
       "published_at": "2026-12-23T11:19:38Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.29.zip",
-          "size": 11980657,
-          "downloads": 2,
-          "updated_at": "2026-12-23T11:20:05Z"
-        },
-        {
-          "name": "version.json",
-          "size": 656,
-          "downloads": 1,
-          "updated_at": "2026-12-23T11:20:04Z"
-        }
-      ],
-      "downloads": 3
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.28",
@@ -538,21 +356,8 @@
       "published_at": "2026-12-23T11:10:00Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.28.zip",
-          "size": 11980082,
-          "downloads": 1,
-          "updated_at": "2026-12-23T11:10:26Z"
-        },
-        {
-          "name": "version.json",
-          "size": 516,
-          "downloads": 1,
-          "updated_at": "2026-12-23T11:10:25Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.27",
@@ -560,21 +365,8 @@
       "published_at": "2026-12-23T11:04:36Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.27.zip",
-          "size": 11869698,
-          "downloads": 1,
-          "updated_at": "2026-12-23T11:05:03Z"
-        },
-        {
-          "name": "version.json",
-          "size": 644,
-          "downloads": 1,
-          "updated_at": "2026-12-23T11:05:00Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.26",
@@ -582,21 +374,8 @@
       "published_at": "2026-12-23T10:49:12Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.26.zip",
-          "size": 11868493,
-          "downloads": 1,
-          "updated_at": "2026-12-23T10:49:34Z"
-        },
-        {
-          "name": "version.json",
-          "size": 594,
-          "downloads": 1,
-          "updated_at": "2026-12-23T10:49:33Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.25",
@@ -604,21 +383,8 @@
       "published_at": "2026-12-23T10:44:11Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.25.zip",
-          "size": 11847643,
-          "downloads": 1,
-          "updated_at": "2026-12-23T10:44:52Z"
-        },
-        {
-          "name": "version.json",
-          "size": 617,
-          "downloads": 1,
-          "updated_at": "2026-12-23T10:44:51Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.24",
@@ -626,21 +392,8 @@
       "published_at": "2026-12-23T10:37:31Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.24.zip",
-          "size": 11847586,
-          "downloads": 1,
-          "updated_at": "2026-12-23T10:38:11Z"
-        },
-        {
-          "name": "version.json",
-          "size": 639,
-          "downloads": 1,
-          "updated_at": "2026-12-23T10:38:10Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.23",
@@ -648,21 +401,8 @@
       "published_at": "2026-12-23T10:17:43Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.23.zip",
-          "size": 11819255,
-          "downloads": 1,
-          "updated_at": "2026-12-23T10:18:05Z"
-        },
-        {
-          "name": "version.json",
-          "size": 689,
-          "downloads": 1,
-          "updated_at": "2026-12-23T10:18:05Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.22",
@@ -670,21 +410,8 @@
       "published_at": "2026-12-23T10:12:22Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.22.zip",
-          "size": 11820627,
-          "downloads": 1,
-          "updated_at": "2026-12-23T10:12:42Z"
-        },
-        {
-          "name": "version.json",
-          "size": 645,
-          "downloads": 1,
-          "updated_at": "2026-12-23T10:12:41Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.21",
@@ -692,21 +419,8 @@
       "published_at": "2026-12-23T10:01:17Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.21.zip",
-          "size": 11819232,
-          "downloads": 1,
-          "updated_at": "2026-12-23T10:01:46Z"
-        },
-        {
-          "name": "version.json",
-          "size": 710,
-          "downloads": 1,
-          "updated_at": "2026-12-23T10:01:45Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.20",
@@ -714,21 +428,8 @@
       "published_at": "2026-12-23T08:08:37Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.20.zip",
-          "size": 11806842,
-          "downloads": 1,
-          "updated_at": "2026-12-23T08:09:04Z"
-        },
-        {
-          "name": "version.json",
-          "size": 669,
-          "downloads": 1,
-          "updated_at": "2026-12-23T08:09:04Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.14",
@@ -736,21 +437,8 @@
       "published_at": "2026-12-23T06:38:54Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.14.zip",
-          "size": 11454472,
-          "downloads": 1,
-          "updated_at": "2026-12-23T06:39:19Z"
-        },
-        {
-          "name": "version.json",
-          "size": 662,
-          "downloads": 1,
-          "updated_at": "2026-12-23T06:39:18Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.13",
@@ -758,21 +446,8 @@
       "published_at": "2026-12-23T06:31:53Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.13.zip",
-          "size": 11449403,
-          "downloads": 1,
-          "updated_at": "2026-12-23T06:32:20Z"
-        },
-        {
-          "name": "version.json",
-          "size": 661,
-          "downloads": 1,
-          "updated_at": "2026-12-23T06:32:19Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.12",
@@ -780,20 +455,7 @@
       "published_at": "2026-12-23T06:21:11Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.12.zip",
-          "size": 11448006,
-          "downloads": 0,
-          "updated_at": "2026-12-23T06:21:34Z"
-        },
-        {
-          "name": "version.json",
-          "size": 585,
-          "downloads": 0,
-          "updated_at": "2026-12-23T06:21:33Z"
-        }
-      ],
+      "asset_downloads": [],
       "downloads": 0
     },
     {
@@ -802,21 +464,8 @@
       "published_at": "2026-12-23T06:16:15Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "haochen_v27.7.11.zip",
-          "size": 11447675,
-          "downloads": 1,
-          "updated_at": "2026-12-23T06:16:40Z"
-        },
-        {
-          "name": "version.json",
-          "size": 666,
-          "downloads": 1,
-          "updated_at": "2026-12-23T06:16:39Z"
-        }
-      ],
-      "downloads": 2
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.10",
