@@ -1,50 +1,52 @@
 {
-  "expected": "27.7.79",
-  "checked_at": "2026-12-24 20:21:05",
+  "expected": "27.7.80",
+  "checked_at": "2026-12-24 20:28:16",
   "channels": [
     {
       "channel": "jsdelivr",
-      "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@2e0a861769c99291c558baf34929fc74d0e8eeb0/version.json",
-      "checked_at": "2026-12-24 20:20:50",
+      "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@743977d1050dfbf3f4cac1a24d1b25e44e2222dc/version.json",
+      "checked_at": "2026-12-24 20:28:01",
       "ok": true,
       "http": 200,
-      "version": "27.7.79",
-      "sha256": "0da2b75dbc8a589a3b1eb8434cc34411b4852f672295fdd33567fc9c49c16ed5",
-      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.79/haochen_v27.7.79.zip",
+      "version": "27.7.80",
+      "sha256": "d1672c6a303d387c570d32cf99e7826d1d55eeaad7f9b962bb0ba3fa268c6a10",
+      "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.80/haochen_v27.7.80.zip",
       "fresh": true,
-      "elapsed_ms": 632
+      "elapsed_ms": 722
     },
     {
       "channel": "github",
       "url": "https://github.com/jishangfc/haochen-update/releases/latest/download/version.json",
-      "checked_at": "2026-12-24 20:20:51",
+      "checked_at": "2026-12-24 20:28:02",
       "ok": true,
       "http": 200,
       "version": "27.7.79",
       "sha256": "0da2b75dbc8a589a3b1eb8434cc34411b4852f672295fdd33567fc9c49c16ed5",
       "download_url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.79/haochen_v27.7.79.zip",
-      "fresh": true,
-      "elapsed_ms": 399
+      "fresh": false,
+      "reason": "通道在线但版本较旧，尚未发布 27.7.80",
+      "elapsed_ms": 486
     },
     {
       "channel": "gitee",
       "url": "https://gitee.com/jiashangfc/haochen-update-metadata/raw/master/version.json",
-      "checked_at": "2026-12-24 20:20:51",
+      "checked_at": "2026-12-24 20:28:02",
       "ok": false,
       "reason": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
-      "elapsed_ms": 12850
+      "elapsed_ms": 12662
     },
     {
       "channel": "server",
       "url": "https://hczhijian.cn/updates/version.json",
-      "checked_at": "2026-12-24 20:21:04",
+      "checked_at": "2026-12-24 20:28:15",
       "ok": true,
       "http": 200,
       "version": "27.7.79",
       "sha256": "0da2b75dbc8a589a3b1eb8434cc34411b4852f672295fdd33567fc9c49c16ed5",
       "download_url": "https://hczhijian.cn/updates/haochen_v27.7.79.zip",
-      "fresh": true,
-      "elapsed_ms": 872
+      "fresh": false,
+      "reason": "通道在线但版本较旧，尚未发布 27.7.80",
+      "elapsed_ms": 1301
     }
   ],
   "all_fresh": false

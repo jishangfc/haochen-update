@@ -1,9 +1,31 @@
 {
   "source": "GitHub Releases API（公开下载次数，含重复/机器人，不等于独立用户数）",
   "repo": "jishangfc/haochen-update",
-  "fetched_at": "2026-12-24 20:21:05",
-  "total_downloads": 52,
+  "fetched_at": "2026-12-24 20:28:17",
+  "total_downloads": 58,
   "releases": [
+    {
+      "tag": "v27.7.80",
+      "name": "HC超级智剪 v27.7.80 公测版",
+      "published_at": "2026-12-24T20:27:34Z",
+      "draft": false,
+      "prerelease": true,
+      "asset_downloads": [
+        {
+          "name": "haochen_v27.7.80.zip",
+          "size": 56326525,
+          "downloads": 0,
+          "updated_at": "2026-12-24T20:27:56Z"
+        },
+        {
+          "name": "version.json",
+          "size": 551,
+          "downloads": 0,
+          "updated_at": "2026-12-24T20:27:57Z"
+        }
+      ],
+      "downloads": 0
+    },
     {
       "tag": "v27.7.79",
       "name": "HC超级智剪 v27.7.79 公测版",
@@ -14,17 +36,17 @@
         {
           "name": "haochen_v27.7.79.zip",
           "size": 56326469,
-          "downloads": 0,
+          "downloads": 2,
           "updated_at": "2026-12-24T20:13:19Z"
         },
         {
           "name": "version.json",
           "size": 548,
-          "downloads": 0,
+          "downloads": 2,
           "updated_at": "2026-12-24T20:13:20Z"
         }
       ],
-      "downloads": 0
+      "downloads": 4
     },
     {
       "tag": "v27.7.78",
@@ -42,11 +64,11 @@
         {
           "name": "version.json",
           "size": 572,
-          "downloads": 3,
+          "downloads": 6,
           "updated_at": "2026-12-24T17:06:34Z"
         }
       ],
-      "downloads": 5
+      "downloads": 8
     },
     {
       "tag": "v27.7.77",
@@ -184,15 +206,8 @@
       "published_at": "2026-12-24T06:09:03Z",
       "draft": false,
       "prerelease": true,
-      "asset_downloads": [
-        {
-          "name": "version.json",
-          "size": 617,
-          "downloads": 1,
-          "updated_at": "2026-12-24T06:09:24Z"
-        }
-      ],
-      "downloads": 1
+      "asset_downloads": [],
+      "downloads": 0
     },
     {
       "tag": "v27.7.69",
@@ -990,15 +1005,6 @@
       "tag": "v25.1.0",
       "name": "v25.1.0",
       "published_at": "2026-12-07T06:15:20Z",
-      "draft": false,
-      "prerelease": false,
-      "asset_downloads": [],
-      "downloads": 0
-    },
-    {
-      "tag": "v25.0.9",
-      "name": "v25.0.9",
-      "published_at": "2026-12-07T06:04:27Z",
       "draft": false,
       "prerelease": false,
       "asset_downloads": [],
