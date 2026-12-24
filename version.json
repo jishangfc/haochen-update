@@ -1,8 +1,8 @@
 {
-    "version": "27.7.56",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.56/haochen_v27.7.56.zip",
-    "sha256": "3e134ca6479b470744dec85bf3745bea4b9cd1b4716691d1f96ecf46c57b3e43",
-    "notes": "封面工坊标题框默认清空，不再自动读视频或文案标题；输入文字实时预览最终效果；自动改写标题只按用户输入，新增自动/2段/3段选择，固定2或3段精确生效。",
+    "version": "27.7.57",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.57/haochen_v27.7.57.zip",
+    "sha256": "3a4cf74eafd019ba86b8c1eadfa21516511ca6d37671b59bb0de2ec6a6f8fff1",
+    "notes": "HC爆文改写主窗口右侧新增自动批量工作流快捷卡片区：自定义模式自动变成彩色卡片，点开直接用；每个快捷方式独立进程和独立队列数据，可同时多开；保留标准批量入口。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false
