@@ -1,8 +1,8 @@
 {
-    "version": "27.7.75",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.75/haochen_v27.7.75.zip",
-    "sha256": "777135908fb302a4938707b4b26960e989be831e74626cb3400f679c62e76d6a",
-    "notes": "修复自定义改写流程：保存自定义模式不再强制把第1阶段原创改写插到前面；不选第1阶段的流程也能在批量窗口和右侧快捷工作流正常加载、运行，缺第1阶段时仍会提醒使用自己的原创文章。",
+    "version": "27.7.76",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.7.76/haochen_v27.7.76.zip",
+    "sha256": "467abb00b5aa7129a3d2b7474276611fedbe8e4886a1761bcb383f0431580d98",
+    "notes": "按软件授权支持到49个工具：工作室会员包含主软件与全部49个工具，可按软件逐项放行；HC爆文改写与HC智能排版配图继续对所有付费会员开放。离线辅助授权也可按软件勾选签发。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/9bbfc09691cb",
     "force": false
