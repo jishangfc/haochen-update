@@ -1,38 +1,38 @@
 {
   "expected": "27.7.85",
-  "checked_at": "2026-12-25 20:00:17",
+  "checked_at": "2026-12-25 23:46:39",
   "channels": [
     {
       "channel": "jsdelivr",
-      "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@e0ff96d7ea15ad0408025aaae6bde0614f93feb3/version.json",
-      "checked_at": "2026-12-25 20:00:14",
+      "url": "https://cdn.jsdelivr.net/gh/jishangfc/haochen-update@2f4557702df7672df8ce4d79ee8a657b61caa915/version.json",
+      "checked_at": "2026-12-25 23:46:36",
       "ok": false,
       "reason": "HTTP Error 404: Not Found",
-      "elapsed_ms": 343
+      "elapsed_ms": 526
     },
     {
       "channel": "github",
       "url": "https://github.com/jishangfc/haochen-update/releases/latest/download/version.json",
-      "checked_at": "2026-12-25 20:00:14",
+      "checked_at": "2026-12-25 23:46:36",
       "ok": false,
       "reason": "HTTP Error 404: Not Found",
-      "elapsed_ms": 117
+      "elapsed_ms": 168
     },
     {
       "channel": "gitee",
       "url": "https://gitee.com/jiashangfc/haochen-update-metadata/raw/master/version.json",
-      "checked_at": "2026-12-25 20:00:14",
+      "checked_at": "2026-12-25 23:46:36",
       "ok": false,
       "reason": "HTTP Error 404: Not Found",
-      "elapsed_ms": 2049
+      "elapsed_ms": 1630
     },
     {
       "channel": "server",
       "url": "https://hczhijian.cn/updates/version.json",
-      "checked_at": "2026-12-25 20:00:16",
+      "checked_at": "2026-12-25 23:46:38",
       "ok": false,
       "reason": "HTTP Error 404: Not Found",
-      "elapsed_ms": 1059
+      "elapsed_ms": 973
     }
   ],
   "all_fresh": false
