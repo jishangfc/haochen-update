@@ -1,8 +1,8 @@
 {
-    "version": "27.8.0",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.8.0/haochen_v27.8.0.zip",
-    "sha256": "90b4451b3df12106c950ccb6f4c36baebb33afec7f9ecf2afe85b9af44b7ce8a",
-    "notes": "AI剪辑升级：新增和优化智能防抖、主体构图、字幕包装、智能丢碎片、原声安全识别与自定义补帧；新增本地画面语义辅助；优化原声识别体验，首次识别会显示进度与耗时；修复部分素材误报和界面布局问题，提升成片稳定性；优化高缩放屏幕下的界面显示，常用按钮和列表更好找。",
+    "version": "27.8.1",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.8.1/haochen_v27.8.1.zip",
+    "sha256": "84669784b82d943e939f82c1ba492d40341623871eea5049312016ea3453ce8e",
+    "notes": "AI剪辑体验升级：原声智能剪辑新增实时进度显示；AI剪辑精修新增「章节牌」开关；RIFE补帧成品自动保留原片音轨。万能解析优化：随包 yt-dlp 离线可用，下载中断会自动保留断点继续，网络波动时自动重试；常规链接下载更稳定。界面与稳定性优化。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/1215c89ad5ea",
     "force": false

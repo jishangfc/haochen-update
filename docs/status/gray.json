@@ -1,19 +1,20 @@
 {
-  "version": "27.8.0",
-  "sha256": "90b4451b3df12106c950ccb6f4c36baebb33afec7f9ecf2afe85b9af44b7ce8a",
+  "version": "27.8.1",
+  "sha256": "84669784b82d943e939f82c1ba492d40341623871eea5049312016ea3453ce8e",
   "url": "https://hczhijian.cn/updates/gray/version.json",
-  "zip_url": "https://hczhijian.cn/updates/gray/haochen_v27.8.0.zip",
-  "stagedAt": "2027-01-01 13:43:58",
+  "zip_url": "https://hczhijian.cn/updates/gray/haochen_v27.8.1.zip",
+  "stagedAt": "2027-01-01 14:13:24",
   "status": "verified",
   "publicUntouched": true,
-  "verifiedAt": "2027-01-01 13:44:35",
-  "lastHardGateAt": "2027-01-01 13:44:35",
-  "verifiedBy": "host-vhd-full-zip-match+vm-launch",
+  "verifiedAt": "2027-01-01 14:13:36",
+  "lastHardGateAt": "2027-01-01 14:13:36",
+  "verifiedBy": "host-vhd-full-zip-match+vm-launch-2781",
   "verifiedEvidence": {
     "zip_entries_all_match_h_vhd": true,
-    "installed_version": "27.8.0",
-    "pending_update_absent": true,
+    "entries": 177,
+    "installed_version": "27.8.1",
+    "vm_launch": "form shown, VERSION=27.8.1 (14:10 VM log)",
     "ui_selfcheck_marker": false,
-    "note": "H 测试盘此前已由文件同步到 27.8.0，未经过 27.7.90->27.8.0 pending_update 流程，因此没有“新版首次启动UI自检通过”标记；改用整包逐文件一致 + 测试VM真实启动(form shown)验证。"
+    "note": "H 测试盘由文件同步到 27.8.1，未走 27.8.0->27.8.1 pending_update 流程；采用整包逐文件一致+测试VM真实启动验证。"
   }
 }

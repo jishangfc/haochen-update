@@ -1,0 +1,9 @@
+{
+    "version": "27.8.1",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.8.1/haochen_v27.8.1.zip",
+    "sha256": "84669784b82d943e939f82c1ba492d40341623871eea5049312016ea3453ce8e",
+    "notes": "AI剪辑体验升级：原声智能剪辑新增实时进度显示；AI剪辑精修新增「章节牌」开关；RIFE补帧成品自动保留原片音轨。万能解析优化：随包 yt-dlp 离线可用，下载中断会自动保留断点继续，网络波动时自动重试；常规链接下载更稳定。界面与稳定性优化。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/1215c89ad5ea",
+    "force": false
+}
