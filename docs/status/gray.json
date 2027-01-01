@@ -1,19 +1,19 @@
 {
-  "version": "27.8.4",
-  "sha256": "4748c511f5a9a17abaa220f3b9ba00ae3f81a4ed2e644b0b85e4b03233d001d8",
+  "version": "27.8.5",
+  "sha256": "4197a7e1d32a34d4a7d883bf54f424b94970dc8d57678944177f258dd3cd4e12",
   "url": "https://hczhijian.cn/updates/gray/version.json",
-  "zip_url": "https://hczhijian.cn/updates/gray/haochen_v27.8.4.zip",
-  "stagedAt": "2027-01-02 00:30:44",
+  "zip_url": "https://hczhijian.cn/updates/gray/haochen_v27.8.5.zip",
+  "stagedAt": "2027-01-02 00:44:20",
   "status": "verified",
   "publicUntouched": true,
-  "verifiedAt": "2027-01-02 00:30:53",
-  "lastHardGateAt": "2027-01-02 00:30:53",
-  "verifiedBy": "host-vhd-full-zip-match-2784",
+  "verifiedAt": "2027-01-02 00:44:25",
+  "lastHardGateAt": "2027-01-02 00:44:25",
+  "verifiedBy": "host-vhd-full-zip-match-2785",
   "verifiedEvidence": {
     "zip_entries_all_match_h_vhd": true,
     "entries": 191,
-    "installed_version": "27.8.4",
-    "preview_fix_payload_synced": true,
+    "installed_version": "27.8.5",
+    "rewrite_queue_fix_payload_synced": true,
     "vm_launch": "not executed in this step; H test VHD full-file match",
     "ui_selfcheck_marker": false
   }
