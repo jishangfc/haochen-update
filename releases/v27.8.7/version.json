@@ -1,0 +1,9 @@
+{
+    "version": "27.8.7",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.8.7/haochen_v27.8.7.zip",
+    "sha256": "5951d4f51985b7b68c3b9518032794cd330453dba5d165b0c1e33e3aba40634a",
+    "notes": "排版与风格库升级：新增海盐蓝、青碧、霞粉、蜜橘、石墨灰等文字配色和方框版、引用版、笔记版等排版版式；小标题、引用和正文方框更醒目。修复复制到公众号时关键文字加粗丢失、版式与预览不一致的问题。HC爆文改写的成稿也同步支持同一套主题与版式。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/1215c89ad5ea",
+    "force": false
+}
