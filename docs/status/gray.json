@@ -1,11 +1,19 @@
 {
-  "version": "27.7.85",
-  "sha256": "223db965adba8305fb0462f0a1dce8b9d1bdd2c99b6af50f1bbfb44d8fccb0a7",
+  "version": "27.8.0",
+  "sha256": "90b4451b3df12106c950ccb6f4c36baebb33afec7f9ecf2afe85b9af44b7ce8a",
   "url": "https://hczhijian.cn/updates/gray/version.json",
-  "zip_url": "https://hczhijian.cn/updates/gray/haochen_v27.7.85.zip",
-  "stagedAt": "2026-12-25 05:16:05",
+  "zip_url": "https://hczhijian.cn/updates/gray/haochen_v27.8.0.zip",
+  "stagedAt": "2027-01-01 13:43:58",
   "status": "verified",
   "publicUntouched": true,
-  "verifiedAt": "2026-12-25 05:16:11",
-  "lastHardGateAt": "2026-12-25 05:16:11"
+  "verifiedAt": "2027-01-01 13:44:35",
+  "lastHardGateAt": "2027-01-01 13:44:35",
+  "verifiedBy": "host-vhd-full-zip-match+vm-launch",
+  "verifiedEvidence": {
+    "zip_entries_all_match_h_vhd": true,
+    "installed_version": "27.8.0",
+    "pending_update_absent": true,
+    "ui_selfcheck_marker": false,
+    "note": "H 测试盘此前已由文件同步到 27.8.0，未经过 27.7.90->27.8.0 pending_update 流程，因此没有“新版首次启动UI自检通过”标记；改用整包逐文件一致 + 测试VM真实启动(form shown)验证。"
+  }
 }

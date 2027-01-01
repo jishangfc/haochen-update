@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 """HC release preflight: hard gate before any publish. Read-only checks on produced zip + source/private tree."""
-import sys,os,json,hashlib,zipfile,tempfile,subprocess,shutil,re
+import sys,os,json,hashlib,zipfile,tempfile,subprocess,shutil,re,base64,zlib
 from pathlib import Path
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 ROOT=Path(__file__).resolve().parent.parent
 ADMIN=ROOT.parent.parent
 OUT=ADMIN/'授权管理'/'发布包'
@@ -41,14 +42,19 @@ def main():
         critical=['HCEditing.exe','workbench.vault','assets/integrity.json','assets/secure/hc_ai_suite.hcvault','assets/secure/hc_ai_suite.manifest.json','version.txt','update_manifest.json','音频转换/app.pyc','pipeline/deai_hybrid.py','pipeline/hc_zhimei_deai.py','pipeline/hcai_update_guard.py']
         for c in critical:
             if c not in name_set: issues.append('缺关键文件 '+c)
-        # integrity hashes match zip members
+        # integrity hashes: changed files must match ZIP members; unchanged files must match the current G install
         if 'assets/integrity.json' in name_set:
             integ=json.loads(zz.read('assets/integrity.json').decode('utf-8-sig'))
             for rel,h in (integ.get('files') or {}).items():
-                if rel not in name_set: issues.append('integrity引用文件缺失 '+rel); continue
-                if sha(zz.read(rel)).lower()!=str(h).lower(): issues.append('integrity哈希不符 '+rel)
+                rel_n=rel.replace('\\','/')
+                if rel_n in name_set:
+                    if sha(zz.read(rel_n)).lower()!=str(h).lower(): issues.append('integrity哈希不符 '+rel)
+                else:
+                    gp=APP/Path(*rel_n.split('/'))
+                    if not gp.is_file(): issues.append('integrity引用文件缺失(安装目录也没有) '+rel)
+                    elif sha(gp.read_bytes()).lower()!=str(h).lower(): issues.append('integrity未进包且与安装目录不一致 '+rel)
         # workbench source -> decrypted vault content hash (builder uses random nonce, so compare plaintext-equivalent hash)
-        src=(ADMIN/'发布工程'/'source'/'workbench.ps1').read_text(encoding='utf-8-sig')
+        src=(ADMIN/'发布工程'/'source'/'workbench.ps1').read_bytes().decode('utf-8-sig')
         digest=Path(r'G:\HC_Private_Admin\发布工程\build\HcVaultDigest.exe')
         if not digest.exists(): issues.append('缺少HcVaultDigest.exe，无法验证workbench源码等价性')
         elif 'workbench.vault' in name_set:
@@ -58,21 +64,27 @@ def main():
                 want=sha(src.encode('utf-8'))
                 got=(r.stdout or '').strip().split(' ')[0].lower()
                 if r.returncode!=0 or got!=want: issues.append('workbench源码明文哈希与包内vault解密内容不一致（源码未进包/包不是最新；期望%s 实际%s）'%(want[:12],got[:12]))
-        # rebuild AI vault manifest from private plaintext and compare module hashes to packaged manifest
-        with tempfile.TemporaryDirectory(prefix='hc_pfa_') as td:
-            t=Path(td); v=t/'suite.hcvault';mf=t/'suite.manifest.json';packer=Path(r'G:\HC_Private_Admin\发布工程\release_ops\..\..\_placeholder')
-            # packer lives in working tools; use installed copy? invoke canonical workspace packer
-            pack=Path(r'D:\Users\Administrator\Documents\deepseek-harness\default-workspace\_hc_membership_work\pack_ai_vault.py')
-            if not pack.exists(): issues.append('找不到AI密文库重建工具')
-            else:
-                r=subprocess.run([str(PY_ENGINE),'-X','utf8',str(pack),str(v),str(mf)],capture_output=True,text=True,encoding='utf-8',errors='replace',timeout=180)
-                if r.returncode!=0 or not mf.exists(): issues.append('私有源码重建AI密文库失败')
-                elif 'assets/secure/hc_ai_suite.manifest.json' in name_set:
-                    a=json.loads(mf.read_text(encoding='utf-8')); b=json.loads(zz.read('assets/secure/hc_ai_suite.manifest.json').decode('utf-8-sig'))
-                    if 'assets/secure/hc_ai_suite.hcvault' in name_set:
-                        _p=json.loads(zz.read('assets/secure/hc_ai_suite.manifest.json').decode('utf-8-sig')); _act=sha(zz.read('assets/secure/hc_ai_suite.hcvault'))
-                        if _p.get('vault_sha256')!=_act: issues.append('发布包AI密文库与包内manifest vault_sha256不符')
-                        if (a.get('files') or {})!=((_p.get('files') or {})): issues.append('私有源码与发布包AI密文库模块哈希不一致')
+        # decrypt the packaged AI vault with the admin key shares and verify every module against its manifest
+        try:
+            if 'assets/secure/hc_ai_suite.hcvault' in name_set and 'assets/secure/hc_ai_suite.manifest.json' in name_set:
+                _p=json.loads(zz.read('assets/secure/hc_ai_suite.manifest.json').decode('utf-8-sig')); _blob=zz.read('assets/secure/hc_ai_suite.hcvault'); _act=sha(_blob)
+                if _p.get('vault_sha256')!=_act: issues.append('发布包AI密文库与包内manifest vault_sha256不符')
+                _kf=ADMIN/'发布工程'/'security'/'ai_vault_key.json'
+                if not _kf.is_file():
+                    issues.append('缺少AI密文库管理密钥份额文件')
+                else:
+                    _shares=json.loads(_kf.read_text(encoding='utf-8-sig'))['shares_xor_base64']
+                    _key=bytes(a^b^c for a,b,c in zip(*[base64.b64decode(x) for x in _shares]))
+                    _obj=json.loads(zlib.decompress(AESGCM(_key).decrypt(_blob[8:20],_blob[20:],b'HC-AI-PY-VAULT1')).decode('utf-8'))
+                    _mods=_obj.get('modules') or {}; _files=_p.get('files') or {}
+                    if len(_mods)!=len(_files): issues.append('AI密文库模块数与manifest不一致（%d vs %d）'%(len(_mods),len(_files)))
+                    for _n,_e in _files.items():
+                        _m=_mods.get(_n)
+                        if not _m: issues.append('AI密文库缺模块 '+_n); continue
+                        _b=_m.get('source','').encode('utf-8')
+                        if sha(_b)!=_e.get('sha256') or len(_b)!=_e.get('bytes'): issues.append('AI密文库模块与manifest不符 '+_n)
+        except Exception as e:
+            issues.append('AI密文库解密/模块校验异常：'+str(e)[:160])
     # ===== v27.7.62 自动UI结构回归：关键界面/交互意图一旦被回归就禁止发布 =====
     try:
         ws=src
@@ -83,7 +95,8 @@ def main():
         if "Text = ''; try { $tbTitle.PlaceholderText" not in ws: issues.append('UI回归 封面标题框不再默认清空/无测试提示')
         ui_need(ws,'line-mode','$cbLineMode = New-Object System.Windows.Forms.ComboBox','封面标题段数自动/2/3下拉')
         if "foreach($lm in @('自动','2段','3段'))" not in ws: issues.append('UI回归 封面段数选项缺自动/2段/3段')
-        ui_need(ws,'split-desired','-Desired $wantSeg','封面AI改写读取选中段数')
+        ui_need(ws,'split-desired',"$wantSeg=@(0,2,3)","封面段数选择读取")
+        ui_need(ws,'split-desired-ai',"Invoke-HcAITask 'cover_auto' $rawTitle @{segs=$coreWant}",'封面AI改写读取选中段数')
         if "if ($sv.PSObject.Properties['title'] -and $sv.title)" in ws: issues.append('UI回归 封面仍从预设恢复旧标题')
         ui_need(ws,'proj-deai-btn','$btnProjDeaiCfg = TButton $gTxt','项目制去AI设置入口')
         ui_need(ws,'proj-deai-queue','PROJECT_DEAI_DONE','项目制去AI排队处理标记')

@@ -1,0 +1,9 @@
+{
+    "version": "27.8.0",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.8.0/haochen_v27.8.0.zip",
+    "sha256": "90b4451b3df12106c950ccb6f4c36baebb33afec7f9ecf2afe85b9af44b7ce8a",
+    "notes": "AI剪辑升级：新增和优化智能防抖、主体构图、字幕包装、智能丢碎片、原声安全识别与自定义补帧；新增本地画面语义辅助；优化原声识别体验，首次识别会显示进度与耗时；修复部分素材误报和界面布局问题，提升成片稳定性；优化高缩放屏幕下的界面显示，常用按钮和列表更好找。",
+    "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
+    "quark": "https://pan.quark.cn/s/1215c89ad5ea",
+    "force": false
+}
