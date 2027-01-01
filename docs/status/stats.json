@@ -1,9 +1,53 @@
 {
   "source": "GitHub Releases API（公开下载次数，含重复/机器人，不等于独立用户数）",
   "repo": "jishangfc/haochen-update",
-  "fetched_at": "2027-01-01 06:17:13",
-  "total_downloads": 5,
+  "fetched_at": "2027-01-01 16:34:49",
+  "total_downloads": 16,
   "releases": [
+    {
+      "tag": "v27.8.4",
+      "name": "HC超级智剪 v27.8.4 公测版",
+      "published_at": "2027-01-01T16:31:51Z",
+      "draft": false,
+      "prerelease": false,
+      "asset_downloads": [
+        {
+          "name": "haochen_v27.8.4.zip",
+          "size": 81849411,
+          "downloads": 0,
+          "updated_at": "2027-01-01T16:32:09Z"
+        },
+        {
+          "name": "version.json",
+          "size": 659,
+          "downloads": 0,
+          "updated_at": "2027-01-01T16:32:10Z"
+        }
+      ],
+      "downloads": 0
+    },
+    {
+      "tag": "v27.8.3",
+      "name": "HC超级智剪 v27.8.3 公测版",
+      "published_at": "2027-01-01T13:42:38Z",
+      "draft": false,
+      "prerelease": false,
+      "asset_downloads": [
+        {
+          "name": "haochen_v27.8.3.zip",
+          "size": 81820369,
+          "downloads": 1,
+          "updated_at": "2027-01-01T13:46:30Z"
+        },
+        {
+          "name": "version.json",
+          "size": 895,
+          "downloads": 3,
+          "updated_at": "2027-01-01T13:46:31Z"
+        }
+      ],
+      "downloads": 4
+    },
     {
       "tag": "v27.8.1",
       "name": "HC超级智剪 v27.8.1 公测版",
@@ -14,17 +58,17 @@
         {
           "name": "haochen_v27.8.1.zip",
           "size": 78467781,
-          "downloads": 0,
+          "downloads": 2,
           "updated_at": "2027-01-01T06:14:39Z"
         },
         {
           "name": "version.json",
           "size": 717,
-          "downloads": 0,
+          "downloads": 5,
           "updated_at": "2027-01-01T06:14:40Z"
         }
       ],
-      "downloads": 0
+      "downloads": 7
     },
     {
       "tag": "v27.8.0",
