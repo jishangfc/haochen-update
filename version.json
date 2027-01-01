@@ -1,7 +1,7 @@
 {
-    "version": "27.8.5",
-    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.8.5/haochen_v27.8.5.zip",
-    "sha256": "4197a7e1d32a34d4a7d883bf54f424b94970dc8d57678944177f258dd3cd4e12",
+    "version": "27.8.6",
+    "url": "https://github.com/jishangfc/haochen-update/releases/download/v27.8.6/haochen_v27.8.6.zip",
+    "sha256": "3af4e02c29495cf9d6a250a9e44a5a7379417b1462bfb887f2e2f21691bbf173",
     "notes": "HC爆文改写批量队列优化：再次点开始时会自动跳过已经完成的任务，不会重复改写、重复保存或重复消耗额度；需要重做时，在任务上右键选择「重置任务状态并重新待处理」，确认后再点开始即可。失败的稿仍可用「重试失败」单独重试。",
     "pan": "https://pan.baidu.com/s/1OI6fP7M1upDlSvxSYD2t4Q?pwd=t4zt",
     "quark": "https://pan.quark.cn/s/1215c89ad5ea",
