@@ -1,20 +1,19 @@
 {
-  "version": "27.8.1",
-  "sha256": "84669784b82d943e939f82c1ba492d40341623871eea5049312016ea3453ce8e",
+  "version": "27.8.3",
+  "sha256": "88654cdce95aa0c2927bf40771023a34ee6dfa9f2d2cf8898cc08d19378c43d0",
   "url": "https://hczhijian.cn/updates/gray/version.json",
-  "zip_url": "https://hczhijian.cn/updates/gray/haochen_v27.8.1.zip",
-  "stagedAt": "2027-01-01 14:13:24",
+  "zip_url": "https://hczhijian.cn/updates/gray/haochen_v27.8.3.zip",
+  "stagedAt": "2027-01-01 21:40:59",
   "status": "verified",
   "publicUntouched": true,
-  "verifiedAt": "2027-01-01 14:13:36",
-  "lastHardGateAt": "2027-01-01 14:13:36",
-  "verifiedBy": "host-vhd-full-zip-match+vm-launch-2781",
+  "verifiedAt": "2027-01-01 21:40:59",
+  "lastHardGateAt": "2027-01-01 21:40:59",
+  "verifiedBy": "host-vhd-full-zip-match-2783(concurrent release evidence)",
   "verifiedEvidence": {
     "zip_entries_all_match_h_vhd": true,
-    "entries": 177,
-    "installed_version": "27.8.1",
-    "vm_launch": "form shown, VERSION=27.8.1 (14:10 VM log)",
-    "ui_selfcheck_marker": false,
-    "note": "H 测试盘由文件同步到 27.8.1，未走 27.8.0->27.8.1 pending_update 流程；采用整包逐文件一致+测试VM真实启动验证。"
+    "entries": 190,
+    "installed_version": "27.8.3",
+    "vm_launch": "not executed in this step; H test VHD full-file match from concurrent release_2783 evidence",
+    "ui_selfcheck_marker": false
   }
 }
