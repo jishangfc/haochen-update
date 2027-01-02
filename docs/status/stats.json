@@ -1,8 +1,8 @@
 {
   "source": "GitHub Releases API（公开下载次数，含重复/机器人，不等于独立用户数）",
   "repo": "jishangfc/haochen-update",
-  "fetched_at": "2027-01-01 21:55:49",
-  "total_downloads": 41,
+  "fetched_at": "2027-01-02 02:20:16",
+  "total_downloads": 42,
   "releases": [
     {
       "tag": "v27.8.7",
@@ -20,11 +20,11 @@
         {
           "name": "version.json",
           "size": 733,
-          "downloads": 4,
+          "downloads": 5,
           "updated_at": "2027-01-01T17:52:38Z"
         }
       ],
-      "downloads": 6
+      "downloads": 7
     },
     {
       "tag": "v27.8.6",
